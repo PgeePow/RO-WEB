@@ -19,16 +19,16 @@ We are committed to:
 
 > *Content listed here is subject to change.*
 
-### 🔧 Priest & Rogue Rework  
-**Expected Release Date:** 30 May 2026  
+### 🔧 VRC 7v7 Release & Costume Updates
+**Expected Release Date:** 5-Nov
 **Status:** Live
 
 **Highlights:**
-- New Abyss Lake Dungeon  
-- Items description update 
-- Autoloot behaviour
+- New Valkaria Championship 7v7  
+- Costume updates
+- MVP Pet Updates
 
-👉 [View Full Dev Blog](./12june26-change-log.md)
+👉 [View Full Dev Blog](./05nov26-change-log.md)
 
 ---
 
@@ -36,8 +36,10 @@ We are committed to:
 
 ### 2026
 
-#### [12-June-26 Change Logs](./12june26-change-log.md)
-####  🔧[30-May-26 Change Logs](./30May26-change-log.md)
+#### 🔧[5-Nov-26 Change Logs](./05nov26-change-log.md)
+#### 🔧[2-Oct-26 Change Logs](./02oct26-change-log.md)
+#### 🔧[12-June-26 Change Logs](./12june26-change-log.md)
+#### 🔧[30-May-26 Change Logs](./30May26-change-log.md)
 #### 🔧 [2-Apr-26 Change Logs](./apr26-change-log.md) 
 #### 🔧 [19-Feb-26 Change Logs](./19feb26-change-log.md) 
 #### 🔧 [20-Jan-26 Change Logs](./20jan26-change-log.md) 
