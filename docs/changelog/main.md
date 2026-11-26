@@ -19,16 +19,26 @@ We are committed to:
 
 > *Content listed here is subject to change.*
 
-### 🔧 VRC 7v7 Release & Costume Updates
-**Expected Release Date:** 5-Nov
+
+### 📢 ValkariaRO Patch v4.2
+**Release Date:** [Insert Release Date]
 **Status:** Live
 
 **Highlights:**
-- New Valkaria Championship 7v7  
-- Costume updates
-- MVP Pet Updates
+- Scaraba Dungeon officially released
+- Queen Scaraba and Gold Queen Scaraba respawn adjustments
+- Gold Queen Scaraba Card balance adjustment
+- Warpra NPC added to Kamidal Tunnel
+- VRC 7v7 Job Master improvements – switch jobs using the same character
+- Kiel Pet effect fixed and intimacy bonuses adjusted
+- Cash Shop Food cooldown reduced from 60 seconds to 5 seconds
+- Minimum taxable amount increased to 100,000,000 Zeny
+- Guild Emblem issue fixed
+- New Duel System introduced
+- Opulence Combo Set released
 
-👉 [View Full Dev Blog](./05nov26-change-log.md)
+
+👉 [View Full Dev Blog](./27nov26-change-log.md)
 
 ---
 
@@ -36,6 +46,7 @@ We are committed to:
 
 ### 2026
 
+#### 🔧[27-Nov-26 Change Logs](./27nov26-change-log.md)
 #### 🔧[5-Nov-26 Change Logs](./05nov26-change-log.md)
 #### 🔧[2-Oct-26 Change Logs](./02oct26-change-log.md)
 #### 🔧[12-June-26 Change Logs](./12june26-change-log.md)
