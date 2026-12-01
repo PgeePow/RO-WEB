@@ -1,5 +1,10 @@
 site_name: VALRO Documentations
 site_url: https://valkariaro.com
+
+# Phase 2 design prototypes are only built by mkdocs.preview.yml
+exclude_docs: |
+  _prototype/
+
 theme:
   name: material
 

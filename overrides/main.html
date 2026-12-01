@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{#- Apple touch icon (favicon is set in mkdocs.yml) -#}
+{% block extrahead %}
+  {{ super() }}
+  <link rel="apple-touch-icon" href="{{ 'assets/brand/icon-180.png' | url }}">
+{% endblock %}
+
+{#- Announcement bar: edit `extra.announce` in mkdocs.yml, no template changes needed -#}
+{% block announce %}
+  {% if config.extra.announce %}
+    <span class="vk-announce">
+      {{ config.extra.announce.text }}
+      {% if config.extra.announce.link %}
+        &nbsp;<a href="{{ config.extra.announce.link | url }}"><strong>{{ config.extra.announce.link_text or "Read more" }}</strong></a>
+      {% endif %}
+    </span>
+  {% endif %}
+{% endblock %}

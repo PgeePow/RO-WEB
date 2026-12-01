@@ -1,0 +1,301 @@
+/* =====================================================================
+   ValkariaRO Wiki — design system (Phase 2 proposal)
+   Palette taken from the ValkariaRO logo: deep navy outline, silver-blue
+   lettering, gold wing crest. Dark ("slate") is the default scheme.
+   Every colour is a token; components only use tokens.
+   ===================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap");
+
+/* ---------- Brand tokens (shared) ---------- */
+:root {
+  --vk-navy-900: #0e1430;
+  --vk-navy-800: #151d42;
+  --vk-navy-700: #1d2858;
+  --vk-navy-600: #283a7a;
+  --vk-silver-300: #c9d6f2;
+  --vk-silver-100: #eef2fb;
+  --vk-gold-500: #c9962e;
+  --vk-gold-400: #dcae4c;
+  --vk-gold-300: #ebc777;
+
+  --vk-font-display: "Cinzel", "Trajan Pro", Georgia, serif;
+  --vk-radius: 10px;
+  --vk-radius-sm: 6px;
+
+  /* status colours (semantic, independent of accent) */
+  --vk-live: #2f8f5b;
+  --vk-seasonal: #c2571a;
+  --vk-soon: #5b6b8c;
+  --vk-custom: #7b4fc9;
+  --vk-verify: #b7791f;
+}
+
+/* ---------- Light scheme ---------- */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--vk-navy-800);
+  --md-primary-fg-color--light: var(--vk-navy-600);
+  --md-primary-fg-color--dark: var(--vk-navy-900);
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #9a6c12;          /* darker gold: 4.9:1 on white */
+  --md-typeset-a-color: #24409a;
+
+  --vk-surface: #ffffff;
+  --vk-surface-2: #f4f6fc;
+  --vk-line: #dde3f2;
+  --vk-muted: #56607a;
+  --vk-heading: var(--vk-navy-800);
+  --vk-gold-text: #8a5f0c;
+  --vk-hero-bg: linear-gradient(160deg, var(--vk-navy-800) 0%, var(--vk-navy-700) 60%, #33276a 100%);
+  --vk-hero-fg: var(--vk-silver-100);
+}
+
+/* ---------- Dark scheme (default) ---------- */
+[data-md-color-scheme="slate"] {
+  --md-hue: 228;
+  --md-default-bg-color: #10152b;
+  --md-default-bg-color--light: #10152bcc;
+  --md-default-fg-color: #e7ebf7;
+  --md-default-fg-color--light: #b9c2da;
+  --md-default-fg-color--lighter: #8792b0;
+  --md-default-fg-color--lightest: #2a3354;
+  --md-code-bg-color: #18203f;
+  --md-primary-fg-color: var(--vk-navy-900);
+  --md-primary-fg-color--light: var(--vk-navy-700);
+  --md-primary-fg-color--dark: #090d20;
+  --md-primary-bg-color: var(--vk-silver-100);
+  --md-accent-fg-color: var(--vk-gold-300);
+  --md-typeset-a-color: #9fb8f5;
+
+  --vk-surface: #161d3a;
+  --vk-surface-2: #1b2347;
+  --vk-line: #2a3460;
+  --vk-muted: #a3acc8;
+  --vk-heading: #f1f4fc;
+  --vk-gold-text: var(--vk-gold-300);
+  --vk-hero-bg: linear-gradient(160deg, #0b1027 0%, var(--vk-navy-800) 55%, #2a1f5c 100%);
+  --vk-hero-fg: var(--vk-silver-100);
+}
+
+/* ---------- Typography ---------- */
+.md-typeset h1 {
+  font-family: var(--vk-font-display);
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: var(--vk-heading);
+  text-wrap: balance;
+  margin-bottom: .6em;
+}
+.md-typeset h2 {
+  font-weight: 700;
+  color: var(--vk-heading);
+  padding-bottom: .25em;
+  border-bottom: 1px solid var(--vk-line);
+  text-wrap: balance;
+}
+.md-typeset h3 { font-weight: 600; color: var(--vk-heading); }
+.md-typeset { line-height: 1.7; }
+.md-typeset p:not(.admonition-title), .md-typeset li { max-width: 75ch; }
+.md-header__title { font-family: var(--vk-font-display); font-weight: 700; letter-spacing: .02em; }
+.md-header__button.md-logo img { height: 2rem; width: auto; }
+.md-tabs__link { font-weight: 600; opacity: .85; }
+
+/* ---------- Tables ---------- */
+.md-typeset table:not([class]) {
+  border: 1px solid var(--vk-line);
+  border-radius: var(--vk-radius-sm);
+  font-size: .78rem;
+}
+.md-typeset table:not([class]) th {
+  background: var(--vk-surface-2);
+  color: var(--vk-heading);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.md-typeset table:not([class]) tbody tr:nth-child(even) { background: color-mix(in srgb, var(--vk-surface-2) 55%, transparent); }
+.md-typeset table:not([class]) td { vertical-align: middle; }
+.md-typeset table:not([class]) img { vertical-align: middle; margin-right: .35em; }
+.md-typeset td .vk-num, .md-typeset .vk-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* ---------- Status badges ----------
+   Usage: <span class="vk-badge vk-badge--live">Live</span>                 */
+.md-typeset .vk-badge {
+  display: inline-flex; align-items: center; gap: .3em;
+  font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  padding: .25em .7em; border-radius: 999px; line-height: 1.4;
+  color: #fff; background: var(--vk-soon); vertical-align: middle;
+}
+.md-typeset .vk-badge--live     { background: var(--vk-live); }
+.md-typeset .vk-badge--seasonal { background: var(--vk-seasonal); }
+.md-typeset .vk-badge--soon     { background: var(--vk-soon); }
+.md-typeset .vk-badge--custom   { background: var(--vk-custom); }
+.md-typeset .vk-badge--verify   { background: var(--vk-verify); }
+.md-typeset .vk-badges { display: flex; flex-wrap: wrap; gap: .4rem; margin: -.6em 0 1.2em; }
+
+/* ---------- At-a-glance box ----------
+   <div class="vk-glance" markdown>
+   <div><span>Level</span>80+</div> ...
+   </div>                                                                  */
+.md-typeset .vk-glance {
+  display: flex; flex-wrap: wrap;
+  gap: 1px; background: var(--vk-line);
+  border: 1px solid var(--vk-line); border-radius: var(--vk-radius); overflow: hidden;
+  margin: 1.2em 0 1.6em;
+}
+.md-typeset .vk-glance > div { flex: 1 1 9.5rem; background: var(--vk-surface); padding: .7rem .9rem; font-weight: 600; min-width: 0; }
+.md-typeset .vk-glance > div > span {
+  display: block; font-size: .62rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+  color: var(--vk-muted); margin-bottom: .2rem;
+}
+
+/* ---------- NPC card ----------
+   <div class="vk-npc" markdown>
+   ![Poring Coin Trader](...){ .vk-npc__img }
+   <div class="vk-npc__body" markdown> **Name** ... `/navi ...` </div>
+   </div>                                                                  */
+.md-typeset .vk-npc {
+  display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 1.1rem; align-items: center;
+  background: var(--vk-surface); border: 1px solid var(--vk-line);
+  border-left: 3px solid var(--vk-gold-500);
+  border-radius: var(--vk-radius); padding: 1rem 1.1rem; margin: 1.2em 0;
+}
+.md-typeset .vk-npc img { border-radius: var(--vk-radius-sm); max-height: 11rem; width: auto; margin: 0 auto; display: block; }
+.md-typeset .vk-npc__body > :first-child { margin-top: 0; }
+.md-typeset .vk-npc__body > :last-child { margin-bottom: 0; }
+.md-typeset .vk-npc__label { font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--vk-gold-text); margin: 0; }
+.md-typeset .vk-npc__name { font-size: 1.05rem; font-weight: 700; color: var(--vk-heading); margin: .1rem 0 .5rem; }
+@media screen and (max-width: 40em) {
+  .md-typeset .vk-npc { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Item chip ----------
+   <span class="vk-item"><img src="..." alt="">Poring Coin<small>7539</small></span> */
+.md-typeset .vk-item { display: inline-flex; align-items: center; gap: .35em; white-space: nowrap; }
+.md-typeset .vk-item img { width: 24px; height: 24px; image-rendering: pixelated; margin: 0; }
+.md-typeset .vk-item small { color: var(--vk-muted); font-variant-numeric: tabular-nums; }
+.md-typeset .vk-item small::before { content: "#"; }
+
+/* ---------- Feature / section cards (Material grid cards) ---------- */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  background: var(--vk-surface);
+  border: 1px solid var(--vk-line);
+  border-radius: var(--vk-radius);
+  transition: border-color .15s ease, transform .15s ease;
+}
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ul > li:focus-within {
+  border-color: var(--vk-gold-500);
+  box-shadow: none;
+}
+.md-typeset .grid.cards .vk-card-title { font-weight: 700; color: var(--vk-heading); font-size: .95rem; }
+.md-typeset .grid.cards .twemoji, .md-typeset .grid.cards .lg { color: var(--vk-gold-text); }
+.md-typeset .grid.cards a.vk-more { font-weight: 600; font-size: .75rem; }
+
+/* ---------- Homepage hero ---------- */
+.md-typeset .vk-hero {
+  background: var(--vk-hero-bg);
+  color: var(--vk-hero-fg);
+  border-radius: var(--vk-radius);
+  padding: 2.2rem 2rem 2rem;
+  margin: 0 0 2rem;
+  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.5rem; align-items: center;
+}
+.md-typeset .vk-hero img { width: 100%; max-width: 26rem; height: auto; display: block; margin: 0 auto; }
+.md-typeset .vk-hero h1 { color: #fff; margin: 0 0 .4rem; font-size: 1.9rem; }
+.md-typeset .vk-hero p { color: var(--vk-silver-300); margin: 0 0 1.1rem; }
+.md-typeset .vk-hero .vk-facts { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.3rem; padding: 0; list-style: none; }
+.md-typeset .vk-hero .vk-facts li {
+  margin: 0; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--vk-gold-300); border: 1px solid color-mix(in srgb, var(--vk-gold-300) 45%, transparent);
+  padding: .25em .7em; border-radius: 999px;
+}
+.md-typeset .vk-hero .md-button { margin: 0 .4rem .5rem 0; }
+@media screen and (max-width: 50em) {
+  .md-typeset .vk-hero { grid-template-columns: minmax(0, 1fr); padding: 1.5rem 1.2rem; }
+  .md-typeset .vk-hero > :last-child { order: -1; }
+  .md-typeset .vk-hero h1 { font-size: 1.5rem; }
+}
+
+/* ---------- Buttons ---------- */
+.md-typeset .md-button { border-radius: var(--vk-radius-sm); font-weight: 700; }
+.md-typeset .md-button--primary {
+  background: var(--vk-gold-400); border-color: var(--vk-gold-400); color: var(--vk-navy-900);
+}
+.md-typeset .md-button--primary:hover, .md-typeset .md-button--primary:focus {
+  background: var(--vk-gold-300); border-color: var(--vk-gold-300); color: var(--vk-navy-900);
+}
+.md-typeset .vk-hero .md-button:not(.md-button--primary) { color: #fff; border-color: color-mix(in srgb, #fff 55%, transparent); }
+.md-typeset .vk-hero .md-button:not(.md-button--primary):hover { background: rgba(255,255,255,.1); }
+
+/* ---------- New-player path (numbered: it is a real sequence) ---------- */
+.md-typeset ol.vk-path { counter-reset: vkstep; display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .8rem; margin: 1rem 0 2rem; padding: 0; list-style: none; }
+.md-typeset ol.vk-path > li {
+  counter-increment: vkstep; margin: 0; padding: 1rem 1rem 1rem 3.2rem; position: relative;
+  background: var(--vk-surface); border: 1px solid var(--vk-line); border-radius: var(--vk-radius); min-width: 0;
+}
+.md-typeset .vk-path > li::before {
+  content: counter(vkstep); position: absolute; left: 1rem; top: 1rem;
+  width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 700; font-size: .8rem; background: var(--vk-gold-400); color: var(--vk-navy-900);
+}
+.md-typeset .vk-path strong { display: block; color: var(--vk-heading); }
+
+/* ---------- Latest patch / event strip ---------- */
+.md-typeset .vk-split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; margin: 1rem 0 2rem; }
+.md-typeset .vk-panel { background: var(--vk-surface); border: 1px solid var(--vk-line); border-radius: var(--vk-radius); padding: 1.1rem 1.2rem; min-width: 0; }
+.md-typeset .vk-panel > h3 { margin-top: 0; }
+.md-typeset .vk-panel ul { margin-bottom: .5rem; }
+@media screen and (max-width: 50em) { .md-typeset .vk-split { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Custom admonitions ----------
+   !!! verify "Needs confirmation"   (wiki facts awaiting admin / script check)
+   !!! npc, !!! reward, !!! added / changed / fixed / balance (patch notes)    */
+:root {
+  --md-admonition-icon--verify:  url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>');
+  --md-admonition-icon--reward:  url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8h1a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM9 5a1 1 0 0 1 1 1v1H9a1 1 0 0 1 0-2zm5 1a1 1 0 1 1 1 1h-1V6z"/></svg>');
+  --md-admonition-icon--added:   url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>');
+  --md-admonition-icon--changed: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 6V3L8 7l4 4V8a4 4 0 0 1 4 4h2a6 6 0 0 0-6-6zm-4 6H6a6 6 0 0 0 6 6v3l4-4-4-4v3a4 4 0 0 1-4-4z"/></svg>');
+  --md-admonition-icon--fixed:   url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg>');
+  --md-admonition-icon--balance: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 4 7v2h16V7l-8-4zM5 10l-3 6a3 3 0 0 0 6 0l-3-6zm14 0-3 6a3 3 0 0 0 6 0l-3-6zM11 10v9H7v2h10v-2h-4v-9h-2z"/></svg>');
+}
+.md-typeset .admonition.verify,  .md-typeset details.verify  { border-color: var(--vk-verify); }
+.md-typeset .verify  > .admonition-title, .md-typeset .verify  > summary { background-color: color-mix(in srgb, var(--vk-verify) 14%, transparent); }
+.md-typeset .verify  > .admonition-title::before, .md-typeset .verify > summary::before { background-color: var(--vk-verify); -webkit-mask-image: var(--md-admonition-icon--verify); mask-image: var(--md-admonition-icon--verify); }
+
+.md-typeset .admonition.reward,  .md-typeset details.reward  { border-color: var(--vk-gold-500); }
+.md-typeset .reward  > .admonition-title, .md-typeset .reward  > summary { background-color: color-mix(in srgb, var(--vk-gold-500) 14%, transparent); }
+.md-typeset .reward  > .admonition-title::before, .md-typeset .reward > summary::before { background-color: var(--vk-gold-500); -webkit-mask-image: var(--md-admonition-icon--reward); mask-image: var(--md-admonition-icon--reward); }
+
+.md-typeset .admonition.added,   .md-typeset details.added   { border-color: var(--vk-live); }
+.md-typeset .added   > .admonition-title, .md-typeset .added   > summary { background-color: color-mix(in srgb, var(--vk-live) 14%, transparent); }
+.md-typeset .added   > .admonition-title::before, .md-typeset .added > summary::before { background-color: var(--vk-live); -webkit-mask-image: var(--md-admonition-icon--added); mask-image: var(--md-admonition-icon--added); }
+
+.md-typeset .admonition.changed, .md-typeset details.changed { border-color: #3d6fd6; }
+.md-typeset .changed > .admonition-title, .md-typeset .changed > summary { background-color: color-mix(in srgb, #3d6fd6 14%, transparent); }
+.md-typeset .changed > .admonition-title::before, .md-typeset .changed > summary::before { background-color: #3d6fd6; -webkit-mask-image: var(--md-admonition-icon--changed); mask-image: var(--md-admonition-icon--changed); }
+
+.md-typeset .admonition.fixed,   .md-typeset details.fixed   { border-color: var(--vk-soon); }
+.md-typeset .fixed   > .admonition-title, .md-typeset .fixed   > summary { background-color: color-mix(in srgb, var(--vk-soon) 14%, transparent); }
+.md-typeset .fixed   > .admonition-title::before, .md-typeset .fixed > summary::before { background-color: var(--vk-soon); -webkit-mask-image: var(--md-admonition-icon--fixed); mask-image: var(--md-admonition-icon--fixed); }
+
+.md-typeset .admonition.balance, .md-typeset details.balance { border-color: var(--vk-custom); }
+.md-typeset .balance > .admonition-title, .md-typeset .balance > summary { background-color: color-mix(in srgb, var(--vk-custom) 14%, transparent); }
+.md-typeset .balance > .admonition-title::before, .md-typeset .balance > summary::before { background-color: var(--vk-custom); -webkit-mask-image: var(--md-admonition-icon--balance); mask-image: var(--md-admonition-icon--balance); }
+
+/* ---------- Related guides footer block ---------- */
+.md-typeset .vk-related { border-top: 1px solid var(--vk-line); margin-top: 2.5rem; padding-top: 1rem; }
+.md-typeset .vk-related h2 { border: 0; font-size: .95rem; text-transform: uppercase; letter-spacing: .07em; color: var(--vk-muted); }
+
+/* ---------- Announcement bar ---------- */
+.md-banner { background: var(--vk-navy-900); color: var(--vk-silver-100); }
+.md-banner a { color: var(--vk-gold-300); }
+.md-banner a:hover, .md-banner a:focus { color: #fff; }
+
+/* ---------- Media ---------- */
+.md-typeset img { border-radius: 4px; }
+.md-typeset .vk-banner { width: 100%; height: auto; border-radius: var(--vk-radius); }
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .grid.cards > ul > li { transition: none; }
+}
