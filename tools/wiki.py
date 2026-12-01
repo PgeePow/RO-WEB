@@ -96,8 +96,8 @@ def cmd_new(a: argparse.Namespace) -> int:
     target.write_text(header + starter, encoding="utf-8", newline="\n")
     ok(f"Created {rel(target)}")
     print(f"\nNext:\n  1. Fill in every <...> value in {rel(target)}\n"
-          f"  2. python tools/wiki.py build {rel(target)} --nav mkdocs.preview.yml\n"
-          f"  3. mkdocs serve -f mkdocs.preview.yml   (preview at http://127.0.0.1:8000)")
+          f"  2. python tools/wiki.py build {rel(target)} --nav mkdocs.yml\n"
+          f"  3. mkdocs serve   (preview at http://127.0.0.1:8000)")
     return 0
 
 
@@ -587,7 +587,7 @@ def main(argv=None) -> int:
     b = sub.add_parser("build", help="build Markdown pages from YAML in content/")
     b.add_argument("files", nargs="*")
     b.add_argument("--all", action="store_true", help="rebuild every file in content/")
-    b.add_argument("--nav", metavar="CONFIG", help="also add the page to this config's menu, e.g. mkdocs.preview.yml")
+    b.add_argument("--nav", metavar="CONFIG", help="also add the page to this config's menu, e.g. mkdocs.yml")
     b.add_argument("--announce", metavar="CONFIG", help="patch pages: point the announcement bar in CONFIG at this patch")
     b.add_argument("--force", action="store_true", help="replace an existing hand-written page")
     b.add_argument("--dry-run", action="store_true", help="print the page instead of writing it")

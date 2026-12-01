@@ -8,7 +8,9 @@
 
 {#- Browser-tab / search-engine title: drop the menu emoji ("🌌 Stat Disciplines" -> "Stat Disciplines") -#}
 {% block htmltitle %}
-  {% if page.meta and page.meta.title %}
+  {% if page.url in ("", "./", "index.html") %}
+    <title>{{ config.site_name }}</title>
+  {% elif page.meta and page.meta.title %}
     <title>{{ page.meta.title }} - {{ config.site_name }}</title>
   {% elif page.title and not page.is_homepage %}
     {% set t = page.title | striptags %}

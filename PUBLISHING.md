@@ -25,13 +25,12 @@ After that, start each session with `.\venv\Scripts\activate`.
 ## The everyday loop
 
 1. **Describe** the page in a YAML file under `content/`.
-2. **Build** it: `python tools/wiki.py build content/<section>/<page>.yml --nav mkdocs.preview.yml`
+2. **Build** it: `python tools/wiki.py build content/<section>/<page>.yml --nav mkdocs.yml`
 3. **Check** it: `python tools/wiki.py check --changed`
-4. **Preview** it: `mkdocs serve -f mkdocs.preview.yml`, then open http://127.0.0.1:8000
+4. **Preview** it: `mkdocs serve`, then open http://127.0.0.1:8000
 5. **Publish**: commit on a branch, open a pull request, merge into `main`.
 
-> Until Phase 5 (page migration) is merged, the live site still uses `mkdocs.yml`
-> and the old pages. Use `mkdocs.preview.yml` to see the new layout.
+> Merging into `main` publishes the site automatically, usually within two minutes.
 
 ---
 
@@ -42,7 +41,7 @@ After that, start each session with `.\venv\Scripts\activate`.
 ```powershell
 python tools/wiki.py new patch v4-3
 # fill in content/updates/v4-3.yml
-python tools/wiki.py build content/updates/v4-3.yml --nav mkdocs.preview.yml --announce mkdocs.preview.yml
+python tools/wiki.py build content/updates/v4-3.yml --nav mkdocs.yml --announce mkdocs.yml
 ```
 
 `--nav` adds the patch to the top of the Patch Notes menu (under its year).
@@ -138,7 +137,7 @@ Worked examples converted from real pages:
 | `description` | One sentence shown in Google results. |
 | `section` | `start`, `server`, `guides`, `instances`, `economy`, `events`, `cash-shop`, `updates` or `community` |
 | `icon` | Optional emoji shown before the page name in the menu, e.g. `icon: "🎯"`. Keep one per page, and reuse the same emoji for pages of the same kind (🥚 for every Egg Scroll). |
-| `category` | Features tab only. The group the page sits in: `Town Services`, `Quests`, `Systems`, `Trading` or `Server Changes`. A new name creates a new group. Also add the page to the Features landing page (`docs/_prototype/features/index.md`). |
+| `category` | Features tab only. The group the page sits in: `Town Services`, `Quests`, `Systems`, `Trading` or `Server Changes`. A new name creates a new group. Also add the page to the Features landing page (`docs/features/index.md`). |
 | `status` | `live`, `seasonal`, `soon` or `retired`. Shown as a badge. |
 | `custom` | `true` adds a "Custom system" badge. |
 | `last_verified` | Date you last checked the page against the server scripts, or `null`. |
@@ -221,7 +220,7 @@ image under 0.5 MB. `check` warns above that.
 ```powershell
 python tools/wiki.py check --changed     # only what you changed on this branch
 python tools/wiki.py check               # the whole wiki
-python tools/wiki.py check --config mkdocs.preview.yml   # compare against the new menu
+python tools/wiki.py check --config mkdocs.preview.yml   # include the design-sample pages
 ```
 
 | Level | What it means | Examples |
@@ -250,5 +249,5 @@ They get fixed as pages are migrated in Phase 5.
 | `docs/stylesheets/valkaria.css` | Colours and components. |
 | `overrides/` | Small theme additions (announcement bar). |
 | `mkdocs.yml` | Live site config. |
-| `mkdocs.preview.yml` | New layout and menu (until Phase 5 is merged). |
+| `mkdocs.preview.yml` | Live config plus the design-sample pages in `docs/_prototype/`. |
 | `planning/` | Audit follow-up, page migration map, design notes. |

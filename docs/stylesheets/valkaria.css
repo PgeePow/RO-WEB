@@ -300,3 +300,7 @@
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .grid.cards > ul > li { transition: none; }
 }
+
+/* ---------- Legacy: feature rows on welcome.md (old homepage, kept at /welcome/) ---------- */
+.md-typeset .custom-feature { display: flex; align-items: center; gap: 10px; }
+.md-typeset .custom-feature .icon { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; font-size: 30px; }

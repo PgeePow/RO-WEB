@@ -1,79 +1,67 @@
-site_name: VALRO Documentations
-site_url: https://valkariaro.com
+# ValkariaRO Wiki: live site config. Deployed by .github/workflows/ci.yml on every push to main.
+# Local preview:  mkdocs serve   (http://127.0.0.1:8000)
+site_name: ValkariaRO Wiki
+site_url: https://wiki.valkariaro.com/
+site_description: Player guides, server information and patch notes for ValkariaRO, a classic Pre-Renewal Ragnarok Online server.
 
-# Phase 2 design prototypes are only built by mkdocs.preview.yml
+# Design samples ("new layout" pages) are only built by mkdocs.preview.yml
 exclude_docs: |
   _prototype/
 
 theme:
   name: material
-
-  palette: 
-    # Palette toggle for light mode
-    - scheme: default
-      primary: black
+  custom_dir: overrides
+  logo: assets/brand/logo-header.png
+  favicon: assets/brand/favicon.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-7 
-        name: Switch to dark mode
-
-    # Palette toggle for dark mode
-    - scheme: slate
-      primary: black
-      toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
   features:
     - navigation.instant
     - navigation.instant.progress
-    - navigation.instant.preview
     - navigation.tracking
-    - navigation.sections
-   # - navigation.expand
-    - toc.integrate
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
     - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
     - content.tabs.link
-   # - navigation.indexes
-  
-nav:
-  - ValRO Guides:
-    - 👋 Welcome To Valkaria : index.md
-    - ℹ️ Server Info: server-info.md
-    - 🚩 Getting Started: getting-started.md
-    - 🕒 Changelog: changelog/main.md
-  - Server features:
-    - ⚡️ Random Options: random-option.md
-    - 💸 Adjusted Price: adjusted-price.md
-    - 🃏 Card Trader: card-trader.md
-    - 🪙 Coin System: coin-system.md
-    - 🦜 Cute Pets: cute-pet.md
-    - 📜 Daily Quests: daily-quest.md
-    - 🩹 Healer : healer.md
-    - 🎯 Hunting Missions: hunting-mission.md
-    - 💪 MVP Features: mvp-features.md
-    - 🌀 Warper System: warper-quest.md
-    - 👹 Headgear Quest : headgear-quest.md
-    - 🛍️ Cash Shop: cashshop/mainpage.md
-  - Custom Features:
-    - 🧙‍♂️ Class Changes: class-changes.md
-    - 🃏 Card Changes: card-changes.md
-    - 🐉 Stats Discipline: stat-discipline.md
-    - 🧱 Endless Cellar: endless-cellar.md
-    - 🎃 Halloween Event: halloween.md
-    - 🧸 Horror Toy Factory: horrortoyfactory.md
-    - 🤖 Mechromatrix: mecho.md
-    - ⚜️ King of Emperium: koe.md
-  - Economy Guides:
-    - 📈 Marketplace: marketplace.md
-    - 🔎 Mystery Market: mysterymarket.md
-    - 💰 Vendor: vendor.md
-  - Troubleshooting:
-    - 📕 Rules: rules.md 
-    - 🛠️ Common Issues: troubleshoot.md
-    - 💡 Support Us: supportus.md
-  - Community:
-    - 🌐 Discord: https://discord.gg/Zb4jgkEbhr
-    - 🖼️ Streamer Program: streamer-program.md
-  
+    - announce.dismiss
+
+extra:
+  announce:
+    text: "Patch v4.2 is live: Scaraba Dungeon, Duel System and more."
+    link: changelog/27nov26-change-log/
+    link_text: Read the patch notes
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/5sdvj8sPYg
+      name: ValkariaRO Discord
+
+extra_css:
+  - stylesheets/neoteroi-mkdocs.min.css
+  - stylesheets/neoteroi-timeline.css
+  - stylesheets/valkaria.css
+
 markdown_extensions:
   - neoteroi.timeline
   - admonition
@@ -87,13 +75,93 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  
+
 plugins:
    - glightbox
    - search
 
-extra_css:
-  - stylesheets/extra.css
-  - stylesheets/neoteroi-mkdocs.css
-  - stylesheets/neoteroi-timeline.css
-  - stylesheets/neoteroi-mkdocs.min.css
+nav:
+  - Welcome:
+      - index.md
+      - "ℹ️ Server Information": server-info.md
+      - "📖 Rules & Policies": rules.md
+      - "🚀 Download & Install": download.md
+      - "🎥 Streamer Program": streamer-program.md
+      - "👾 Discord ↗": https://discord.gg/5sdvj8sPYg
+  - Getting Started:
+      - "⭐ Your First Steps": getting-started.md
+      - "🛟 Troubleshooting": troubleshoot.md
+  - Features:
+      - features/index.md
+      - Town Services:
+          - "🌀 Warper": warper-quest.md
+          - "🩹 Healer & Buffs": healer.md
+      - Quests:
+          - "🎉 Repeatable Quests": daily-quest.md
+          - "🎯 Hunting Missions": hunting-mission.md
+          - "👒 Headgear Quests": headgear-quest.md
+          - "🌌 Stat Disciplines": stat-discipline.md
+          - "🤖 Mechromatrix Protocol": mecho.md
+      - Systems:
+          - "🐾 Pet System": cute-pet.md
+          - "🎲 Random Options": random-option.md
+          - "🪙 Poring Coins": coin-system.md
+          - "🃏 Card Trader": card-trader.md
+          - "👕 Costume Converter": costume-converter.md
+      - Trading:
+          - "💰 Vending & Buying Stores": vendor.md
+          - "🛒 Marketplace": marketplace.md
+          - "🏷️ Adjusted Sell Prices": adjusted-price.md
+      - Server Changes:
+          - "🔮 Class Changes": class-changes.md
+          - "🃏 Card Changes": card-changes.md
+          - "👹 MVP Behaviour": mvp-features.md
+  - Instances & Events:
+      - Instances:
+          - "🕳️ Endless Cellar": endless-cellar.md
+          - "🧸 Horror Toy Factory": horrortoyfactory.md
+      - Events:
+          - "👑 King of Emperium": koe.md
+          - "🎃 Halloween (seasonal)": halloween.md
+  - Cash Shop:
+      - "💎 Cash Shop": cashshop/mainpage.md
+      - "🎁 Mystery Market": mysterymarket.md
+      - Egg Scrolls:
+          - "🥚 Ravenshade": cashshop/ravenshade/main.md
+          - "🥚 Wyrdweave": cashshop/wyrdweave/main.md
+          - "🥚 Oathbound": cashshop/oathbound/main.md
+          - "🥚 Omenborne": cashshop/omenborne/main.md
+          - "🥚 Imperium": cashshop/Imperium/main.md
+          - "🥚 Cha Cosmetics": cashshop/chacosmetics/main.md
+          - "🥚 Dark Lord Cloak": cashshop/dlcloak/main.md
+          - "🥚 Dark Lord Manteau": cashshop/dlmanteau/main.md
+          - "🥚 Everfrost": cashshop/everfrost/main.md
+          - "🥚 Mechromatrix": cashshop/mechomatrix/main.md
+          - "🥚 Wicked Whisper": cashshop/wickedwhisper/main.md
+      - Donations:
+          - "🌳 Support the Server": supportus.md
+          - "💝 Donate via Sociabuzz": donate/sbuzz.md
+  - Patch Notes:
+      - "📜 All Patch Notes": changelog/main.md
+      - "🗺️ Roadmap": roadmap.md
+      - "2026":
+          - v4.2: changelog/27nov26-change-log.md
+          - v4.1: changelog/05nov26-change-log.md
+          - v4.0: changelog/02oct26-change-log.md
+          - 13 June 2026: changelog/12june26-change-log.md
+          - v3.4a: changelog/30May26-change-log.md
+          - Dev Blog April 2026: changelog/apr26-change-log.md
+          - v2.9: changelog/19feb26-change-log.md
+          - 20 January 2026: changelog/20jan26-change-log.md
+          - v2.7: changelog/6jan26-change-log.md
+      - "2025":
+          - v2.6: changelog/dec2-change-log.md
+          - v2.5: changelog/dec-change-log.md
+          - v2.4: changelog/nov-change-log.md
+          - v2.3: changelog/oct-change-log.md
+          - 11 September 2025: changelog/sept-change-log.md
+          - v1.4: changelog/may-change-log.md
+          - v1.3: changelog/apr-change-log4.md
+          - v1.2: changelog/apr-change-log3.md
+          - v1.1: changelog/apr-change-log2.md
+          - v1.0: changelog/apr-change-log.md
