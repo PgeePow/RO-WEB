@@ -20,7 +20,7 @@ We are committed to:
 > *Content listed here is subject to change.*
 
 
-### 📢 ValkariaRO Patch v4.2
+### 📢 ValkariaRO Patch v4.2 
 **Release Date:** [Insert Release Date]
 **Status:** Live
 
