@@ -1,0 +1,57 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{{ m.glance(page.glance) }}
+{%- if page.how %}
+
+## How to get it
+{{ m.steps(page.how) if page.how is not string else page.how }}
+{%- endif %}
+
+## {{ page.items_title or "Items" }}
+
+<div class="grid cards" markdown>
+{% for i in page.items %}
+-   {% if i.image %}![{{ i.name }}]({{ asset(i.image) }}){% endif %} __{{ i.name }}__
+
+    ---
+{%- if i.slot %}
+
+    **{{ i.slot }}**
+{%- endif %}
+{%- if i.flavour %}
+
+    *{{ i.flavour }}*
+{%- endif %}
+
+    - **Item ID:** {{ i.id }}
+{%- if i.tradeable is not none %}
+    - **{{ "Tradeable" if i.tradeable else "Untradeable" }}**
+{%- endif %}
+{%- if i.stats %}
+    - **Stats:** {{ i.stats }}
+{%- endif %}
+{%- if i.preview_url %}
+    - **Preview:** [Divine-Pride]({{ i.preview_url }})
+{%- endif %}
+{%- if i.worn_image %}
+
+    ![{{ i.name }} worn]({{ asset(i.worn_image) }}){ loading=lazy }
+{%- endif %}
+{% endfor %}
+</div>
+
+## Summary
+
+| Item ID | Name | Slot |{% if page.items | selectattr("stats") | list %} Stats |{% endif %}
+|---|---|---|{% if page.items | selectattr("stats") | list %}---|{% endif %}
+{%- for i in page.items %}
+| <span class="vk-num">{{ i.id }}</span> | {{ i.name }} | {{ i.slot or "" }} |{% if page.items | selectattr("stats") | list %} {{ i.stats or "" }} |{% endif %}
+{%- endfor %}
+{%- if page.limitations %}
+
+## Notes
+{{ m.bullets(page.limitations) }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

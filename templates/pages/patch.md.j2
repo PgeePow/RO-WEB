@@ -1,0 +1,46 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.front_matter(page) }}
+
+# {{ page.title }}
+
+<div class="vk-glance" markdown>
+<div><span>Version</span>{{ page.version }}</div>
+<div><span>Released</span>{{ page.date or "Date to be confirmed" }}</div>
+</div>
+
+{{ page.summary }}
+{%- if page.highlights %}
+
+## Highlights
+{{ m.bullets(page.highlights) }}
+{%- endif %}
+{%- set kinds = [("added", "New content"), ("changed", "Changes & improvements"), ("balance", "Balance"), ("fixed", "Fixes")] %}
+{%- for key, heading in kinds %}
+{%- if page[key] %}
+
+## {{ heading }}
+{%- for e in page[key] %}
+
+!!! {{ key }} "{{ e.title }}"
+{%- if e.text %}
+    {{ e.text | indent(4) }}
+{%- endif %}
+{%- if e.points %}
+{% for p in e.points %}
+    - {{ p }}
+{%- endfor %}
+{%- endif %}
+{%- if e.table %}
+
+    | {{ e.table.columns | join(" | ") }} |
+    |{% for c in e.table.columns %}---|{% endfor %}
+{%- for row in e.table.rows %}
+    | {{ row | join(" | ") }} |
+{%- endfor %}
+{%- endif %}
+{%- endfor %}
+{%- endif %}
+{%- endfor %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

@@ -1,0 +1,125 @@
+# ValkariaRO Wiki — page migration map (Phase 2 proposal)
+#
+# One entry per existing Markdown page (72). This file drives Phase 5:
+#   - `new` is where the page will live after migration (relative to docs/)
+#   - every `old` URL gets a redirect to `new` via mkdocs-redirects, so no link breaks
+#   - action: move      -> file moves, content kept, redirect added
+#             keep      -> file stays where it is
+#             redirect  -> placeholder/draft page; removed and redirected (awaiting admin OK)
+#             fill      -> page exists but is empty; needs content from the admin
+#
+# Patch notes are named by patch VERSION, not date, because several old files have
+# no reliable release date. Dates go into front matter once confirmed.
+
+sections:
+  start:     { title: Getting Started,        path: start/ }
+  server:    { title: Server Information,     path: server/ }
+  guides:    { title: Gameplay Guides,        path: guides/ }
+  instances: { title: Instances,              path: instances/ }
+  economy:   { title: Items & Economy,        path: economy/ }
+  events:    { title: Events & Competition,   path: events/ }
+  cashshop:  { title: Cash Shop & Cosmetics,  path: cash-shop/ }
+  updates:   { title: Updates & News,         path: updates/ }
+  community: { title: Help & Community,       path: community/ }
+
+pages:
+  # ---------------- Getting Started
+  - { old: index.md,                     new: index.md,                              section: start,     action: keep }
+  - { old: download.md,                  new: start/download.md,                     section: start,     action: move }
+  - { old: getting-started.md,           new: start/first-steps.md,                  section: start,     action: move }
+  - { old: faq.md,                       new: start/faq.md,                          section: start,     action: fill }
+  - { old: troubleshoot.md,              new: start/troubleshooting.md,              section: start,     action: move }
+
+  # ---------------- Server Information
+  - { old: server-info.md,               new: server/rates-and-settings.md,          section: server,    action: move, note: "commands table split into server/commands.md" }
+  - { old: rules.md,                     new: server/rules.md,                       section: server,    action: move }
+  - { old: class-changes.md,             new: server/class-changes.md,               section: server,    action: move }
+  - { old: card-changes.md,              new: server/card-changes.md,                section: server,    action: move }
+  - { old: mvp-features.md,              new: server/mvp-behaviour.md,               section: server,    action: move }
+
+  # ---------------- Gameplay Guides
+  - { old: daily-quest.md,               new: guides/repeatable-quests.md,           section: guides,    action: move }
+  - { old: hunting-mission.md,           new: guides/hunting-missions.md,            section: guides,    action: move }
+  - { old: headgear-quest.md,            new: guides/headgear-quests.md,             section: guides,    action: move }
+  - { old: stat-discipline.md,           new: guides/stat-disciplines.md,            section: guides,    action: move }
+  - { old: warper-quest.md,              new: guides/warper.md,                      section: guides,    action: move }
+  - { old: healer.md,                    new: guides/healer.md,                      section: guides,    action: move }
+  - { old: cute-pet.md,                  new: guides/pets.md,                        section: guides,    action: move }
+
+  # ---------------- Quests & Instances
+  - { old: endless-cellar.md,            new: instances/endless-cellar.md,           section: instances, action: move }
+  - { old: horrortoyfactory.md,          new: instances/horror-toy-factory.md,       section: instances, action: move }
+  - { old: mecho.md,                     new: guides/mechromatrix-protocol.md,       section: guides,    action: move, note: "quest that ends in a mini instance; listed under Guides > Quests" }
+
+  # ---------------- Items & Economy
+  - { old: random-option.md,             new: economy/random-options.md,             section: economy,   action: move }
+  - { old: coin-system.md,               new: economy/poring-coins.md,               section: economy,   action: move }
+  - { old: card-trader.md,               new: economy/card-trader.md,                section: economy,   action: move }
+  - { old: costume-converter.md,         new: economy/costume-converter.md,          section: economy,   action: move }
+  - { old: adjusted-price.md,            new: economy/adjusted-sell-prices.md,       section: economy,   action: move }
+  - { old: vendor.md,                    new: economy/vending.md,                    section: economy,   action: move }
+  - { old: marketplace.md,               new: economy/marketplace.md,                section: economy,   action: move }
+
+  # ---------------- Events & Competition
+  - { old: koe.md,                       new: events/king-of-emperium.md,            section: events,    action: move }
+  - { old: halloween.md,                 new: events/seasonal/halloween.md,          section: events,    action: move, note: "mark Seasonal; archive after event (admin to confirm year)" }
+
+  # ---------------- Cash Shop & Cosmetics
+  - { old: cashshop/mainpage.md,         new: cash-shop/index.md,                    section: cashshop,  action: move }
+  - { old: mysterymarket.md,             new: cash-shop/mystery-market.md,           section: cashshop,  action: move }
+  - { old: supportus.md,                 new: cash-shop/donations.md,                section: cashshop,  action: move }
+  - { old: donate/sbuzz.md,              new: cash-shop/donate-sociabuzz.md,         section: cashshop,  action: move }
+  - { old: cashshop/ravenshade/main.md,  new: cash-shop/egg-scrolls/ravenshade.md,   section: cashshop,  action: move }
+  - { old: cashshop/wyrdweave/main.md,   new: cash-shop/egg-scrolls/wyrdweave.md,    section: cashshop,  action: move }
+  - { old: cashshop/oathbound/main.md,   new: cash-shop/egg-scrolls/oathbound.md,    section: cashshop,  action: move }
+  - { old: cashshop/omenborne/main.md,   new: cash-shop/egg-scrolls/omenborne.md,    section: cashshop,  action: move }
+  - { old: cashshop/Imperium/main.md,    new: cash-shop/egg-scrolls/imperium.md,     section: cashshop,  action: move }
+  - { old: cashshop/chacosmetics/main.md, new: cash-shop/egg-scrolls/cha-cosmetics.md, section: cashshop, action: move }
+  - { old: cashshop/dlcloak/main.md,     new: cash-shop/egg-scrolls/dark-lord-cloak.md,   section: cashshop, action: move }
+  - { old: cashshop/dlmanteau/main.md,   new: cash-shop/egg-scrolls/dark-lord-manteau.md, section: cashshop, action: move }
+  - { old: cashshop/everfrost/main.md,   new: cash-shop/egg-scrolls/everfrost.md,    section: cashshop,  action: move }
+  - { old: cashshop/mechomatrix/main.md, new: cash-shop/egg-scrolls/mechromatrix.md, section: cashshop,  action: move }
+  - { old: cashshop/wickedwhisper/main.md, new: cash-shop/egg-scrolls/wicked-whisper.md, section: cashshop, action: move }
+  - { old: cashshop/agony/main.md,       new: cash-shop/egg-scrolls/index.md,        section: cashshop,  action: redirect, note: "only says 'Under Construction'" }
+  - { old: cashshop/costumeset.md,       new: cash-shop/egg-scrolls/index.md,        section: cashshop,  action: redirect, note: "draft with Pic 1..5 placeholders" }
+
+  # ---------------- Updates & News
+  - { old: changelog/main.md,            new: updates/index.md,                      section: updates,   action: move }
+  - { old: roadmap.md,                   new: updates/roadmap.md,                    section: updates,   action: move }
+  - { old: changelog/27nov26-change-log.md, new: updates/2026/v4-2.md,               section: updates,   action: move }
+  - { old: changelog/05nov26-change-log.md, new: updates/2026/v4-1.md,               section: updates,   action: move }
+  - { old: changelog/02oct26-change-log.md, new: updates/2026/v4-0.md,               section: updates,   action: move }
+  - { old: changelog/12june26-change-log.md, new: updates/2026/2026-06-13.md,        section: updates,   action: move, note: "file says 13 June 2026; filename says 12 June" }
+  - { old: changelog/30May26-change-log.md, new: updates/2026/v3-4a.md,              section: updates,   action: move }
+  - { old: changelog/apr26-change-log.md,   new: updates/2026/dev-blog-april-2026.md, section: updates,  action: move }
+  - { old: changelog/19feb26-change-log.md, new: updates/2026/v2-9.md,               section: updates,   action: move }
+  - { old: changelog/29jan26-change-log.md, new: updates/index.md,                   section: updates,   action: redirect, note: "empty file" }
+  - { old: changelog/20jan26-change-log.md, new: updates/2026/2026-01-20.md,         section: updates,   action: move, note: "no title; add one" }
+  - { old: changelog/6jan26-change-log.md,  new: updates/2026/v2-7.md,               section: updates,   action: move }
+  - { old: changelog/dec2-change-log.md,    new: updates/2025/v2-6.md,               section: updates,   action: move, note: "was not linked from the changelog index" }
+  - { old: changelog/dec-change-log.md,     new: updates/2025/v2-5.md,               section: updates,   action: move }
+  - { old: changelog/nov-change-log.md,     new: updates/2025/v2-4.md,               section: updates,   action: move }
+  - { old: changelog/oct-change-log.md,     new: updates/2025/v2-3.md,               section: updates,   action: move }
+  - { old: changelog/sept-change-log.md,    new: updates/2025/2025-09-11.md,         section: updates,   action: move }
+  - { old: changelog/may-change-log.md,     new: updates/2025/v1-4.md,               section: updates,   action: move, note: "was not linked from the changelog index" }
+  - { old: changelog/apr-change-log4.md,    new: updates/2025/v1-3.md,               section: updates,   action: move, note: "was not linked from the changelog index" }
+  - { old: changelog/apr-change-log3.md,    new: updates/2025/v1-2.md,               section: updates,   action: move, note: "was not linked from the changelog index" }
+  - { old: changelog/apr-change-log2.md,    new: updates/2025/v1-1.md,               section: updates,   action: move, note: "was not linked from the changelog index" }
+  - { old: changelog/apr-change-log.md,     new: updates/2025/v1-0.md,               section: updates,   action: move, note: "was not linked from the changelog index" }
+
+  # ---------------- Help & Community
+  - { old: streamer-program.md,          new: community/streamer-program.md,         section: community, action: move }
+
+  # ---------------- Placeholders (awaiting admin OK to remove)
+  - { old: about.md,                     new: index.md,                              section: start,     action: redirect, note: "contains only '#My Cool RO Documentation'" }
+  - { old: server-features.md,           new: index.md,                              section: start,     action: redirect, note: "contains only a heading" }
+  - { old: change-log.md,                new: updates/index.md,                      section: updates,   action: redirect, note: "empty file" }
+
+# New pages proposed (created only when the admin supplies the facts):
+new_pages:
+  - { path: server/commands.md,            from: "split out of server-info.md" }
+  - { path: cash-shop/egg-scrolls/index.md, from: "catalogue index generated from the egg-scroll pages" }
+  - { path: cash-shop/fair-play-policy.md, from: "admin to write the single cash-shop policy statement" }
+  - { path: guides/mvp-checker.md,         from: "healer.md links to it; screenshots already exist in assets/npc/" }
+  - { path: guides/fishing.md,             from: "v4.0 patch notes link to it" }
+  - { path: community/discord.md,          from: "single source for the Discord invite" }

@@ -1,0 +1,11 @@
+# ---------------------------------------------------------------------------
+# Fill in every value shown as <...>. `wiki.py build` refuses to build a page
+# while any <...> placeholder is left. Delete optional blocks you don't need:
+# empty sections are left out of the page automatically.
+#
+# Never guess game facts. If something is unconfirmed, add it under `verify:`
+# and it is shown to players as a "Needs confirmation" note.
+#
+# Paths (images, related pages) are relative to the docs/ folder.
+# Item icons are found automatically from the item ID (docs/assets/item/<id>.png).
+# ---------------------------------------------------------------------------

@@ -1,0 +1,68 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{{ m.glance(page.glance) }}
+{%- if page.warnings %}
+
+!!! warning "Read before you start"
+{%- for w in page.warnings %}
+    - {{ w }}
+{%- endfor %}
+{%- endif %}
+{%- if page.requirements %}
+
+## Requirements
+{{ m.bullets(page.requirements) }}
+{%- endif %}
+{%- if page.npcs %}
+
+## Quest NPC
+{% for n in page.npcs %}
+{{ m.npc_card(n) }}
+{% endfor %}
+{%- endif %}
+{%- if page.stages %}
+
+## Walkthrough
+{% for s in page.stages %}
+
+### {{ loop.index }}. {{ s.title }}
+{%- if s.npc %}
+
+{{ m.npc_card(s.npc) }}
+{%- endif %}
+
+{{ s.text }}
+{%- if s.items %}
+
+{{ m.item_table(s.items, "Needed") }}
+{%- endif %}
+{%- if s.warning %}
+
+!!! danger "Important"
+    {{ s.warning }}
+{%- endif %}
+{% endfor %}
+{%- endif %}
+{%- if page.rewards %}
+
+## Rewards
+{{ m.item_table(page.rewards) }}
+{%- endif %}
+{%- if page.limitations %}
+
+## Limitations
+{{ m.bullets(page.limitations) }}
+{%- endif %}
+{%- if page.mistakes %}
+
+## Common mistakes
+{{ m.bullets(page.mistakes) }}
+{%- endif %}
+{%- if page.faq %}
+
+## Common questions
+{{ m.faq(page.faq) }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

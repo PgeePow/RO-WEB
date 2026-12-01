@@ -1,0 +1,18 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{%- for g in page.groups %}
+
+## {{ g.title }}
+{%- for f in g.items %}
+
+??? question "{{ f.q }}"
+    {{ f.a | indent(4) }}
+{%- if f.link %}
+
+    More: [{{ f.link.title }}]({{ asset(f.link.page) }})
+{%- endif %}
+{%- endfor %}
+{%- endfor %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

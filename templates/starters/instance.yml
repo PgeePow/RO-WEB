@@ -1,0 +1,65 @@
+type: instance
+title: <Instance or dungeon name>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
+description: <One sentence for search results.>
+section: instances
+status: live
+custom: false
+last_verified: null
+
+summary: >
+  <What the instance is, who it is for, and what makes it worth running.>
+
+glance:
+  - { label: Level, value: "<e.g. 95+>" }
+  - { label: Party, value: "<Solo / Party required>" }
+  - { label: Cooldown, value: "<e.g. 6 days 16 hours, account-wide>" }
+
+rules:                  # shown in a warning box at the top
+  - <e.g. Leaving the instance counts as a run.>
+
+requirements:
+  - <Entry requirement>
+
+npcs:
+  - name: <Entrance NPC>
+    place: <Where>
+    map: <map>
+    x: <x>
+    y: <y>
+
+how:
+  - <Step to reserve / enter>
+
+# floors:               # monster list per floor/room
+#   - name: Floor 1
+#     monsters:
+#       - { id: 1007, name: Fabre, count: 20 }
+
+phases:
+  - title: <Phase name>
+    text: >
+      <What to do.>
+
+# boss:
+#   name: <Boss name>
+#   info: <Size • Element • Race>
+#   mechanics:
+#     - <Mechanic>
+#   tips:
+#     - <Tip>
+
+# rewards:
+#   - { id: <id>, name: <item>, amount: 1, note: <drop chance or source> }
+
+# restrictions:
+#   - title: Forbidden skills
+#     list: [<Skill>, <Skill>]
+#   - title: Restricted equipment
+#     list: [<Item>]
+
+# verify:
+#   - <Unconfirmed detail>
+
+related:
+  - { title: <Page name>, page: <file.md> }

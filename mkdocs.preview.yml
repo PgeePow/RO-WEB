@@ -1,0 +1,7 @@
+# Live config plus the design-sample pages in docs/_prototype/
+# (the "new layout" versions of Card Trader, KoE, Oathbound, v4.2 and Poring Coins).
+# Run locally:  mkdocs serve -f mkdocs.preview.yml
+INHERIT: mkdocs.yml
+
+exclude_docs: |
+  !_prototype/

@@ -1,0 +1,41 @@
+type: catalogue
+title: <Collection name, e.g. Frostbloom Egg Scroll>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
+description: <One sentence for search results.>
+section: cash-shop
+status: live
+custom: true
+last_verified: null
+
+summary: >
+  <Theme of the collection and how it is delivered.>
+
+# banner: cash-shop/egg-scrolls/<slug>/full.webp
+
+glance:
+  - { label: Items, value: "<number>" }
+  - { label: Delivery, value: "<e.g. In-game mailbox>" }
+  - { label: Binding, value: "<Account bound / Character bound>" }
+
+# how:
+#   - <How to obtain the collection>
+
+items_title: Items in this collection
+items:
+  - id: <item id>
+    name: <item name>
+    slot: <e.g. Headgear Costume (Top)>
+    flavour: <one-line description>
+    tradeable: false
+    stats: <e.g. Weight capacity +100, or leave out>
+    image: <path to icon image>
+    worn_image: <path to worn preview image>
+    preview_url: https://www.divine-pride.net/database/item/<item id>
+
+# limitations:
+#   - <e.g. Bound to account.>
+# verify:
+#   - <Unconfirmed detail>
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }

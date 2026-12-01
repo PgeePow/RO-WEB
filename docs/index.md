@@ -1,150 +1,123 @@
 ---
-
+title: ValkariaRO Wiki
+description: Player guides, server information and patch notes for ValkariaRO, a classic Pre-Renewal Ragnarok Online server running on rAthena.
+hide:
+  - navigation
+  - toc
 ---
 
-!!! note 
-    Official Launch on 26th April 10AM +8 GMT!! Register your account and download our client
-<br>
+<div class="vk-hero" markdown>
+<div markdown>
 
-# Welcome to **VALKARIA**, Adventurers!
+<h1>Welcome to ValkariaRO</h1>
 
-We are thrilled to have you join **ValRO**, a  server dedicated to delivering an exciting, fair, and engaging gaming experience. Whether you're a veteran or a new player, our server provides a balanced gameplay environment, customized features, and a supportive community to ensure you have the best time possible.
+A classic Pre-Renewal Ragnarok Online server with custom quests, fair rates and a cosmetics-focused cash shop. Everything you need to know is in this wiki.
 
-<!-- [Register Now](#){ .md-button .md-button--primary } -->
+<ul class="vk-facts">
+  <li>Pre-Renewal</li>
+  <li>rAthena</li>
+  <li>Max level 99/70</li>
+  <li>Max stats 99</li>
+  <li>Rates 10x / 10x / 6x</li>
+</ul>
 
-![Banner](assets/banner.png){ loading=lazy }
-
-----------------------------------------------
-
-## Everything you would expect
-<div class="grid cards" markdown>
-
--    <p class="custom-feature"> :material-bike-fast:{.icon} **Stable & Lag-Free Server**</p>
-    
-    Enjoy smooth gameplay with minimal downtime.  
-    
--   <p class="custom-feature"> :fontawesome-solid-scale-balanced:{.icon} **Balanced Rates & Fair Economy**</p>
-
-    We ensure a sustainable and rewarding player-driven market.  
-
--   <p class="custom-feature"> :material-robot-excited:{.icon} **Exciting Custom Content**</p>
-
-    Unique quests, maps, and events tailored for our community.  
-
--   <p class="custom-feature"> :simple-internetcomputer:{.icon} **Active Development & Support**</p>
-
-    Our dedicated team constantly updates and maintains the server.  
-
--   <p class="custom-feature"> :material-cash-off:{.icon} **Fair Play Server**</p>
-
-    Cash shop is focused on Customes only and any headgear in cash shop can be obtainable via quest.
-
--   <p class="custom-feature"> :fontawesome-solid-people-group:{.icon} **Competitive Gameplay**</p>
-
-    Join a friendly and active community with thrilling PvP, WoE, and cooperative events that keep the game exciting for everyone!
+[Create account](https://valkariaro.com/?module=account&action=create){ .md-button .md-button--primary }
+[Download & install](download.md){ .md-button }
+[Join Discord](https://discord.gg/5sdvj8sPYg){ .md-button }
 
 </div>
+<div markdown>
+![ValkariaRO](assets/brand/logo.webp)
+</div>
+</div>
 
-!!! Note News and Updates
-    
-    === "30 March 2026"
+## New to ValkariaRO?
 
-        ```markdown
-        🆕 New Features
-        - Introduced Patch Notes / Changelog page
-        - Improved navigation for tracking updates
+<ol class="vk-path" markdown>
+<li markdown>**Create an account and install** Register on the website, download the full client and run the patcher as Administrator. [Download guide](download.md)</li>
+<li markdown>**Take your first steps** Make your character, finish the Training Grounds and complete your first job quest. [First steps](getting-started.md)</li>
+<li markdown>**Learn the server features** Repeatable quests, Hunting Missions and Poring Coins will speed up your journey. [Repeatable quests](daily-quest.md)</li>
+</ol>
 
-        💡 Developer Notes
-        - Focused on reducing "feels bad" mechanics
-        - Moving towards more skill-based and fluid gameplay
-        ```
+<div class="vk-split" markdown>
+<div class="vk-panel" markdown>
 
+### Latest patch: v4.2 <span class="vk-badge vk-badge--live">Live</span>
 
-## Main Features
+- Scaraba Dungeon officially released
+- New Duel System introduced
+- Opulence Combo Set released
+- Cash Shop Food cooldown reduced from 60 to 5 seconds
+- Kiel Pet effect fixed and intimacy bonuses adjusted
+
+[Read the full patch notes](changelog/27nov26-change-log.md){ .vk-more } · [All patch notes](changelog/main.md)
+
+</div>
+<div class="vk-panel" markdown>
+
+### Regular events
+
+**King of Emperium** <span class="vk-badge vk-badge--live">Daily</span>
+Guild-vs-guild fight for the Emperium, twice a day. Winners and participants both get rewards.
+[Schedule and rules](koe.md)
+
+**Seasonal events** <span class="vk-badge vk-badge--seasonal">Seasonal</span>
+Halloween, holidays and limited-time quests.
+[Halloween guide](halloween.md)
+
+</div>
+</div>
+
+## Explore the wiki
 
 <div class="grid cards" markdown>
 
--   **Repeatable Quest**
-   
-    
-    Kill a monster, collect specific item to earn EXP rewards ingame. Item requirement is tradeable has value<br>
-    [Learn More](daily-quest.md)
+-   :material-flag-checkered:{ .lg } <span class="vk-card-title">Getting Started</span>
 
--   **Hunting Mission**
-   
-    
-    Take on monster-slaying quests and earn valuable rewards<br><br>
-    [Learn More](hunting-mission.md)
+    ---
 
--   **Coins System**
-   
-    
-    Special Coins which earned through various in-game content and events. Can be use for quest headgear or in-game shop exchange.<br>
-    [Learn More](coin-system.md)
+    Install the client, create your character, fix common launch problems.
 
--   **Headgear Quest**
-   
-    
-    Players complete quests to earn unique headgears with special titles..<br>
-    [Learn More](headgear-quest.md)
+    [Start here](getting-started.md){ .vk-more }
 
--   **Warper Quest**
-   
-    
-    Warper NPC which provide service to teleport to dungeon..<br>
-    [Learn More](warper-quest.md)
+-   :material-server:{ .lg } <span class="vk-card-title">Server Information</span>
 
--   **Random Option**
-   
-    
-    Equipment drop has extra random stats base on equipment level<br>
-    [Learn More](random-option.md)
-</div>
+    ---
 
-## Extra Features
+    Rates, commands and rules, plus Discord and the Streamer Program.
 
-<div class="grid cards" markdown>
-   
--   
-    
-    [Card Trader](card-trader.md)<br>
-    [Valkaria MVP Features](mvp-features.md)<br>
-    [Adjusted Item Price](adjusted-price.md)<br>
-    [Healer](healer.md)<br>
-    [Mystery Market](mysterymarket.md)<br>
-    [Halloween Event](halloween.md)<br>
-    [The Mechromatrix Protocol Quest](mecho.md)<br>
-    [Horror Toy Factory](horrortoyfactory.md)<br>
-    [King of Emperium](koe.md)
+    [Server info](server-info.md){ .vk-more }
 
-- 
+-   :material-sword-cross:{ .lg } <span class="vk-card-title">Features</span>
 
-    [Stats-Discipline](stat-discipline.md)<br>
-    [Vendor System](vendor.md) <br>
-    [Marketplace System](marketplace.md) <br>
-    [Costume Converter](costume-converter.md)<br>
-    [Endless Cellar](endless-cellar.md)<br>
-    [Pet System](cute-pet.md)<br>
-    Battleground (Coming Soon)<br>
-    [Roadmap](roadmap.md) <br>
-    [Cash Shop](cashshop/mainpage.md)
+    ---
 
-- 🔥 **Quick Links**
-    🎥 [Streamer Program](streamer-program.md)<br>
-    📥 [Client Download](download.md)<br>
-    🔧 [Troubleshooting](troubleshoot.md)<br>
-    📖 [Getting Started](getting-started.md)<br>
-    ℹ️ [Server Info](server-info.md)<br>
-    📜 [Rules & Policies](rules.md)<br>
-    🎁 [Shop With Us](supportus.md)<br>
-    ❓ [FAQ](faq.md)<br>
+    Town services, quests, custom systems, trading, and every class and card change.
+
+    [Browse features](features/index.md){ .vk-more }
+
+-   :material-castle:{ .lg } <span class="vk-card-title">Instances & Events</span>
+
+    ---
+
+    Endless Cellar, Horror Toy Factory, King of Emperium and seasonal events.
+
+    [Instances & events](endless-cellar.md){ .vk-more }
+
+-   :material-hanger:{ .lg } <span class="vk-card-title">Cash Shop</span>
+
+    ---
+
+    Egg Scroll catalogues, the Mystery Market and how donations work.
+
+    [Cash shop](cashshop/mainpage.md){ .vk-more }
+
+-   :material-newspaper-variant-outline:{ .lg } <span class="vk-card-title">Patch Notes</span>
+
+    ---
+
+    Every patch note since launch, plus the roadmap.
+
+    [Patch notes](changelog/main.md){ .vk-more }
 
 </div>
-
-
-
-
-## 📢 **Join Our Community**
-![Discord](https://img.shields.io/discord/1350028562924830730?logo=discord&label=Join%20Our%20Discord&link=https%3A%2F%2Fdiscord.gg%2F6qQUbAeHrx)
-
-📜 [Join Our Discord](https://discord.gg/valkariaro)

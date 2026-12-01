@@ -1,0 +1,31 @@
+type: troubleshooting
+title: <Problem area, e.g. Client won't start>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
+description: <One sentence for search results.>
+section: start
+status: live
+custom: false
+last_verified: null
+
+summary: >
+  <Who this page is for and what it fixes.>
+
+before:                 # quick checks shown first
+  - <e.g. Run ValRO.exe as Administrator.>
+
+problems:
+  - title: <Error name, e.g. Error Code 50 – Illegal software detected>
+    # image: assets/start/troubleshooting/error-50.webp
+    symptoms: <What the player sees>
+    cause: <Why it happens>
+    fix:
+      - <Step 1>
+      - <Step 2>
+    # note_title: SEA players
+    # note: <Extra information>
+
+still_stuck: >
+  <Where to get help, e.g. post in the Discord support channel with a screenshot.>
+
+related:
+  - { title: <Page name>, page: <file.md> }

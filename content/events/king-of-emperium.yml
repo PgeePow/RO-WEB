@@ -1,0 +1,89 @@
+# Converted from docs/koe.md (Phase 3 example). Facts unchanged.
+# Phase 5: remove `output:` so the page is built to docs/events/king-of-emperium.md
+type: event
+title: King of Emperium
+description: King of Emperium (KoE) is ValkariaRO's daily guild PvP event. Schedule, entry requirements, map rules and rewards.
+section: events
+output: _prototype/generated/king-of-emperium.md
+status: live
+custom: true
+last_verified: null
+banner: assets/KOE.png
+
+summary: >
+  King of Emperium Hill (KoE) is a daily guild-vs-guild event. Guilds fight to destroy
+  the Emperium, and the guild that breaks it becomes the current King. Every
+  participant can claim rewards afterwards, and the King's guild gets more.
+
+glance:
+  - { label: Frequency, value: "Daily, 2 sessions" }
+  - { label: Level, value: "90+" }
+  - { label: Guild, value: "Required" }
+  - { label: Map, value: "guild_vs1" }
+  - { label: Death penalty, value: "None" }
+
+schedule_note: The schedule is currently a trial. Announcements are sent 5, 3 and 1 minute before each session.
+schedule:
+  - { label: Session 1, start: "8:35 PM", end: "9:05 PM" }
+  - { label: Session 2, start: "12:00 AM", end: "12:35 AM" }
+
+npcs:
+  - name: "[The King]"
+    role: Entry NPC
+    place: Prontera
+    map: prontera
+    x: 146
+    y: 178
+  - name: KoE Rewards NPC
+    role: Rewards NPC
+    place: Prontera, behind the Halter NPC / Skull Exchanger NPC
+    map: prontera
+    x: 141
+    y: 153
+
+how:
+  - Talk to **[The King]** in Prontera while KoE is running.
+  - Choose **Yes** to take part.
+  - You are warped to a random spawn point inside **guild_vs1** and receive 300 KOE White Potions and 100 KOE Blue Potions.
+
+requirements:
+  - You must be in a guild.
+  - Base Level 90 or higher.
+  - KoE must be running.
+  - No costume equipped in any slot.
+  - Your inventory is checked for KoE items before entry.
+
+objective:
+  - Destroy the Emperium. Your guild becomes the current King, its emblem appears on the KoE flags and the server announces it.
+  - A new Emperium spawns while the event is still running, so the King can change many times.
+
+reward_groups:
+  - title: Winner rewards
+    note: If your guild is the current King.
+    items:
+      - { name: Elite Siege Box, amount: 2 }
+      - { name: Bubble Gum, amount: 2 }
+      - { name: Old Blue Box, amount: 5 }
+      - { name: PvP Skull, amount: 5 }
+      - { name: Old Piece of Paper, amount: 1 }
+  - title: Participation rewards
+    note: Everyone else who took part. Your participation resets after you claim.
+    items:
+      - { name: Elite Siege Box, amount: 1 }
+      - { name: PvP Skull, amount: 3 }
+      - { id: 7539, name: Poring Coin, amount: 25 }
+      - { name: Thick Manual, amount: 1 }
+
+rules:
+  - "No Warp, Teleport, Memo, Branch, Save or Return inside guild_vs1."
+  - No costumes allowed.
+  - Guild-only combat.
+  - No AFK farming inside KoE and no exploiting bugs. GMs may change prizes and rules if exploits are found.
+
+verify:
+  - The schedule does not say which timezone the times are in.
+  - Item IDs for the reward items (except Poring Coin) are not on the old page.
+
+related:
+  - { title: Poring Coins, page: coin-system.md, why: participants receive 25 Poring Coins }
+  - { title: Rules & Policies, page: rules.md }

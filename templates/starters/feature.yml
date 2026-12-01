@@ -1,0 +1,53 @@
+type: feature
+title: <Page title, e.g. Healer & Buffs>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
+description: <One sentence for search results, e.g. Where to find the Healer NPC and what it costs.>
+section: guides          # start | server | guides | instances | economy | events | cash-shop | updates | community
+category: Town Services  # Features group: Town Services | Quests | Systems | Trading | Server Changes (a new name creates a new group)
+status: live            # live | seasonal | soon | retired
+custom: true            # true if this is a ValkariaRO custom system
+last_verified: null     # date you checked it against the script, e.g. 2026-12-02
+
+summary: >
+  <Two or three sentences: what the feature is and who it is for.>
+
+glance:                 # short facts shown in a box at the top
+  - { label: Cost, value: "<e.g. 2,700 zeny>" }
+  - { label: Level, value: "<e.g. Any>" }
+
+why:
+  - <Why should a player use this?>
+
+npcs:
+  - name: <NPC name>
+    place: <Town and building, e.g. Prontera Main Office>
+    map: <map name, e.g. prt_in>
+    x: <x>
+    y: <y>
+    image: <assets/npc/... .png or leave out>
+
+requirements:
+  - <Requirement, or delete this block>
+
+how:                    # numbered steps
+  - <Step 1>
+  - <Step 2>
+
+# rewards:              # items: id + name + amount (+ optional note)
+#   - { id: 7539, name: Poring Coin, amount: 10 }
+
+limitations:
+  - <Limit or restriction, or delete this block>
+
+# mistakes:
+#   - <Common mistake players make>
+
+# faq:
+#   - q: <Question>
+#     a: <Answer>
+
+# verify:               # facts that still need checking
+#   - <What is unconfirmed>
+
+related:
+  - { title: <Page name>, page: <file.md>, why: <one-line reason> }

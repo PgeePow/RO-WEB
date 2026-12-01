@@ -1,0 +1,48 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{{ m.glance(page.glance) }}
+{%- if page.why %}
+
+## Why use it?
+{{ m.bullets(page.why) }}
+{%- endif %}
+{%- if page.npcs %}
+
+## Where to find it
+{% for n in page.npcs %}
+{{ m.npc_card(n) }}
+{% endfor %}
+{%- endif %}
+{%- if page.requirements %}
+
+## Requirements
+{{ m.bullets(page.requirements) }}
+{%- endif %}
+{%- if page.how %}
+
+## How it works
+{{ m.steps(page.how) if page.how is not string else page.how }}
+{%- endif %}
+{%- if page.rewards %}
+
+## Rewards
+{{ m.item_table(page.rewards) }}
+{%- endif %}
+{%- if page.limitations %}
+
+## Limitations
+{{ m.bullets(page.limitations) }}
+{%- endif %}
+{%- if page.mistakes %}
+
+## Common mistakes
+{{ m.bullets(page.mistakes) }}
+{%- endif %}
+{%- if page.faq %}
+
+## Common questions
+{{ m.faq(page.faq) }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

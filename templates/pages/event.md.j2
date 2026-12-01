@@ -1,0 +1,73 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{{ m.glance(page.glance) }}
+{%- if page.schedule %}
+
+## Schedule
+{%- if page.schedule_note %}
+
+{{ page.schedule_note }}
+{%- endif %}
+
+| Session | Start | End |
+|---|---|---|
+{%- for s in page.schedule %}
+| {{ s.label }} | <span class="vk-num">{{ s.start }}</span> | <span class="vk-num">{{ s.end }}</span> |
+{%- endfor %}
+{%- if page.timezone %}
+
+Times are in **{{ page.timezone }}**.
+{%- endif %}
+{%- endif %}
+{%- if page.npcs %}
+
+## How to join
+{% for n in page.npcs %}
+{{ m.npc_card(n) }}
+{% endfor %}
+{%- endif %}
+{%- if page.how %}
+{{ m.steps(page.how) if page.how is not string else page.how }}
+{%- endif %}
+{%- if page.requirements %}
+
+## Entry requirements
+{{ m.bullets(page.requirements) }}
+{%- endif %}
+{%- if page.objective %}
+
+## Objective
+{{ m.bullets(page.objective) }}
+{%- endif %}
+{%- if page.reward_groups %}
+
+## Rewards
+{%- for g in page.reward_groups %}
+
+### {{ g.title }}
+{%- if g.note %}
+
+{{ g.note }}
+{%- endif %}
+
+{{ m.item_table(g.items) }}
+{%- endfor %}
+{%- endif %}
+{%- if page.rules %}
+
+## Rules
+{{ m.bullets(page.rules) }}
+{%- endif %}
+{%- if page.mistakes %}
+
+## Common mistakes
+{{ m.bullets(page.mistakes) }}
+{%- endif %}
+{%- if page.faq %}
+
+## Common questions
+{{ m.faq(page.faq) }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

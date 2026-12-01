@@ -1,0 +1,91 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{{ m.glance(page.glance) }}
+{%- if page.rules %}
+
+!!! warning "Read before entering"
+{%- for r in page.rules %}
+    - {{ r }}
+{%- endfor %}
+{%- endif %}
+{%- if page.requirements %}
+
+## Entry requirements
+{{ m.bullets(page.requirements) }}
+{%- endif %}
+{%- if page.npcs %}
+
+## How to enter
+{% for n in page.npcs %}
+{{ m.npc_card(n) }}
+{% endfor %}
+{%- endif %}
+{%- if page.how %}
+{{ m.steps(page.how) if page.how is not string else page.how }}
+{%- endif %}
+{%- if page.floors %}
+
+## Monsters
+
+| {{ page.floors_label or "Floor" }} | Monsters |
+|---|---|
+{%- for f in page.floors %}
+| {{ f.name }} | {% for mob in f.monsters %}{% if mob.id %}![]({{ asset(mob_path(mob.id)) }}) {% endif %}{{ mob.name }}{% if mob.count %} ×{{ mob.count }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %} |
+{%- endfor %}
+{%- endif %}
+{%- if page.phases %}
+
+## Walkthrough
+{% for p in page.phases %}
+
+### {{ p.title }}
+
+{{ p.text }}
+{% endfor %}
+{%- endif %}
+{%- if page.boss %}
+
+## Boss: {{ page.boss.name }}
+{%- if page.boss.info %}
+
+!!! danger "{{ page.boss.name }}"
+    {{ page.boss.info }}
+{%- endif %}
+{%- if page.boss.mechanics %}
+{{ m.bullets(page.boss.mechanics) }}
+{%- endif %}
+{%- if page.boss.tips %}
+
+!!! tip "Tips"
+{%- for t in page.boss.tips %}
+    - {{ t }}
+{%- endfor %}
+{%- endif %}
+{%- endif %}
+{%- if page.rewards %}
+
+## Rewards
+{{ m.item_table(page.rewards) }}
+{%- endif %}
+{%- if page.restrictions %}
+
+## Restrictions
+{%- for r in page.restrictions %}
+
+**{{ r.title }}**
+{{ m.bullets(r.list) }}
+{%- endfor %}
+{%- endif %}
+{%- if page.mistakes %}
+
+## Common mistakes
+{{ m.bullets(page.mistakes) }}
+{%- endif %}
+{%- if page.faq %}
+
+## Common questions
+{{ m.faq(page.faq) }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}
