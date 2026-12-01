@@ -164,6 +164,7 @@
 .md-typeset .vk-npc__body > :last-child { margin-bottom: 0; }
 .md-typeset .vk-npc__label { font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--vk-gold-text); margin: 0; }
 .md-typeset .vk-npc__name { font-size: 1.05rem; font-weight: 700; color: var(--vk-heading); margin: .1rem 0 .5rem; }
+.md-typeset .vk-npc--noimg { grid-template-columns: minmax(0, 1fr); }
 @media screen and (max-width: 40em) {
   .md-typeset .vk-npc { grid-template-columns: minmax(0, 1fr); }
 }

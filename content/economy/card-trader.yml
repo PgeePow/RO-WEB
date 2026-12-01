@@ -1,0 +1,56 @@
+# Converted from docs/card-trader.md (Phase 3 example). Facts unchanged.
+# Phase 5: remove `output:` so the page is built to docs/economy/card-trader.md
+type: economy
+title: Card Trader
+description: Trade unwanted cards for Card Trader points and spend them on consumables at the Card Trader shop.
+section: economy
+output: _prototype/generated/card-trader.md
+status: live
+custom: true
+last_verified: null
+
+summary: >
+  The **Card Trader** takes cards you don't need and gives you points for them.
+  Spend the points at the Card Trader Shop on consumables.
+
+glance:
+  - { label: Normal card, value: "1 point" }
+  - { label: Boss card, value: "10 points" }
+  - { label: MVP card, value: "50 points" }
+
+why:
+  - Old cards stop being dead weight in your storage.
+  - Points buy EXP manuals, food buffs and an Old Card Album.
+
+rates_title: Card-to-point conversion
+rates_columns: [Card type, Points earned]
+rates:
+  - { give: Normal Card, get: 1 }
+  - { give: Boss Card, get: 10 }
+  - { give: MVP Card, get: 50 }
+
+shop_title: Card Trader Shop
+currency: Points
+shop:
+  - { id: 12209, name: Life Insurance, amount: 5 }
+  - { id: 14592, name: Job Battle Manual, amount: 8 }
+  - { id: 12208, name: Battle Manual, amount: 8 }
+  - { id: 14166, name: Giant Fly Wing Box 10, amount: 7 }
+  - { id: 12210, name: Bubble Gum, amount: 55 }
+  - { id: 7776, name: Gym Pass, amount: 55 }
+  - { id: 12202, name: Steamed Tongue, amount: 65 }
+  - { id: 12204, name: Dragon Breath Cocktail, amount: 65 }
+  - { id: 12205, name: "Hwergelmir's Tonic", amount: 65 }
+  - { id: 12206, name: "Cooked Nine Tail's", amount: 65 }
+  - { id: 12207, name: Stew of Immortality, amount: 65 }
+  - { id: 12203, name: Steamed Scorpion, amount: 65 }
+  - { id: 616, name: Old Card Album, amount: 95 }
+
+verify:
+  - The old page does not say where the Card Trader NPC is.
+  - The old page called this shop list "an example", so it may not be complete.
+  - Item 7776 is called "Gym Pass" here but "Max Weight Up Scroll" on the Poring Coins page.
+
+related:
+  - { title: Poring Coins, page: coin-system.md, why: another currency for consumables }
+  - { title: Card Changes, page: card-changes.md, why: cards that work differently on ValkariaRO }

@@ -1,0 +1,76 @@
+# Converted from docs/cashshop/oathbound/main.md (Phase 3 example). Facts unchanged.
+# Phase 5: remove `output:` so the page is built to docs/cash-shop/oathbound.md
+# and move the images to docs/assets/cash-shop/oathbound/ (tools/wiki.py image).
+type: catalogue
+title: Oathbound Egg Scroll
+description: All ten costumes in the Oathbound Egg Scroll, with item IDs, slots, weight bonuses and previews.
+section: cash-shop
+output: _prototype/generated/oathbound.md
+status: live
+custom: true
+last_verified: null
+banner: cashshop/oathbound/OathboundFull.png
+
+summary: >
+  Sworn under sacred vows and blessed by divine guardians, the **Oathbound Egg Scroll**
+  contains holy relics and celestial cosmetics. Opening it delivers all ten costumes below
+  to your in-game mailbox.
+
+glance:
+  - { label: Items, value: "10 costumes" }
+  - { label: Delivery, value: "In-game mailbox" }
+  - { label: Trade, value: "Untradeable" }
+
+items_title: Costumes in this scroll
+items:
+  - { id: 31482, name: Lunatic Shawl, slot: Headgear Mid, tradeable: false, stats: Weight capacity +50,
+      flavour: "A soft shawl inspired by the beloved Lunatic, radiating gentle warmth.",
+      image: cashshop/oathbound/31482.png, worn_image: cashshop/oathbound/31482W.png,
+      preview_url: "https://www.divine-pride.net/database/item/31482" }
+  - { id: 31472, name: Fairy Feathers, slot: Headgear Top, tradeable: false, stats: Weight capacity +100,
+      flavour: "Delicate feathers said to have fallen from the wings of forest fairies.",
+      image: cashshop/oathbound/31472.png, worn_image: cashshop/oathbound/31472W.png,
+      preview_url: "https://www.divine-pride.net/database/item/31472" }
+  - { id: 20472, name: Helm of Angel, slot: Headgear Top, tradeable: false, stats: Weight capacity +100,
+      flavour: "A sacred helm said to be blessed by celestial guardians.",
+      image: cashshop/oathbound/20472.png, worn_image: cashshop/oathbound/20472W.png,
+      preview_url: "https://www.divine-pride.net/database/item/20472" }
+  - { id: 19613, name: Valkyrie Feather Band, slot: Headgear Top, tradeable: false, stats: Weight capacity +50,
+      flavour: "A graceful band adorned with the feathers of a Valkyrie.",
+      image: cashshop/oathbound/19613.png, worn_image: cashshop/oathbound/19613W.png,
+      preview_url: "https://www.divine-pride.net/database/item/19613" }
+  - { id: 31398, name: Blinking Thin Eyes, slot: Headgear Mid, tradeable: false, stats: Weight capacity +100,
+      flavour: "A subtle cosmetic that gives your character a calm blinking gaze.",
+      image: cashshop/oathbound/31398.png, worn_image: cashshop/oathbound/31398W.png,
+      preview_url: "https://www.divine-pride.net/database/item/31398" }
+  - { id: 420069, name: "King Schmidt's Cape", slot: Garment, tradeable: false, stats: Weight capacity +200,
+      flavour: "A royal cape worn by the legendary King Schmidt.",
+      image: cashshop/oathbound/420069.png, worn_image: cashshop/oathbound/420069W.png,
+      preview_url: "https://www.divine-pride.net/database/item/420069" }
+  - { id: 5909, name: Valkyrie Circlet, slot: Headgear Top, tradeable: false, stats: Weight capacity +200,
+      flavour: "A sacred circlet symbolizing the blessing of the Valkyries.",
+      image: cashshop/oathbound/5909.png, worn_image: cashshop/oathbound/5909W.png,
+      preview_url: "https://www.divine-pride.net/database/item/5909" }
+  - { id: 31209, name: Straight Long (White), slot: Headgear Top, tradeable: false, stats: Weight capacity +200,
+      flavour: "A graceful long white hairstyle embodying purity and elegance.",
+      image: cashshop/oathbound/31209.png, worn_image: cashshop/oathbound/31209W.png,
+      preview_url: "https://www.divine-pride.net/database/item/31209" }
+  - { id: 41014, name: Valkaria Valkyrie Helm, slot: Headgear Top, tradeable: false, stats: Weight capacity +200,
+      flavour: "A custom Valkaria-themed helm inspired by the legendary Valkyries.",
+      image: cashshop/oathbound/41014.png, worn_image: cashshop/oathbound/41014W.png,
+      preview_url: "https://www.divine-pride.net/database/item/41014" }
+  - { id: 20522, name: Spiritual Blessings, slot: Headgear Low, tradeable: false, stats: Weight capacity +300,
+      flavour: "A divine aura that surrounds the wearer with sacred protection.",
+      image: cashshop/oathbound/20522.png, worn_image: cashshop/oathbound/20522W.png,
+      preview_url: "https://www.divine-pride.net/database/item/20522" }
+
+limitations:
+  - All items are costume-only and untradeable.
+
+verify:
+  - "Binding: the old page says both \"bound to character upon pickup\" and (on the Cash Shop page) \"account-bound\"."
+  - "Delivery: the old page says both \"delivered instantly\" and \"to your in-game mailbox\"."
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }
+  - { title: Mystery Market, page: mysterymarket.md, why: past Egg Scroll items move here when the scroll ends }

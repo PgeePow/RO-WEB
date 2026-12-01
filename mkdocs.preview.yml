@@ -102,9 +102,11 @@ nav:
       - Adjusted Sell Prices: adjusted-price.md
       - Vending & Buying Stores: vendor.md
       - Marketplace: marketplace.md
+      - "Card Trader (new layout)": _prototype/generated/card-trader.md
   - Events:
       - King of Emperium: koe.md
       - Halloween (seasonal): halloween.md
+      - "King of Emperium (new layout)": _prototype/generated/king-of-emperium.md
   - Cash Shop:
       - Cash Shop: cashshop/mainpage.md
       - Mystery Market: mysterymarket.md
@@ -122,7 +124,9 @@ nav:
           - Wicked Whisper: cashshop/wickedwhisper/main.md
       - Donations: supportus.md
       - Donate via Sociabuzz: donate/sbuzz.md
+      - "Oathbound Egg Scroll (new layout)": _prototype/generated/oathbound.md
   - Updates:
+      - "v4.2 (new layout)": _prototype/generated/v4-2.md
       - Patch Notes: changelog/main.md
       - Roadmap: roadmap.md
       - "2026":

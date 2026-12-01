@@ -1,0 +1,58 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{{ m.glance(page.glance) }}
+{%- if page.why %}
+
+## Why use it?
+{{ m.bullets(page.why) }}
+{%- endif %}
+{%- if page.npcs %}
+
+## Where to find it
+{% for n in page.npcs %}
+{{ m.npc_card(n) }}
+{% endfor %}
+{%- endif %}
+{%- if page.how %}
+
+## How it works
+{{ m.steps(page.how) if page.how is not string else page.how }}
+{%- endif %}
+{%- if page.rates %}
+
+## {{ page.rates_title or "Exchange rates" }}
+
+| {{ page.rates_columns[0] if page.rates_columns else "You give" }} | {{ page.rates_columns[1] if page.rates_columns else "You get" }} |
+|---|---|
+{%- for r in page.rates %}
+| {{ r.give }} | <span class="vk-num">{{ r.get }}</span> |
+{%- endfor %}
+{%- endif %}
+{%- if page.shop %}
+
+## {{ page.shop_title or "Shop" }}
+{%- if page.shop_intro %}
+
+{{ page.shop_intro }}
+{%- endif %}
+
+{{ m.item_table(page.shop, page.currency or "Cost") }}
+{%- endif %}
+{%- if page.limitations %}
+
+## Limitations
+{{ m.bullets(page.limitations) }}
+{%- endif %}
+{%- if page.mistakes %}
+
+## Common mistakes
+{{ m.bullets(page.mistakes) }}
+{%- endif %}
+{%- if page.faq %}
+
+## Common questions
+{{ m.faq(page.faq) }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

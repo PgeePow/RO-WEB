@@ -1,0 +1,41 @@
+{% import "_macros.md.j2" as m with context -%}
+{{ m.header(page) }}
+{%- if page.before %}
+
+!!! tip "Try these first"
+{%- for b in page.before %}
+    - {{ b }}
+{%- endfor %}
+{%- endif %}
+{%- for p in page.problems %}
+
+## {{ p.title }}
+{%- if p.image %}
+
+![{{ p.title }}]({{ asset(p.image) }})
+{%- endif %}
+{%- if p.symptoms %}
+
+**What you see:** {{ p.symptoms }}
+{%- endif %}
+{%- if p.cause %}
+
+**Why it happens:** {{ p.cause }}
+{%- endif %}
+
+**How to fix it:**
+{{ m.steps(p.fix) }}
+{%- if p.note %}
+
+!!! info "{{ p.note_title or 'Note' }}"
+    {{ p.note | indent(4) }}
+{%- endif %}
+{%- endfor %}
+{%- if page.still_stuck %}
+
+## Still stuck?
+{{ page.still_stuck }}
+{%- endif %}
+{{ m.extra(page) }}
+{{ m.verify(page.verify) }}
+{{ m.related(page.related) }}

@@ -1,0 +1,42 @@
+type: patch
+title: <ValkariaRO Patch vX.Y>
+description: <One sentence for search results, e.g. Patch vX.Y adds ... and fixes ...>
+section: updates
+version: <vX.Y>
+date: <YYYY-MM-DD>
+status: live
+last_verified: null
+
+summary: >
+  <One short paragraph introducing the patch.>
+
+highlights:             # 3–6 bullets; also used for the homepage "Latest patch" card
+  - <Highlight>
+
+added:                  # each entry becomes a green "New content" block
+  - title: <Feature name>
+    text: >
+      <Description.>
+    # points:
+    #   - <bullet>
+    # table:
+    #   columns: [Change, Details]
+    #   rows:
+    #     - [<change>, <details>]
+
+changed:
+  - title: <What changed>
+    points:
+      - <bullet>
+
+# balance:
+#   - title: <Class / item>
+#     points: [<bullet>]
+
+fixed:
+  - title: Bug fixes
+    points:
+      - <Fix>
+
+related:
+  - { title: All patch notes, page: changelog/main.md }

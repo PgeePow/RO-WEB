@@ -1,0 +1,53 @@
+type: quest
+title: <Quest name>
+description: <One sentence for search results.>
+section: guides
+status: live
+custom: true
+last_verified: null
+
+summary: >
+  <What the quest is about and what the player gets at the end.>
+
+glance:
+  - { label: Level, value: "<e.g. 99>" }
+  - { label: Repeatable, value: "<Yes / No / Daily>" }
+  - { label: Reward, value: "<short reward name>" }
+
+# warnings:             # shown in a yellow box before the walkthrough
+#   - <e.g. Your choice is permanent.>
+
+requirements:
+  - <Requirement>
+
+npcs:
+  - name: <Starting NPC>
+    place: <Where>
+    map: <map>
+    x: <x>
+    y: <y>
+    # image: assets/npc/....png
+
+stages:
+  - title: <Stage title>
+    text: >
+      <What to do in this stage.>
+    # npc: { name: <NPC>, place: <Where>, map: <map>, x: <x>, y: <y> }
+    # items:            # items the player must bring
+    #   - { id: 909, name: Jellopy, amount: 1000 }
+    # warning: <Something that makes the quest fail>
+
+rewards:
+  - { id: <item id>, name: <item name>, amount: 1 }
+
+# limitations:
+#   - <e.g. Rewards are account bound.>
+# mistakes:
+#   - <Common mistake>
+# faq:
+#   - { q: <Question>, a: <Answer> }
+# verify:
+#   - <Unconfirmed detail>
+
+related:
+  - { title: <Page name>, page: <file.md> }

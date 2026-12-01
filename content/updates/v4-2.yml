@@ -1,0 +1,89 @@
+# Converted from docs/changelog/27nov26-change-log.md (Phase 3 example). Facts unchanged.
+# Phase 5: set the confirmed `date`, remove `output:`; the page is then built to
+# docs/updates/2026/v4-2.md and `--announce` points the banner at it.
+type: patch
+title: ValkariaRO Patch v4.2
+nav_title: v4.2
+description: Patch v4.2 releases the Scaraba Dungeon, the Duel System and the Opulence Combo Set, and adjusts the Kiel pet, cash shop food and the tax system.
+section: updates
+output: _prototype/generated/v4-2.md
+version: v4.2
+date: null
+status: live
+last_verified: null
+
+summary: >
+  Patch v4.2 brings new content, equipment, gameplay improvements, balance adjustments,
+  and a new feature that lets players challenge each other in combat.
+
+highlights:
+  - Scaraba Dungeon officially released
+  - New Duel System
+  - Opulence Combo Set released
+  - VRC 7v7 Job Master can switch jobs on the same character
+  - Cash Shop Food cooldown reduced from 60 to 5 seconds
+
+added:
+  - title: Scaraba Dungeon
+    text: >
+      A new adventure awaits beneath the depths of Kamidal Tunnel. The **Scaraba Dungeon**
+      is now officially open: explore its depths, face powerful monsters and discover new equipment.
+    table:
+      columns: [Changes, Details]
+      rows:
+        - [Queen Scaraba, Respawn time adjusted to 4 hours after defeat]
+        - [Gold Queen Scaraba, Respawn time adjusted to 7 hours after defeat]
+        - [Gold Queen Scaraba Card, After Cast Delay reduction adjusted from 13% to 10%]
+        - [Kamidal Tunnel, Added Warpra NPC]
+  - title: Duel System
+    text: >
+      Challenge other Valkarians to one-on-one battles and put your builds, skills and
+      strategies to the test.
+    points:
+      - Duels are not allowed on PvP maps.
+      - Duels are not allowed on GvG maps.
+      - Teleportation and warping are disabled during a duel.
+      - Players automatically leave the duel upon death.
+      - A 1-minute cooldown applies between duels.
+      - Both players must be on the same map to start a duel.
+  - title: Opulence Combo Set
+    text: >
+      The **Opulence Combo Set** is now available. Discover new equipment combinations
+      and build possibilities.
+
+changed:
+  - title: VRC 7v7 – Job Master NPC
+    text: The Job Master NPC is more flexible for players taking part in VRC 7v7.
+    points:
+      - Players can change their job as many times as they wish using the same character.
+      - Creating a new character is no longer necessary to try a different job.
+  - title: General adjustments
+    table:
+      columns: [Category, Changes]
+      rows:
+        - [Cash Shop Food, Cooldown reduced from 60 seconds to 5 seconds]
+        - [Tax System, "Minimum taxable amount increased from 1,000,000 Zeny to 100,000,000 Zeny"]
+
+balance:
+  - title: Kiel Pet
+    text: >
+      Adjusted to work with ValkariaRO's Pre-Renewal mechanics. An incompatible Renewal-based
+      script effect was replaced with a Pre-Renewal-compatible ATK bonus.
+    table:
+      columns: [Intimacy level, ATK bonus]
+      rows:
+        - [Neutral, "+25"]
+        - [Cordial, "+35"]
+        - [Loyal, "+45"]
+
+fixed:
+  - title: Bug fixes
+    points:
+      - Fixed the Guild Emblem issue.
+
+verify:
+  - Release date is not stated in the patch notes (the changelog index still shows a placeholder instead of a date).
+
+related:
+  - { title: All patch notes, page: changelog/main.md }
+  - { title: Roadmap, page: roadmap.md }

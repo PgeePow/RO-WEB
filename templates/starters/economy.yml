@@ -1,0 +1,45 @@
+type: economy
+title: <System name, e.g. Card Trader>
+description: <One sentence for search results.>
+section: economy
+status: live
+custom: true
+last_verified: null
+
+summary: >
+  <What players exchange, and what they get.>
+
+glance:
+  - { label: Currency, value: "<e.g. Card Trader Points>" }
+
+why:
+  - <Why use it?>
+
+npcs:
+  - name: <NPC name>
+    place: <Where>
+    map: <map>
+    x: <x>
+    y: <y>
+
+how:
+  - <Step>
+
+rates:                  # what you hand in -> what you get
+  - { give: "<e.g. Normal card>", get: "<e.g. 1 point>" }
+# rates_title: Card-to-point conversion
+# rates_columns: [Card type, Points]
+
+shop:                   # what the currency buys
+  - { id: <item id>, name: <item name>, amount: <cost> }
+currency: <Cost column label, e.g. Points>
+# shop_title: Card Trader Shop
+# shop_intro: <Sentence above the shop table>
+
+# limitations:
+#   - <Limit>
+# verify:
+#   - <Unconfirmed detail>
+
+related:
+  - { title: <Page name>, page: <file.md> }

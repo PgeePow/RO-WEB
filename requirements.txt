@@ -1,0 +1,14 @@
+# Pinned to the versions that build the wiki locally (venv, Python 3.12).
+# Install:  pip install -r requirements.txt
+mkdocs==1.6.1
+mkdocs-material==9.6.5
+mkdocs-glightbox==0.4.0
+mkdocs-redirects==1.2.3
+neoteroi-mkdocs==1.1.0
+pymdown-extensions==10.14.3
+Markdown==3.7
+Jinja2==3.1.5
+PyYAML==6.0.2
+
+# Used by tools/wiki.py (image conversion and size checks)
+pillow==13.0.0
