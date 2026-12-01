@@ -122,6 +122,7 @@ Worked examples converted from real pages:
 | `title` | Page heading and browser-tab title. No emoji. |
 | `description` | One sentence shown in Google results. |
 | `section` | `start`, `server`, `guides`, `instances`, `economy`, `events`, `cash-shop`, `updates` or `community` |
+| `category` | Guides only. The menu group under Guides: `Town Services`, `Quests` or `Pets`. A new name creates a new group. Also add the page to the Guides landing page. |
 | `status` | `live`, `seasonal`, `soon` or `retired`. Shown as a badge. |
 | `custom` | `true` adds a "Custom system" badge. |
 | `last_verified` | Date you last checked the page against the server scripts, or `null`. |

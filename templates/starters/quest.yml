@@ -2,6 +2,7 @@ type: quest
 title: <Quest name>
 description: <One sentence for search results.>
 section: guides
+category: Quests        # Guides menu group: Town Services | Quests | Pets
 status: live
 custom: true
 last_verified: null

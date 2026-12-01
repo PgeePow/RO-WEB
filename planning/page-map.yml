@@ -15,7 +15,7 @@ sections:
   start:     { title: Getting Started,        path: start/ }
   server:    { title: Server Information,     path: server/ }
   guides:    { title: Gameplay Guides,        path: guides/ }
-  instances: { title: Quests & Instances,     path: instances/ }
+  instances: { title: Instances,              path: instances/ }
   economy:   { title: Items & Economy,        path: economy/ }
   events:    { title: Events & Competition,   path: events/ }
   cashshop:  { title: Cash Shop & Cosmetics,  path: cash-shop/ }
@@ -49,7 +49,7 @@ pages:
   # ---------------- Quests & Instances
   - { old: endless-cellar.md,            new: instances/endless-cellar.md,           section: instances, action: move }
   - { old: horrortoyfactory.md,          new: instances/horror-toy-factory.md,       section: instances, action: move }
-  - { old: mecho.md,                     new: instances/mechromatrix-protocol.md,    section: instances, action: move }
+  - { old: mecho.md,                     new: guides/mechromatrix-protocol.md,       section: guides,    action: move, note: "quest that ends in a mini instance; listed under Guides > Quests" }
 
   # ---------------- Items & Economy
   - { old: random-option.md,             new: economy/random-options.md,             section: economy,   action: move }

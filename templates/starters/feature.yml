@@ -2,6 +2,7 @@ type: feature
 title: <Page title, e.g. Healer & Buffs>
 description: <One sentence for search results, e.g. Where to find the Healer NPC and what it costs.>
 section: guides          # start | server | guides | instances | economy | events | cash-shop | updates | community
+category: Town Services  # Guides menu group: Town Services | Quests | Pets (a new name creates a new group)
 status: live            # live | seasonal | soon | retired
 custom: true            # true if this is a ValkariaRO custom system
 last_verified: null     # date you checked it against the script, e.g. 2026-12-02

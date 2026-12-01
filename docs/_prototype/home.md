@@ -92,15 +92,15 @@ Halloween, holidays and limited-time quests.
 
     ---
 
-    Repeatable quests, Hunting Missions, headgear quests, stat disciplines, pets.
+    Town services, quests, instances and pets, grouped so you can find them fast.
 
-    [Browse guides](../daily-quest.md){ .vk-more }
+    [Browse guides](guides/index.md){ .vk-more }
 
--   :material-castle:{ .lg } <span class="vk-card-title">Quests & Instances</span>
+-   :material-castle:{ .lg } <span class="vk-card-title">Instances</span>
 
     ---
 
-    Endless Cellar, Horror Toy Factory and the Mechromatrix Protocol.
+    Endless Cellar and Horror Toy Factory.
 
     [Instances](../endless-cellar.md){ .vk-more }
 

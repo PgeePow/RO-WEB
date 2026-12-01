@@ -82,17 +82,21 @@ nav:
       - Card Changes: card-changes.md
       - MVP Behaviour: mvp-features.md
   - Guides:
-      - Repeatable Quests: daily-quest.md
-      - Hunting Missions: hunting-mission.md
-      - Headgear Quests: headgear-quest.md
-      - Stat Disciplines: stat-discipline.md
-      - Warper: warper-quest.md
-      - Healer & Buffs: healer.md
-      - Pets: cute-pet.md
-      - Quests & Instances:
+      - _prototype/guides/index.md
+      - Town Services:
+          - Warper: warper-quest.md
+          - Healer & Buffs: healer.md
+      - Quests:
+          - Repeatable Quests: daily-quest.md
+          - Hunting Missions: hunting-mission.md
+          - Headgear Quests: headgear-quest.md
+          - Stat Disciplines: stat-discipline.md
+          - Mechromatrix Protocol: mecho.md
+      - Instances:
           - Endless Cellar: endless-cellar.md
           - Horror Toy Factory: horrortoyfactory.md
-          - Mechromatrix Protocol: mecho.md
+      - Pets:
+          - Pet System: cute-pet.md
   - Economy:
       - Random Options: random-option.md
       - "Poring Coins (new layout)": _prototype/poring-coins.md
