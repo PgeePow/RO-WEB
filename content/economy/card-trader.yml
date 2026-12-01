@@ -4,6 +4,7 @@ type: economy
 title: Card Trader
 description: Trade unwanted cards for Card Trader points and spend them on consumables at the Card Trader shop.
 section: economy
+category: Systems
 output: _prototype/generated/card-trader.md
 status: live
 custom: true

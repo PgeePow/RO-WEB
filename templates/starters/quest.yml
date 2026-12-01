@@ -1,8 +1,9 @@
 type: quest
 title: <Quest name>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
 description: <One sentence for search results.>
 section: guides
-category: Quests        # Guides menu group: Town Services | Quests | Pets
+category: Quests        # Features group: Town Services | Quests | Systems | Trading | Server Changes
 status: live
 custom: true
 last_verified: null

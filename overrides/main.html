@@ -6,6 +6,19 @@
   <link rel="apple-touch-icon" href="{{ 'assets/brand/icon-180.png' | url }}">
 {% endblock %}
 
+{#- Browser-tab / search-engine title: drop the menu emoji ("🌌 Stat Disciplines" -> "Stat Disciplines") -#}
+{% block htmltitle %}
+  {% if page.meta and page.meta.title %}
+    <title>{{ page.meta.title }} - {{ config.site_name }}</title>
+  {% elif page.title and not page.is_homepage %}
+    {% set t = page.title | striptags %}
+    {% if t[:1] > "~" and " " in t %}{% set t = t.split(" ", 1)[1] %}{% endif %}
+    <title>{{ t }} - {{ config.site_name }}</title>
+  {% else %}
+    <title>{{ config.site_name }}</title>
+  {% endif %}
+{% endblock %}
+
 {#- Announcement bar: edit `extra.announce` in mkdocs.yml, no template changes needed -#}
 {% block announce %}
   {% if config.extra.announce %}

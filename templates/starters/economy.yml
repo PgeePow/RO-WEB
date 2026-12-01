@@ -1,7 +1,9 @@
 type: economy
 title: <System name, e.g. Card Trader>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
 description: <One sentence for search results.>
 section: economy
+category: Systems       # Features group: Systems | Trading (a new name creates a new group)
 status: live
 custom: true
 last_verified: null

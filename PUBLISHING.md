@@ -45,7 +45,7 @@ python tools/wiki.py new patch v4-3
 python tools/wiki.py build content/updates/v4-3.yml --nav mkdocs.preview.yml --announce mkdocs.preview.yml
 ```
 
-`--nav` adds the patch to the top of the Updates menu (under its year).
+`--nav` adds the patch to the top of the Patch Notes menu (under its year).
 `--announce` points the banner at the top of every page at the new patch,
 using the first two highlights.
 
@@ -94,6 +94,21 @@ python tools/wiki.py build --all
 
 ---
 
+## Where pages go in the menu
+
+The site has six tabs. `section` (and `category`) decide where `--nav` puts a page:
+
+| Tab | Holds | `section` |
+|---|---|---|
+| Welcome | Server information, rules, download, Discord, Streamer Program | `server`, `community` |
+| Getting Started | First steps, troubleshooting, FAQ | `start` |
+| Features | Town Services, Quests, Systems, Trading, Server Changes | `guides`, `economy` (+ `category`); `server` + `category: Server Changes` |
+| Instances & Events | Instances, Events | `instances`, `events` |
+| Cash Shop | Cash shop, Mystery Market, Egg Scrolls, Donations | `cash-shop` |
+| Patch Notes | All patch notes, roadmap, patches by year | `updates` |
+
+---
+
 ## Page types
 
 | Type | Use it for | Starter file |
@@ -122,7 +137,8 @@ Worked examples converted from real pages:
 | `title` | Page heading and browser-tab title. No emoji. |
 | `description` | One sentence shown in Google results. |
 | `section` | `start`, `server`, `guides`, `instances`, `economy`, `events`, `cash-shop`, `updates` or `community` |
-| `category` | Guides only. The menu group under Guides: `Town Services`, `Quests` or `Pets`. A new name creates a new group. Also add the page to the Guides landing page. |
+| `icon` | Optional emoji shown before the page name in the menu, e.g. `icon: "🎯"`. Keep one per page, and reuse the same emoji for pages of the same kind (🥚 for every Egg Scroll). |
+| `category` | Features tab only. The group the page sits in: `Town Services`, `Quests`, `Systems`, `Trading` or `Server Changes`. A new name creates a new group. Also add the page to the Features landing page (`docs/_prototype/features/index.md`). |
 | `status` | `live`, `seasonal`, `soon` or `retired`. Shown as a badge. |
 | `custom` | `true` adds a "Custom system" badge. |
 | `last_verified` | Date you last checked the page against the server scripts, or `null`. |

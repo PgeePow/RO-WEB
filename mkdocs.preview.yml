@@ -69,70 +69,70 @@ extra_css:
   - stylesheets/valkaria.css
 
 nav:
-  - Home: _prototype/home.md
+  - Welcome:
+      - _prototype/index.md
+      - "ℹ️ Server Information": server-info.md
+      - "📖 Rules & Policies": rules.md
+      - "🚀 Download & Install": download.md
+      - "🎥 Streamer Program": streamer-program.md
+      - "👾 Discord ↗": https://discord.gg/5sdvj8sPYg
   - Getting Started:
-      - Download & Install: download.md
-      - Your First Steps: getting-started.md
-      - FAQ: faq.md
-      - Troubleshooting: troubleshoot.md
-  - Server Info:
-      - Rates & Settings: server-info.md
-      - Rules & Policies: rules.md
-      - Class Changes: class-changes.md
-      - Card Changes: card-changes.md
-      - MVP Behaviour: mvp-features.md
-  - Guides:
-      - _prototype/guides/index.md
+      - "⭐ Your First Steps": getting-started.md
+      - "🛟 Troubleshooting": troubleshoot.md
+      - "💬 FAQ": faq.md
+  - Features:
+      - _prototype/features/index.md
       - Town Services:
-          - Warper: warper-quest.md
-          - Healer & Buffs: healer.md
+          - "🌀 Warper": warper-quest.md
+          - "🩹 Healer & Buffs": healer.md
       - Quests:
-          - Repeatable Quests: daily-quest.md
-          - Hunting Missions: hunting-mission.md
-          - Headgear Quests: headgear-quest.md
-          - Stat Disciplines: stat-discipline.md
-          - Mechromatrix Protocol: mecho.md
+          - "🎉 Repeatable Quests": daily-quest.md
+          - "🎯 Hunting Missions": hunting-mission.md
+          - "👒 Headgear Quests": headgear-quest.md
+          - "🌌 Stat Disciplines": stat-discipline.md
+          - "🤖 Mechromatrix Protocol": mecho.md
+      - Systems:
+          - "🐾 Pet System": cute-pet.md
+          - "🎲 Random Options": random-option.md
+          - "🪙 Poring Coins": coin-system.md
+          - "🃏 Card Trader": card-trader.md
+          - "👕 Costume Converter": costume-converter.md
+      - Trading:
+          - "💰 Vending & Buying Stores": vendor.md
+          - "🛒 Marketplace": marketplace.md
+          - "🏷️ Adjusted Sell Prices": adjusted-price.md
+      - Server Changes:
+          - "🔮 Class Changes": class-changes.md
+          - "🃏 Card Changes": card-changes.md
+          - "👹 MVP Behaviour": mvp-features.md
+  - Instances & Events:
       - Instances:
-          - Endless Cellar: endless-cellar.md
-          - Horror Toy Factory: horrortoyfactory.md
-      - Pets:
-          - Pet System: cute-pet.md
-  - Economy:
-      - Random Options: random-option.md
-      - "Poring Coins (new layout)": _prototype/poring-coins.md
-      - Poring Coins (current): coin-system.md
-      - Card Trader: card-trader.md
-      - Costume Converter: costume-converter.md
-      - Adjusted Sell Prices: adjusted-price.md
-      - Vending & Buying Stores: vendor.md
-      - Marketplace: marketplace.md
-      - "Card Trader (new layout)": _prototype/generated/card-trader.md
-  - Events:
-      - King of Emperium: koe.md
-      - Halloween (seasonal): halloween.md
-      - "King of Emperium (new layout)": _prototype/generated/king-of-emperium.md
+          - "🕳️ Endless Cellar": endless-cellar.md
+          - "🧸 Horror Toy Factory": horrortoyfactory.md
+      - Events:
+          - "👑 King of Emperium": koe.md
+          - "🎃 Halloween (seasonal)": halloween.md
   - Cash Shop:
-      - Cash Shop: cashshop/mainpage.md
-      - Mystery Market: mysterymarket.md
+      - "💎 Cash Shop": cashshop/mainpage.md
+      - "🎁 Mystery Market": mysterymarket.md
       - Egg Scrolls:
-          - Ravenshade: cashshop/ravenshade/main.md
-          - Wyrdweave: cashshop/wyrdweave/main.md
-          - Oathbound: cashshop/oathbound/main.md
-          - Omenborne: cashshop/omenborne/main.md
-          - Imperium: cashshop/Imperium/main.md
-          - Cha Cosmetics: cashshop/chacosmetics/main.md
-          - Dark Lord Cloak: cashshop/dlcloak/main.md
-          - Dark Lord Manteau: cashshop/dlmanteau/main.md
-          - Everfrost: cashshop/everfrost/main.md
-          - Mechromatrix: cashshop/mechomatrix/main.md
-          - Wicked Whisper: cashshop/wickedwhisper/main.md
-      - Donations: supportus.md
-      - Donate via Sociabuzz: donate/sbuzz.md
-      - "Oathbound Egg Scroll (new layout)": _prototype/generated/oathbound.md
-  - Updates:
-      - "v4.2 (new layout)": _prototype/generated/v4-2.md
-      - Patch Notes: changelog/main.md
-      - Roadmap: roadmap.md
+          - "🥚 Ravenshade": cashshop/ravenshade/main.md
+          - "🥚 Wyrdweave": cashshop/wyrdweave/main.md
+          - "🥚 Oathbound": cashshop/oathbound/main.md
+          - "🥚 Omenborne": cashshop/omenborne/main.md
+          - "🥚 Imperium": cashshop/Imperium/main.md
+          - "🥚 Cha Cosmetics": cashshop/chacosmetics/main.md
+          - "🥚 Dark Lord Cloak": cashshop/dlcloak/main.md
+          - "🥚 Dark Lord Manteau": cashshop/dlmanteau/main.md
+          - "🥚 Everfrost": cashshop/everfrost/main.md
+          - "🥚 Mechromatrix": cashshop/mechomatrix/main.md
+          - "🥚 Wicked Whisper": cashshop/wickedwhisper/main.md
+      - Donations:
+          - "🌳 Support the Server": supportus.md
+          - "💝 Donate via Sociabuzz": donate/sbuzz.md
+  - Patch Notes:
+      - "📜 All Patch Notes": changelog/main.md
+      - "🗺️ Roadmap": roadmap.md
       - "2026":
           - v4.2: changelog/27nov26-change-log.md
           - v4.1: changelog/05nov26-change-log.md
@@ -154,6 +154,3 @@ nav:
           - v1.2: changelog/apr-change-log3.md
           - v1.1: changelog/apr-change-log2.md
           - v1.0: changelog/apr-change-log.md
-  - Community:
-      - Streamer Program: streamer-program.md
-      - Discord: https://discord.gg/5sdvj8sPYg

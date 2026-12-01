@@ -33,15 +33,16 @@ TEMPLATES = ROOT / "templates"
 TYPES = ["feature", "quest", "instance", "economy", "catalogue", "event", "patch", "troubleshooting", "faq"]
 SECTIONS = {
     # section key -> (folder after Phase 5 migration, menu path in the config)
+    # Pages in the Features tab also need `category:` (their group inside the tab).
     "start": ("start", ["Getting Started"]),
-    "server": ("server", ["Server Info"]),
-    "guides": ("guides", ["Guides"]),
-    "instances": ("instances", ["Guides", "Instances"]),
-    "economy": ("economy", ["Economy"]),
-    "events": ("events", ["Events"]),
+    "server": ("server", ["Welcome"]),
+    "guides": ("guides", ["Features"]),
+    "instances": ("instances", ["Instances & Events", "Instances"]),
+    "economy": ("economy", ["Features"]),
+    "events": ("events", ["Instances & Events", "Events"]),
     "cash-shop": ("cash-shop", ["Cash Shop"]),
-    "updates": ("updates", ["Updates"]),
-    "community": ("community", ["Community"]),
+    "updates": ("updates", ["Patch Notes"]),
+    "community": ("community", ["Welcome"]),
 }
 REQUIRED = ["type", "title", "description", "section"]
 HTML_TAGS = r"/?(br|b|i|em|strong|small|span|div|p|a|img|sup|sub|ul|ol|li|code|kbd)\b[^<>]*"
@@ -287,8 +288,13 @@ def add_to_nav(config: Path, page: dict, out: Path) -> None:
     menu = list(SECTIONS.get(page["section"], (None, [page["section"]]))[1])
     if page["type"] == "patch" and page["date"]:
         menu.append(f'"{str(page["date"])[:4]}"')
+    elif page["category"] and page["section"] == "server":
+        menu = ["Features", str(page["category"])]  # e.g. Server Changes; rates/rules stay in Welcome
     elif page["category"]:
         menu.append(str(page["category"]))
+    elif menu == ["Features"]:
+        warn(f"{config.name}: no `category:` set, so the page goes at the bottom of the Features tab. "
+             "Add e.g. `category: Systems` to put it in a group.")
     start, indent = 0, -1
     try:
         nav_at = next(i for i, ln in enumerate(lines) if re.match(r"^nav:\s*$", ln))
@@ -320,6 +326,8 @@ def add_to_nav(config: Path, page: dict, out: Path) -> None:
     while end - 1 > start and not lines[end - 1].strip():
         end -= 1
     label = page["nav_title"] or (page["version"] if page["type"] == "patch" else page["title"])
+    if page["icon"]:
+        label = f"{page['icon']} {label}"
     entry = " " * (indent + 4) + f"- {yaml_label(label)}: {docs_path}\n"
     missing = menu[len(found_path):]
     if missing and page["category"] and len(missing) == 1:

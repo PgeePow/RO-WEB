@@ -27,7 +27,7 @@ A classic Pre-Renewal Ragnarok Online server with custom quests, fair rates and 
 
 </div>
 <div markdown>
-![ValkariaRO](../assets/brand/logo.png)
+![ValkariaRO](../assets/brand/logo.webp)
 </div>
 </div>
 
@@ -84,43 +84,27 @@ Halloween, holidays and limited-time quests.
 
     ---
 
-    Rates, commands, rules, and every custom class and card change.
+    Rates, commands and rules, plus Discord and the Streamer Program.
 
     [Server info](../server-info.md){ .vk-more }
 
--   :material-sword-cross:{ .lg } <span class="vk-card-title">Gameplay Guides</span>
+-   :material-sword-cross:{ .lg } <span class="vk-card-title">Features</span>
 
     ---
 
-    Town services, quests, instances and pets, grouped so you can find them fast.
+    Town services, quests, custom systems, trading, and every class and card change.
 
-    [Browse guides](guides/index.md){ .vk-more }
+    [Browse features](features/index.md){ .vk-more }
 
--   :material-castle:{ .lg } <span class="vk-card-title">Instances</span>
-
-    ---
-
-    Endless Cellar and Horror Toy Factory.
-
-    [Instances](../endless-cellar.md){ .vk-more }
-
--   :material-scale-balance:{ .lg } <span class="vk-card-title">Items & Economy</span>
+-   :material-castle:{ .lg } <span class="vk-card-title">Instances & Events</span>
 
     ---
 
-    Random options, Poring Coins, Card Trader, vending and the Marketplace.
+    Endless Cellar, Horror Toy Factory, King of Emperium and seasonal events.
 
-    [Economy](../coin-system.md){ .vk-more }
+    [Instances & events](../endless-cellar.md){ .vk-more }
 
--   :material-trophy:{ .lg } <span class="vk-card-title">Events & Competition</span>
-
-    ---
-
-    King of Emperium and seasonal events.
-
-    [Events](../koe.md){ .vk-more }
-
--   :material-hanger:{ .lg } <span class="vk-card-title">Cash Shop & Cosmetics</span>
+-   :material-hanger:{ .lg } <span class="vk-card-title">Cash Shop</span>
 
     ---
 
@@ -128,20 +112,12 @@ Halloween, holidays and limited-time quests.
 
     [Cash shop](../cashshop/mainpage.md){ .vk-more }
 
--   :material-newspaper-variant-outline:{ .lg } <span class="vk-card-title">Updates & News</span>
+-   :material-newspaper-variant-outline:{ .lg } <span class="vk-card-title">Patch Notes</span>
 
     ---
 
     Every patch note since launch, plus the roadmap.
 
     [Patch notes](../changelog/main.md){ .vk-more }
-
--   :material-account-group:{ .lg } <span class="vk-card-title">Help & Community</span>
-
-    ---
-
-    Discord, the Streamer Program and how to reach the GM team (`@request`).
-
-    [Community](../streamer-program.md){ .vk-more }
 
 </div>

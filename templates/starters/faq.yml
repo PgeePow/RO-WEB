@@ -1,5 +1,6 @@
 type: faq
 title: Frequently Asked Questions
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
 description: <One sentence for search results.>
 section: start
 status: live

@@ -12,7 +12,7 @@ mkdocs serve -f mkdocs.preview.yml
 
 Open http://127.0.0.1:8000. The first build takes about 90 seconds because of the item-icon library.
 
-- **Home**: the new homepage prototype (`docs/_prototype/home.md`)
+- **Home**: the new homepage prototype (`docs/_prototype/index.md`)
 - **Economy → Poring Coins (new layout)**: one feature page rebuilt in the new style, shown next to the current page for comparison
 
 `mkdocs.yml` excludes `docs/_prototype/` so the live build is unaffected. `mkdocs.preview.yml` inherits everything from `mkdocs.yml` and only changes theme, menu and CSS.

@@ -1,5 +1,6 @@
 type: troubleshooting
 title: <Problem area, e.g. Client won't start>
+# icon: "🎯"            # optional: emoji shown before the page name in the menu
 description: <One sentence for search results.>
 section: start
 status: live
