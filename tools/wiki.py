@@ -4,11 +4,13 @@
     python tools/wiki.py new <type> <slug>        start a page from a template
     python tools/wiki.py build <file.yml> [...]   turn YAML into a Markdown page
     python tools/wiki.py build --all              rebuild every page in content/
+    python tools/wiki.py build content/news/<post>.yml   add a news post (rebuilds homepage + News)
     python tools/wiki.py check                    links, images, headings, leftovers
     python tools/wiki.py image <picture> --to <folder> --name <name>
 
 Page types: feature, quest, instance, economy, catalogue, event, patch,
-troubleshooting, faq.  Run any command with -h for its options.
+troubleshooting, faq, home, news-archive.
+News posts:  python tools/wiki.py new news <slug>.  Run any command with -h for its options.
 """
 from __future__ import annotations
 
@@ -30,7 +32,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CONTENT = ROOT / "content"
 TEMPLATES = ROOT / "templates"
-TYPES = ["feature", "quest", "instance", "economy", "catalogue", "event", "patch", "troubleshooting", "faq"]
+NEWS = CONTENT / "news"          # one YAML file per news post; shown on the homepage and the News page
+NEWS_PAGES = ("home", "news-archive")     # page types that list news posts
+TYPES = ["feature", "quest", "instance", "economy", "catalogue", "event", "patch", "troubleshooting", "faq",
+         "home", "news-archive"]
 SECTIONS = {
     # section key -> (folder after Phase 5 migration, menu path in the config)
     # Pages in the Features tab also need `category:` (their group inside the tab).
@@ -78,6 +83,8 @@ def rel(p: Path) -> str:
 
 # --------------------------------------------------------------------------- new
 def cmd_new(a: argparse.Namespace) -> int:
+    if a.type == "news":
+        return new_news_post(a)
     if a.type not in TYPES:
         err(f"Unknown type '{a.type}'. Choose one of: {', '.join(TYPES)}")
         return 1
@@ -98,6 +105,22 @@ def cmd_new(a: argparse.Namespace) -> int:
     print(f"\nNext:\n  1. Fill in every <...> value in {rel(target)}\n"
           f"  2. python tools/wiki.py build {rel(target)} --nav mkdocs.yml\n"
           f"  3. mkdocs serve   (preview at http://127.0.0.1:8000)")
+    return 0
+
+
+def new_news_post(a: argparse.Namespace) -> int:
+    today = dt.date.today().isoformat()
+    target = NEWS / f"{today}-{slugify(a.slug)}.yml"
+    if target.exists():
+        err(f"{rel(target)} already exists. Edit it, or pick another name.")
+        return 1
+    NEWS.mkdir(parents=True, exist_ok=True)
+    starter = (TEMPLATES / "starters" / "news.yml").read_text(encoding="utf-8")
+    target.write_text(starter.replace("<date>", today), encoding="utf-8", newline="\n")
+    ok(f"Created {rel(target)}")
+    print(f"\nNext:\n  1. Fill in the post in {rel(target)} (delete lines you don't need)\n"
+          f"  2. python tools/wiki.py build {rel(target)}\n"
+          f"     (rebuilds the homepage and the News page)")
     return 0
 
 
@@ -179,12 +202,90 @@ def render(page: dict, src: Path, out: Path) -> tuple[str, list[str]]:
         trim_blocks=False,
         lstrip_blocks=False,
     )
-    env.globals.update(asset=asset, icon_path=item_icon, mob_path=mob_icon)
+    def link(path) -> str:
+        """URL for a raw-HTML link (MkDocs doesn't rewrite those): a page in docs/
+        ("events/x.md"), a file in docs/, or a full URL."""
+        path = str(path)
+        if re.match(r"^[a-z]+:", path) or path.startswith("#"):
+            return path
+        p, _, frag = path.partition("#")
+        if not (DOCS / p).exists():
+            problems.append(f"link not found: {p}")
+        if not p.endswith(".md"):
+            return asset(p).replace(" ", "%20") + (f"#{frag}" if frag else "")
+
+        def url_dir(md: str) -> str:
+            stem = md[:-3]
+            if stem == "index" or stem.endswith("/index"):
+                stem = stem[:-5].rstrip("/")
+            return stem or "."
+        here = url_dir(out.relative_to(DOCS).as_posix())
+        r = os.path.relpath(url_dir(p), here).replace(os.sep, "/")
+        return ("./" if r == "." else r + "/") + (f"#{frag}" if frag else "")
+
+    def nice_date(d) -> str:
+        try:
+            d = dt.date.fromisoformat(str(d)[:10])
+        except ValueError:
+            return str(d)
+        return f"{d.day} {d:%b %Y}"
+
+    news = []
+    if page["type"] in NEWS_PAGES:
+        news, bad = load_news()
+        problems += bad
+
+    env.globals.update(asset=asset, icon_path=item_icon, mob_path=mob_icon, link=link, news=news)
     env.filters["yq"] = lambda s: yaml_dq(str(s))
+    env.filters["nice_date"] = nice_date
     tpl = env.get_template(f"{page['type']}.md.j2")
     text = tpl.render(page=page, source=rel(src))
     text = re.sub(r"\n{3,}", "\n\n", text).strip() + "\n"
     return text, problems
+
+
+NEWS_REQUIRED = ["title", "date", "summary"]
+NEWS_TAGS = ["news", "patch", "event", "guide", "cash-shop", "maintenance"]
+
+
+def load_news() -> tuple[list, list[str]]:
+    """All posts in content/news/, newest first, plus any problems found."""
+    posts, problems = [], []
+    for f in sorted(NEWS.glob("*.yml")):
+        try:
+            post = load_page(f)
+        except Exception as e:  # noqa: BLE001
+            problems.append(f"{rel(f)}: could not read YAML ({e})")
+            continue
+        if find_placeholders(post):
+            problems.append(f"{rel(f)}: unfilled <...> values, post skipped")
+            continue
+        missing = [k for k in NEWS_REQUIRED if not post.get(k)]
+        if missing:
+            problems.append(f"{rel(f)}: missing {', '.join(missing)}")
+            continue
+        post.setdefault("tag", "news")
+        if post["tag"] not in NEWS_TAGS:
+            problems.append(f"{rel(f)}: unknown tag '{post['tag']}' (use {', '.join(NEWS_TAGS)})")
+        post["slug"] = f.stem
+        posts.append(post)
+    posts.sort(key=lambda p: (str(p["date"]), p["slug"]), reverse=True)
+    return wrap(posts), problems
+
+
+def news_pages() -> list[Path]:
+    """Content files whose page lists news (rebuilt whenever a post changes)."""
+    out = []
+    for f in sorted(CONTENT.rglob("*.yml")):
+        if NEWS in f.parents:
+            continue
+        try:
+            t = load_page(f).get("type")
+            if t in NEWS_PAGES:
+                out.append((t == "home", f))   # homepage last: it links to the News page
+        except Exception:  # noqa: BLE001
+            pass
+    return [f for _, f in sorted(out)]
 
 
 class Page:
@@ -269,7 +370,20 @@ def build_one(src: Path, a: argparse.Namespace) -> bool:
 def cmd_build(a: argparse.Namespace) -> int:
     files = [Path(f) for f in a.files]
     if a.all:
-        files = sorted(CONTENT.rglob("*.yml"))
+        files = sorted(f for f in CONTENT.rglob("*.yml") if NEWS not in f.parents)
+    # A news post isn't a page: building one rebuilds the pages that list news.
+    posts = [f for f in files if NEWS in f.resolve().parents]
+    for f in posts:
+        holes = find_placeholders(load_page(f))
+        if holes:
+            err(f"{rel(f)}: {len(holes)} value(s) still need filling in (or delete the line):")
+            for h in holes:
+                print("        " + h)
+            return 1
+    if posts:
+        files = [f for f in files if f not in posts]
+        files += [f for f in news_pages() if f.resolve() not in {x.resolve() for x in files}]
+        ok(f"{len(posts)} news post(s): rebuilding the pages that show news")
     if not files:
         err("Nothing to build. Give one or more .yml files, or --all.")
         return 1
@@ -579,7 +693,7 @@ def main(argv=None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     n = sub.add_parser("new", help="start a new page from a template")
-    n.add_argument("type", help=", ".join(TYPES))
+    n.add_argument("type", help=", ".join(TYPES) + ", or news for a news post")
     n.add_argument("slug", help="short name, becomes the file name, e.g. fishing-system")
     n.add_argument("--section", help="override the section from the template")
     n.set_defaults(func=cmd_new)

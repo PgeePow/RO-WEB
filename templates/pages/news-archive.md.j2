@@ -1,0 +1,13 @@
+{% import "_macros.md.j2" as m with context -%}
+{% import "_news.md.j2" as n with context -%}
+{{ m.front_matter(page) }}
+
+# {{ page.title }}
+
+{{ page.summary }}
+
+<div class="vk-news-list">
+{%- for p in news %}
+{{ n.card(p) }}
+{%- endfor %}
+</div>

@@ -1,0 +1,26 @@
+{#- News building blocks shared by the homepage and the News page. -#}
+{% set TAGS = {"news": "News", "patch": "Patch", "event": "Event", "guide": "Guide", "cash-shop": "Cash Shop", "maintenance": "Maintenance"} %}
+
+{% macro tag(p) -%}
+<span class="vk-pill vk-pill--{{ p.tag }}">{{ TAGS.get(p.tag, p.tag) }}</span>
+{%- endmacro %}
+
+{% macro meta(p) -%}
+<div class="vk-news__meta">{{ tag(p) }}<span>{% if p.source == "discord" %}Discord{% if p.channel %} {{ p.channel }}{% endif %} · {% endif %}{{ p.date | nice_date }}</span></div>
+{%- endmacro %}
+
+{#- A news card. `pictures` shows the image (if the post has one) on top. -#}
+{% macro card(p, pictures=true) -%}
+{%- set el = "a" if p.link else "div" -%}
+<{{ el }} class="vk-news"{% if p.link %} href="{{ link(p.link) }}"{% endif %} id="{{ p.slug }}">
+{%- if pictures and p.image %}<img class="vk-news__img off-glb" src="{{ link(p.image) }}" alt="" loading="lazy">{% endif %}
+<div class="vk-news__body">
+{{ meta(p) }}
+<h3>{{ p.title }}</h3>
+<p>{{ p.summary }}</p>
+{%- if p.link %}
+<span class="vk-more">{{ p.link_text or "Read more" }} →</span>
+{%- endif %}
+</div>
+</{{ el }}>
+{%- endmacro %}

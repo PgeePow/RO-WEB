@@ -1,0 +1,11 @@
+# News post: shown on the homepage and the News page, newest first.
+# Copy the text from the Discord announcement. Keep the summary to 1-2 sentences.
+title: <Post title>
+date: <date>                 # YYYY-MM-DD, the day it was announced
+tag: news                    # news, patch, event, guide, cash-shop or maintenance
+source: discord              # delete this line if the post didn't come from Discord
+channel: "#announcements"    # optional: the Discord channel
+summary: <One or two sentences about the post.>
+image: assets/news/<file>.webp   # optional picture (docs/ path). Delete if none.
+link: <events/page.md>           # optional: wiki page (docs/ path) or full URL. Delete if none.
+link_text: Read more

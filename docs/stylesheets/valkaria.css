@@ -311,3 +311,102 @@
 /* ---------- Legacy: feature rows on welcome.md (old homepage, kept at /welcome/) ---------- */
 .md-typeset .custom-feature { display: flex; align-items: center; gap: 10px; }
 .md-typeset .custom-feature .icon { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; font-size: 30px; }
+
+/* ---------- Homepage (Layout C: bento tiles) + News page ----------
+   Built from content/home.yml and content/news/ by tools/wiki.py. */
+.md-typeset .vk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+.md-typeset .vk-home { margin-top: .4rem; }
+.md-typeset .vk-bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(9.5rem, auto); gap: .8rem; }
+.md-typeset .vk-tile {
+  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: .3rem;
+  padding: 1rem 1.1rem; border-radius: 14px; min-width: 0;
+  background: var(--vk-surface); border: 1px solid var(--vk-line); color: var(--md-default-fg-color);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.md-typeset a.vk-tile:hover, .md-typeset a.vk-tile:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(5, 9, 30, .28); color: var(--md-default-fg-color); }
+.md-typeset .vk-tile h2, .md-typeset .vk-tile h3 { margin: .1rem 0 .2rem; border: 0; padding: 0; }
+.md-typeset .vk-tile h3 { font-size: .95rem; line-height: 1.3; }
+.md-typeset .vk-tile p { margin: 0; font-size: .74rem; line-height: 1.55; }
+.md-typeset .vk-tile ul { margin: .2rem 0 0 1.1em; padding: 0; font-size: .74rem; }
+.md-typeset .vk-tile ul li { margin: 0; }
+.md-typeset .vk-kicker { font-size: .6rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--vk-muted); }
+.md-typeset .vk-more { margin-top: auto; padding-top: .4rem; font-size: .7rem; font-weight: 600; color: var(--vk-gold-text); }
+
+/* Pills */
+.md-typeset .vk-pill { align-self: flex-start; display: inline-block; font-size: .56rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; line-height: 1; padding: .3em .7em; border-radius: 999px; color: #fff; background: var(--vk-soon); }
+.md-typeset .vk-pill--new { background: var(--vk-gold-400); color: #1b1300; }
+.md-typeset .vk-pill--patch { background: var(--vk-live); }
+.md-typeset .vk-pill--event { background: var(--vk-seasonal); }
+.md-typeset .vk-pill--guide, .md-typeset .vk-pill--discord { background: #5865f2; }
+.md-typeset .vk-pill--cash-shop { background: var(--vk-custom); }
+.md-typeset .vk-pill--maintenance { background: var(--vk-verify); }
+
+/* Featured costume release: 2 x 2 */
+.md-typeset .vk-tile--feature {
+  grid-column: span 2; grid-row: span 2; min-height: 20rem; padding: 1.4rem;
+  background: radial-gradient(circle at 78% 50%, #3d2f7d 0%, var(--vk-navy-800) 68%); border: 0; color: #fff;
+  container-type: inline-size;
+}
+.md-typeset .vk-feature__text { position: relative; z-index: 1; max-width: 50%; display: flex; flex-direction: column; gap: .5rem; }
+.md-typeset .vk-tile--feature h2 { font-family: var(--vk-font-display); font-size: clamp(1.1rem, 4.4cqi, 1.6rem); line-height: 1.15; letter-spacing: .01em; color: #fff; overflow-wrap: normal; word-break: normal; hyphens: none; }
+.md-typeset .vk-tile--feature p { color: var(--vk-silver-300); font-size: .8rem; }
+.md-typeset .vk-tile--feature .md-button { align-self: flex-start; margin-top: .5rem; }
+.md-typeset .vk-feature__img { position: absolute; right: 1.4rem; top: 50%; transform: translateY(-50%); width: auto; height: 72%; max-width: 44%; object-fit: contain; border-radius: 12px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--vk-gold-300) 60%, transparent), 0 16px 40px rgba(0,0,0,.45); }
+.md-typeset .vk-feature__items { position: absolute; left: 1.4rem; bottom: 1.2rem; display: flex; gap: .4rem; }
+.md-typeset .vk-feature__items img { width: 2.2rem; height: 2.2rem; object-fit: contain; background: #fff; border-radius: 8px; padding: .15rem; }
+
+/* Patch + event */
+.md-typeset .vk-tile--patch { background: var(--vk-navy-900); border-color: var(--vk-navy-700); color: #fff; }
+.md-typeset .vk-tile--patch h3 { color: #fff; }
+.md-typeset .vk-tile--patch ul { color: var(--vk-silver-300); }
+.md-typeset .vk-tile--event { border: 0; color: #fff; background: linear-gradient(135deg, var(--vk-navy-700), var(--vk-navy-900)); }
+.md-typeset .vk-tile--festive { background: linear-gradient(135deg, #7a1f2b, var(--vk-navy-700)); }
+.md-typeset .vk-tile--event h3 { color: #fff; }
+.md-typeset .vk-tile--event p { color: #f1dfe2; }
+.md-typeset .vk-tile--patch .vk-more, .md-typeset .vk-tile--event .vk-more { color: var(--vk-gold-300); }
+.md-typeset a.vk-tile--patch:hover, .md-typeset a.vk-tile--event:hover { color: #fff; }
+
+/* Picture tiles (news with an image) */
+.md-typeset .vk-tile--pic { padding: 0; border: 0; justify-content: flex-end; background-color: var(--vk-navy-700); background-size: cover; background-position: center; }
+.md-typeset .vk-tile__overlay { padding: 2.2rem 1rem .9rem; background: linear-gradient(transparent, rgba(8, 10, 25, .92)); display: flex; flex-direction: column; gap: .3rem; }
+.md-typeset .vk-tile--pic h3 { color: #fff; margin: 0; }
+.md-typeset a.vk-tile--pic:hover { color: #fff; }
+
+/* Previous release (2 wide) + plain tiles */
+.md-typeset .vk-tile--previous { grid-column: span 2; flex-direction: row; align-items: center; gap: 1rem; }
+.md-typeset .vk-tile--previous img { width: 5.5rem; height: 5.5rem; object-fit: cover; border-radius: 12px; flex: none; }
+.md-typeset .vk-tile--previous h3, .md-typeset .vk-tile--plain h3 { color: var(--vk-heading); }
+.md-typeset .vk-tile--plain { justify-content: space-between; }
+.md-typeset .vk-tile__button { display: block; text-align: center; font-size: .72rem; font-weight: 600; padding: .45rem .6rem; border-radius: 8px; border: 1px solid var(--vk-line); color: var(--vk-heading); background: var(--vk-surface-2); }
+
+/* Latest news row + News page */
+.md-typeset .vk-home__head { display: flex; align-items: baseline; justify-content: space-between; margin: 1.8rem 0 .7rem; }
+.md-typeset .vk-home__head h2 { margin: 0; border: 0; padding: 0; font-family: var(--vk-font-display); }
+.md-typeset .vk-home__head a { font-size: .75rem; font-weight: 600; color: var(--vk-gold-text); }
+.md-typeset .vk-news-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.md-typeset .vk-news-list { display: grid; gap: .8rem; max-width: 46rem; }
+.md-typeset .vk-news { display: flex; flex-direction: column; background: var(--vk-surface); border: 1px solid var(--vk-line); border-radius: 12px; overflow: hidden; color: var(--md-default-fg-color); transition: transform .15s ease, box-shadow .15s ease; scroll-margin-top: 4rem; }
+.md-typeset a.vk-news:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(5, 9, 30, .22); color: var(--md-default-fg-color); }
+.md-typeset .vk-news__img { width: 100%; max-height: 18rem; object-fit: cover; border-radius: 0; display: block; }
+.md-typeset .vk-news__body { padding: .8rem 1rem 1rem; display: flex; flex-direction: column; gap: .2rem; flex: 1; }
+.md-typeset .vk-news__meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .66rem; color: var(--vk-muted); }
+.md-typeset .vk-news h3 { margin: .2rem 0 0; font-size: .9rem; color: var(--vk-heading); }
+.md-typeset .vk-news p { margin: 0; font-size: .74rem; }
+
+/* Tablet: 2 columns */
+@media screen and (max-width: 76em) {
+  .md-typeset .vk-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Phone: 1 column, featured picture moves under the text */
+@media screen and (max-width: 45em) {
+  .md-typeset .vk-bento, .md-typeset .vk-news-grid { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .vk-tile--feature, .md-typeset .vk-tile--previous { grid-column: auto; grid-row: auto; }
+  .md-typeset .vk-tile--feature { min-height: 0; }
+  .md-typeset .vk-feature__text { max-width: none; }
+  .md-typeset .vk-feature__img { position: static; transform: none; max-width: 100%; height: auto; width: 100%; max-height: 16rem; margin-top: 1rem; }
+  .md-typeset .vk-feature__items { position: static; margin-top: .8rem; flex-wrap: wrap; }
+  .md-typeset .vk-tile--pic { min-height: 11rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .vk-tile, .md-typeset .vk-news { transition: none; }
+}
