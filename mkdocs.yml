@@ -120,9 +120,11 @@ nav:
       - Instances:
           - "🕳️ Endless Cellar": endless-cellar.md
           - "🧸 Horror Toy Factory": horrortoyfactory.md
+          - 🌊 Izlude Dungeon Access: instances/izlude-dungeon-access.md
       - Events:
           - "👑 King of Emperium": koe.md
           - "🎃 Halloween (seasonal)": halloween.md
+          - 🔥 Monster Invasion: events/monster-invasion.md
   - Cash Shop:
       - "💎 Cash Shop": cashshop/mainpage.md
       - "🎁 Mystery Market": mysterymarket.md
