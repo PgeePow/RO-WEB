@@ -88,47 +88,54 @@ Players can exchange their **Poring Coins** for various rewards at the **Poring 
 
 #### **NPC Location**:
 - **City Name**: Prontera (Main Office)
-- **Coordinates**: /navi prt_in 41/103
+- **Coordinates**: /navi prt_in 136/29
 - **NPC Name**: Poring Coin Trader
 
 ![Poring Coin Trader](assets/npc/poring_coin_trader.png)
 
 #### **Available Items for Exchange**:
-| Item Name              | Required Poring Coins |
-|------------------------|----------------------|
-| ![12265](assets/item/12265.png) Life Insurance<br> | ![ 3 Coins ](assets/item/7539.png) x10 Coins |
-| ![12215](assets/item/12215.png) Blessing 10 Scroll<br> | ![ 5 Coins ](assets/item/7539.png) x2 Coins |
-| ![12216](assets/item/12216.png) Increase Agility 10 Scroll<br> | ![ 5 Coins ](assets/item/7539.png) x2 Coins |
-| ![12208](assets/item/12208.png) Battle Manual<br> | ![ 5 Coins ](assets/item/7539.png) x20 Coins |
-| ![14592](assets/item/14592.png) Job Battle Manual<br> | ![ 5 Coins ](assets/item/7539.png) x20 Coins |
-| ![14535](assets/item/14535.png) Medium Life Potion<br> | ![ 10 Coins ](assets/item/7539.png) x15 Coins |
-| ![14537](assets/item/14537.png) Regeneration Potion<br> | ![ 10 Coins ](assets/item/7539.png) x15 Coins |
-| ![12211](assets/item/12211.png) Kafra Card<br> | ![ 15 Coins ](assets/item/7539.png) x50 Coins |
-| ![7776](assets/item/7776.png) Max Weight Up Scroll<br> | ![ 70 Coins ](assets/item/7539.png) x100 Coins |
-| ![12214](assets/item/12214.png) Convex Mirror<br> | ![ 200 Coins ](assets/item/7539.png) x200 Coins |
-| ![14601](assets/item/14601.png) Tyr's Blessing<br> | ![ 55 Coins ](assets/item/7539.png) x55 Coins |
-| ![12438](assets/item/12438.png) Giant Fly Wing (F)<br> | ![ 55 Coins ](assets/item/7539.png) x25 Coins |
-| ![12909](assets/item/12909.png) Kafra Card Box<br> | ![ 65 Coins ](assets/item/7539.png) x500 Coins |
-| ![12913](assets/item/12913.png) Blessing 10 Scroll Box<br> | ![ 50 Coins ](assets/item/7539.png) x20 Coins |
-| ![13698](assets/item/13698.png) Increase Agility 10 Box<br> | ![ 50 Coins ](assets/item/7539.png) x20 Coins |
-| ![13710](assets/item/13710.png) Max Weight Up Box<br> | ![ 700 Coins ](assets/item/7539.png) x950 Coins |
-| ![13714](assets/item/13714.png) Medium Life Potion Box<br> | ![ 100 Coins ](assets/item/7539.png) x150 Coins |
-| ![14113](assets/item/14113.png) Regeneration Box (F) x10<br> | ![ 100 Coins ](assets/item/7539.png) x150 Coins |
-| ![20295](assets/item/20295.png) Poring Sunglasses (J)<br> | ![ 150 Coins ](assets/item/7539.png) x150 Coins |
-| ![19672](assets/item/19672.png) Poring Letter<br> | ![ 150 Coins ](assets/item/7539.png) x150 Coins |
-| ![19631](assets/item/19631.png) Boss Hat<br> | ![ 165 Coins ](assets/item/7539.png) x165 Coins |
-| ![31051](assets/item/31051.png) Happy Summer Sun Visor<br> | ![ 170 Coins ](assets/item/7539.png) x170 Coins |
-| ![20133](assets/item/20133.png) Poring Mascot Costume<br> | ![ 170 Coins ](assets/item/7539.png) x170 Coins |
-| ![20416](assets/item/20416.png) 1st Grade Balloon<br> | ![ 185 Coins ](assets/item/7539.png) x185 Coins |
-| ![31404](assets/item/31404.png) Poring Traffic Light<br> | ![ 200 Coins ](assets/item/7539.png) x200 Coins |
-| ![31090](assets/item/31090.png) Angeling Wanna Fly<br> | ![ 230 Coins ](assets/item/7539.png) x230 Coins |
-| ![2765](assets/item/2765.gif) Novice Figure<br> | ![ 50 Coins ](assets/item/7539.png) x50 Coins |
-| ![2766](assets/item/2766.gif) Swordman Figure <br> | ![ 100 Coins ](assets/item/7539.png) x100 Coins |
-| ![2767](assets/item/2767.gif) Acolyte Figure <br> | ![ 100 Coins ](assets/item/7539.png) x100 Coins |
-| ![2768](assets/item/2768.gif) Mage Figure <br> | ![ 100 Coins ](assets/item/7539.png) x100 Coins |
-| ![2769](assets/item/2769.gif) Archer Figure <br> | ![ 100 Coins ](assets/item/7539.png) x100 Coins |
-| ![2770](assets/item/2770.gif) Thief Figure <br> | ![ 100 Coins ](assets/item/7539.png) x100 Coins |
-| ![2772](assets/item/2771.gif) Merchant Figure <br> | ![ 100 Coins ](assets/item/7539.png) x100 Coins |
+| Item | Poring Coins |
+|---|---|
+| <span class="vk-item">![](assets/item/12265.png)Life Insurance<small>12265</small></span> | <span class="vk-num">10</span> |
+| <span class="vk-item">![](assets/item/12216.png)Increase Agility 10 Scroll<small>12216</small></span> | <span class="vk-num">2</span> |
+| <span class="vk-item">![](assets/item/12215.png)Blessing 10 Scroll<small>12215</small></span> | <span class="vk-num">2</span> |
+| <span class="vk-item">![](assets/item/12208.png)Battle Manual<small>12208</small></span> | <span class="vk-num">20</span> |
+| <span class="vk-item">![](assets/item/12312.png)Thick Battle Manual<small>12312</small></span> | <span class="vk-num">150</span> |
+| <span class="vk-item">![](assets/item/14592.png)Job Battle Manual<small>14592</small></span> | <span class="vk-num">20</span> |
+| <span class="vk-item">![](assets/item/14535.png)Medium Life Potion<small>14535</small></span> | <span class="vk-num">15</span> |
+| <span class="vk-item">![](assets/item/14537.png)Regeneration Potion<small>14537</small></span> | <span class="vk-num">15</span> |
+| <span class="vk-item">![](assets/item/12211.png)Kafra Card<small>12211</small></span> | <span class="vk-num">50</span> |
+| <span class="vk-item">![](assets/item/7776.png)Gym Pass<small>7776</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/7621.png)Token of Siegfried<small>7621</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/12214.png)Convex Mirror<small>12214</small></span> | <span class="vk-num">200</span> |
+| <span class="vk-item">![](assets/item/14536.png)Abrasive<small>14536</small></span> | <span class="vk-num">35</span> |
+| <span class="vk-item">![](assets/item/14601.png)Tyr's Blessing<small>14601</small></span> | <span class="vk-num">55</span> |
+| <span class="vk-item">![](assets/item/12914.png)Increase Agility 10 Scroll Box<small>12914</small></span> | <span class="vk-num">20</span> |
+| <span class="vk-item">![](assets/item/12913.png)Blessing 10 Scroll Box<small>12913</small></span> | <span class="vk-num">20</span> |
+| <span class="vk-item">![](assets/item/12910.png)Giant Fly Wing Box<small>12910</small></span> | <span class="vk-num">10</span> |
+| <span class="vk-item">![](assets/item/14003.png)Elite Siege Supply Box<small>14003</small></span> | <span class="vk-num">35</span> |
+| <span class="vk-item">![](assets/item/12575.png)Elven Arrow Quiver (500 Elven Arrows)<small>12575</small></span> | <span class="vk-num">25</span> |
+| <span class="vk-item">![](assets/item/12909.png)Kafra Card Box<small>12909</small></span> | <span class="vk-num">500</span> |
+| <span class="vk-item">![](assets/item/12210.png)Bubble Gum<small>12210</small></span> | <span class="vk-num">650</span> |
+| <span class="vk-item">![](assets/item/13710.png)Gym Pass Box<small>13710</small></span> | <span class="vk-num">950</span> |
+| <span class="vk-item">![](assets/item/13714.png)Medium Life Potion 10 Box<small>13714</small></span> | <span class="vk-num">150</span> |
+| <span class="vk-item">![](assets/item/14113.png)Regeneration Potion 10 Box<small>14113</small></span> | <span class="vk-num">150</span> |
+| <span class="vk-item">![](assets/item/20295.png)Costume Poring Sunglasses<small>20295</small></span> | <span class="vk-num">150</span> |
+| <span class="vk-item">![](assets/item/19672.png)Costume Poring Letter<small>19672</small></span> | <span class="vk-num">150</span> |
+| <span class="vk-item">![](assets/item/19631.png)Costume Poring Fedora Hat<small>19631</small></span> | <span class="vk-num">165</span> |
+| <span class="vk-item">![](assets/item/31051.png)Costume Poring Sun Visor<small>31051</small></span> | <span class="vk-num">170</span> |
+| <span class="vk-item">![](assets/item/20133.png)Costume Poring Mascot<small>20133</small></span> | <span class="vk-num">170</span> |
+| <span class="vk-item">![](assets/item/20416.png)Costume Grade 1 Balloon<small>20416</small></span> | <span class="vk-num">185</span> |
+| <span class="vk-item">![](assets/item/31404.png)Costume Poring Traffic Light<small>31404</small></span> | <span class="vk-num">200</span> |
+| <span class="vk-item">![](assets/item/31090.png)Costume Angelring Hat<small>31090</small></span> | <span class="vk-num">230</span> |
+| <span class="vk-item">![](assets/item/2765.png)Novice Figure<small>2765</small></span> | <span class="vk-num">50</span> |
+| <span class="vk-item">![](assets/item/2766.png)Swordman Figure<small>2766</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/2767.png)Acolyte Figure<small>2767</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/2768.png)Mage Figure<small>2768</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/2769.png)Archer Figure<small>2769</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/2770.png)Thief Figure<small>2770</small></span> | <span class="vk-num">100</span> |
+| <span class="vk-item">![](assets/item/2771.png)Merchant Figure<small>2771</small></span> | <span class="vk-num">100</span> |
+| Rental Fishing Set (43014): rents a Lure, Fisher's Boots and Fisher's Muffler for 8 hours | <span class="vk-num">50</span> |
 
 > *More items may be added in the future as the system evolves.*
 
