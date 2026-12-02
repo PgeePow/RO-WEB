@@ -61,6 +61,36 @@ Each command copies a starter file into `content/`. Every value written as
 `<...>` must be filled in. The build refuses to run and lists any that are left.
 Delete optional blocks you don't need: empty sections are left out of the page.
 
+### Post news (for example a Discord announcement)
+
+```powershell
+python tools/wiki.py new news monster-invasion
+# fill in content/news/2026-12-02-monster-invasion.yml
+python tools/wiki.py build content/news/2026-12-02-monster-invasion.yml
+```
+
+One file per post: title, date, tag, a 1–2 sentence summary, and optionally a picture
+and a link to the full guide. Building a post rebuilds the **homepage** and the
+**News** page (`docs/news/index.md`), which list every post, newest first.
+
+On the homepage, the 2 newest posts **with a picture** become picture tiles and the
+next 3 appear under "Latest news". Tags: `news`, `patch`, `event`, `guide`,
+`cash-shop`, `maintenance`. Add `source: discord` to show "From Discord".
+
+### Update the homepage (new costume release, patch or event)
+
+Edit `content/home.yml`, then:
+
+```powershell
+python tools/wiki.py build content/home.yml
+```
+
+- `featured`: the big tile. Put the newest costume scroll here: title, text, preview
+  picture, link to its page, and up to 6 costume pictures.
+- `previous`: move the old `featured` release here when a new one arrives.
+- `patch`: version, date, 3 highlights and the patch notes page.
+- `event`: the running event. Delete the block when no event is on.
+
 ### Add an Egg Scroll or costume collection
 
 ```powershell
@@ -121,6 +151,10 @@ The site has six tabs. `section` (and `category`) decide where `--nav` puts a pa
 | `patch` | Patch notes | `templates/starters/patch.yml` |
 | `troubleshooting` | Error codes and fixes | `templates/starters/troubleshooting.yml` |
 | `faq` | Question-and-answer pages | `templates/starters/faq.yml` |
+| `home` | The homepage (only `content/home.yml`) | — |
+| `news-archive` | The News page (only `content/server/news.yml`) | — |
+
+News posts in `content/news/` aren't pages; start one with `new news <name>` (starter: `templates/starters/news.yml`).
 
 Worked examples converted from real pages:
 

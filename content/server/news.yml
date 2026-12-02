@@ -1,0 +1,9 @@
+# The News page (docs/news/index.md): every post in content/news/, newest first.
+# Rebuilt automatically when you build a news post.
+type: news-archive
+title: News
+icon: "📰"
+description: All ValkariaRO announcements, events and updates, newest first.
+section: server
+output: news/index.md
+summary: Announcements, events and updates from the ValkariaRO team, newest first. For live updates, join our [Discord](https://discord.gg/5sdvj8sPYg).

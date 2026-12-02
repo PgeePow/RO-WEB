@@ -1,0 +1,74 @@
+{% import "_macros.md.j2" as m with context -%}
+{% import "_news.md.j2" as n with context -%}
+{{ m.front_matter(page) }}
+
+{#- Picture tiles: the 2 newest posts with a picture. "Latest news": the next 3 posts. -#}
+{%- set pics = (news | selectattr("image") | list)[:2] %}
+{%- set pic_slugs = pics | map(attribute="slug") | list %}
+{%- set rest = (news | rejectattr("slug", "in", pic_slugs) | list)[:3] %}
+{%- set f = page.featured %}
+
+<div class="vk-home">
+<h1 class="vk-sr">{{ page.title }}</h1>
+<div class="vk-bento">
+{%- if f %}
+<div class="vk-tile vk-tile--feature">
+<div class="vk-feature__text">
+<span class="vk-pill vk-pill--new">{{ f.label or "New in Cash Shop" }}</span>
+<h2>{{ f.title }}</h2>
+<p>{{ f.text }}</p>
+<a class="md-button md-button--primary" href="{{ link(f.link) }}">{{ f.link_text or "See the costumes" }}</a>
+</div>
+<img class="vk-feature__img off-glb" src="{{ link(f.image) }}" alt="{{ f.title }} costumes preview">
+{%- if f["items"] %}
+<div class="vk-feature__items">
+{%- for i in f["items"][:6] %}<img class="off-glb" src="{{ link(i.image) }}" alt="{{ i.name }}" title="{{ i.name }}" loading="lazy">{% endfor %}
+</div>
+{%- endif %}
+</div>
+{%- endif %}
+{%- if page.patch %}
+<a class="vk-tile vk-tile--patch" href="{{ link(page.patch.link) }}">
+<span class="vk-pill vk-pill--patch">Patch {{ page.patch.version }}</span>
+<h3>Now live · {{ page.patch.date | nice_date }}</h3>
+<ul>{% for h in page.patch.highlights[:3] %}<li>{{ h }}</li>{% endfor %}</ul>
+<span class="vk-more">Patch notes →</span>
+</a>
+{%- endif %}
+{%- if page.event %}
+<a class="vk-tile vk-tile--event vk-tile--{{ page.event.theme or 'festive' }}" href="{{ link(page.event.link) }}">
+<span class="vk-pill vk-pill--event">{{ page.event.label or "Event" }}</span>
+<h3>{{ page.event.icon or "" }} {{ page.event.title }}</h3>
+<p>{{ page.event.text }}</p>
+<span class="vk-more">Event guide →</span>
+</a>
+{%- endif %}
+{%- for p in pics %}
+<a class="vk-tile vk-tile--pic" href="{{ link(p.link) if p.link else link('news/index.md') + '#' + p.slug }}" style="background-image:url('{{ link(p.image) }}')">
+<div class="vk-tile__overlay">{{ n.tag(p) if p.source != "discord" else '<span class="vk-pill vk-pill--discord">From Discord</span>' }}<h3>{{ p.title }}</h3></div>
+</a>
+{%- endfor %}
+{%- if page.previous %}
+<a class="vk-tile vk-tile--previous" href="{{ link(page.previous.link) }}">
+<img class="off-glb" src="{{ link(page.previous.image) }}" alt="{{ page.previous.title }} preview" loading="lazy">
+<div><span class="vk-kicker">Previous release</span><h3>{{ page.previous.title }}</h3><p>{{ page.previous.text }}</p></div>
+</a>
+{%- endif %}
+<a class="vk-tile vk-tile--plain" href="{{ link(page.start.link if page.start else 'getting-started.md') }}">
+<div><span class="vk-kicker">New player?</span><h3>Start here</h3><p>Download the game, create your character and take your first steps.</p></div>
+<span class="vk-tile__button">Getting started →</span>
+</a>
+<a class="vk-tile vk-tile--plain" href="{{ page.discord }}">
+<div><span class="vk-kicker">Community</span><h3>👾 Join Discord</h3><p>News, events and support from the team.</p></div>
+<span class="vk-tile__button">Open Discord →</span>
+</a>
+</div>
+{%- if rest %}
+<div class="vk-home__head"><h2>Latest news</h2><a href="{{ link('news/index.md') }}">All news →</a></div>
+<div class="vk-news-grid">
+{%- for p in rest %}
+{{ n.card(p, pictures=false) }}
+{%- endfor %}
+</div>
+{%- endif %}
+</div>

@@ -1,0 +1,55 @@
+# The homepage (docs/index.md). Edit this file, then:  python tools/wiki.py build content/home.yml
+# News tiles fill themselves from content/news/ (newest first): the 2 newest posts with a
+# picture become picture tiles, the next 3 go under "Latest news".
+type: home
+title: ValkariaRO Wiki
+description: Player guides, server information and patch notes for ValkariaRO, a classic Pre-Renewal Ragnarok Online server running on rAthena.
+section: server
+output: index.md
+hide: [navigation, toc]
+
+# Big tile: the newest costume release in the Cash Shop.
+featured:
+  label: New in Cash Shop
+  title: Mechromatrix Scroll
+  text: Eight cybernetic-themed headgear costumes, delivered instantly to your in-game mailbox.
+  image: cashshop/mechomatrix/MechromatrixFull.png
+  link: cashshop/mechomatrix/main.md
+  link_text: See the costumes
+  items:   # small pictures along the bottom of the tile (up to 6 fit)
+    - { name: "Medarot's Headpiece", image: cashshop/mechomatrix/31849W.png }
+    - { name: Twin Cannons, image: cashshop/mechomatrix/31671W.png }
+    - { name: Observer, image: cashshop/mechomatrix/20141W.png }
+    - { name: Analyze Eye, image: cashshop/mechomatrix/20315W.png }
+    - { name: Mobile Pursuit System, image: cashshop/mechomatrix/31572W.png }
+    - { name: Digital Space, image: cashshop/mechomatrix/20535W.png }
+
+# The release before it.
+previous:
+  title: Wicked Whisper Scroll
+  text: 6 costumes, including the Archmage Wand weapon costume.
+  image: cashshop/wickedwhisper/WickedWhisperFull.png
+  link: cashshop/wickedwhisper/main.md
+
+# Current patch.
+patch:
+  version: v4.2
+  date: 2026-11-27
+  highlights:
+    - Scaraba Dungeon
+    - Duel System
+    - Opulence Combo Set
+  link: changelog/27nov26-change-log.md
+
+# Running event. Delete this block when no event is on.
+event:
+  title: Christmas 2026
+  icon: "🎄"
+  label: Event · until 31 Dec
+  text: Four activities all December. Earn Xmas Coupons and trade them with the Cookieman.
+  link: events/christmas-2026.md
+  theme: festive   # festive (red) or plain (navy)
+
+start:
+  link: getting-started.md
+discord: https://discord.gg/5sdvj8sPYg

@@ -83,6 +83,7 @@ plugins:
 nav:
   - Welcome:
       - index.md
+      - "📰 News": news/index.md
       - "ℹ️ Server Information": server-info.md
       - "📖 Rules & Policies": rules.md
       - "🚀 Download & Install": download.md
