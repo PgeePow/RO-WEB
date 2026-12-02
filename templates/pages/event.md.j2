@@ -27,7 +27,7 @@ Times are in **{{ page.timezone }}**.
 {% endfor %}
 {%- endif %}
 {%- if page.how %}
-{%- if not page.npcs %}
+{%- if not page.npcs or page.how is string %}
 
 ## How it works
 {%- endif %}

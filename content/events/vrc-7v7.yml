@@ -1,0 +1,122 @@
+# Source: server script valkaria/rwc.txt (ValkariaRO RWC 7v7 Party Arena + VRC private yard), read 2 Dec 2026.
+type: event
+title: VRC 7v7 Championship
+nav_title: VRC 7v7
+icon: "⚔️"
+description: How to enroll a VRC character, register a 7-player party and fight in the Valkaria Ragnarok Championship 7v7 practice arena.
+section: events
+status: live
+custom: true
+last_verified: 2026-12-02
+
+summary: >
+  The **Valkaria Ragnarok Championship (VRC) 7v7** is a party-versus-party arena. You build a
+  dedicated VRC character in a private yard, form a party of seven, and fight another party
+  of seven with gear bought inside the arena. The current arena is a **practice map**.
+
+glance:
+  - { label: Teams, value: "2 parties of exactly 7" }
+  - { label: Entry fee, value: "1 Zeny + 1 Poring Coin per party" }
+  - { label: Preparation, value: "10 minutes" }
+
+npcs:
+  - name: VRC Teleporter
+    place: Novice training grounds. Enrolls a new Novice as a VRC character.
+    map: new_1-1
+    x: 52
+    y: 146
+  - name: VRC Arena Guard
+    place: VRC private yard. Team registration and arena entry.
+    map: privyard
+    x: 125
+    y: 175
+  - name: VRC Job Master
+    place: VRC private yard. Sets your class and levels.
+    map: privyard
+    x: 123
+    y: 185
+  - name: VRC 7v7 Guide
+    place: Prontera, and a copy in the private yard. Rules and live arena status.
+    map: prontera
+    x: 146
+    y: 178
+
+how: |
+  ### 1. Create a VRC character
+
+  1. Make a **new Novice** (Base 1 / Job 1) and talk to the **VRC Teleporter** at the start of the training grounds.
+  2. Enroll it. **All of its items are permanently deleted** and its buffs removed. It's moved to the VRC private yard, which becomes its save point.
+
+  VRC characters live in the private yard. You can't bring a normal character or items there.
+
+  ### 2. Set your class
+
+  Talk to the **VRC Job Master**. You can change class **as many times as you like**:
+
+  | Type | Levels | Classes |
+  |---|---|---|
+  | Normal second job | Base 99 / Job 50 | Knight, Crusader, Wizard, Sage, Hunter, Bard, Dancer, Priest, Monk, Blacksmith, Alchemist, Assassin, Rogue |
+  | Transcendent second job | Base 90 / Job 60 | The transcendent versions of the same classes |
+
+  Changing class resets your stats and skills.
+
+  ### 3. Register your team
+
+  - Your party needs **exactly 7 members**, all online.
+  - Every member must belong to a **Level 1 guild**.
+  - The **party leader** talks to the VRC Arena Guard, picks **Team A** or **Team B**, and pays **1 Zeny + 1 Poring Coin** once for the whole party.
+  - The 7-member roster is then fixed. Only those 7 characters can enter.
+  - If no second team registers within **5 minutes**, the registration is cancelled. **Fees are not refunded.**
+
+  ### 4. Enter the arena
+
+  - Each member enters separately with an **empty inventory and no equipment**.
+  - On entry all buffs, including food buffs, are removed and you receive **510 RWC Vouchers** (7922) to spend inside.
+  - Until everyone arrives you can't attack or use skills, and you must stay on your team's side.
+
+  ### 5. Prepare (10 minutes)
+
+  When all 14 players are inside, each team checks its line-up: **no two players on a team may share a class.** Knight and Lord Knight count as the same class. A duplicate cancels the match.
+
+  You then have **10 minutes** to gear up with RWC Vouchers. Each team has its own NPCs:
+
+  | NPC | What it offers |
+  |---|---|
+  | Weapon | Weapons |
+  | Armor & Shoe | Armor, garments, shoes, shields |
+  | Headgear (2 shops) | Headgears |
+  | Supplies | Potions and consumables |
+  | Weapon & Body Card | Cards for weapons and armor |
+  | Other Armor Card | Other equipment cards |
+  | VRC Refiner | Refines all your equipped gear to **+5**, once per match |
+  | VRC Resetter | Resets stats or skills for **10 RWC Vouchers** each time, during preparation only |
+
+  ### 6. Fight
+
+  After preparation everyone is moved to their team's start, frozen for a **10-second countdown**, and then the battle begins. The first team to eliminate every opponent wins. There's no battle time limit on the practice map.
+
+  After a win, **stay on the map**. About 7 seconds later everyone's arena items are cleared and VRC characters return to the private yard.
+
+rules:
+  - "Exactly 7 players per team, all in a Level 1 guild, no duplicate classes on the same team."
+  - "Enter with an empty inventory. Everything you get inside the arena is deleted when you leave, die or log out."
+  - "**Before the battle starts**, if any registered member logs out or leaves, the match is cancelled for both teams and fees are not refunded."
+  - "**During the battle**, a player who disconnects or dies is out, and their teammates keep fighting."
+  - "Inside the arena you can't warp, teleport, trade, drop items, use your cart or use commands."
+
+faq:
+  - q: Can I use my main character?
+    a: No. Only Novices enrolled through the VRC Teleporter can register or enter.
+  - q: Where do VRC characters get an Emperium?
+    a: The VRC Emperium Officer in the private yard gives 1 Emperium per claim, up to 2 claims per account in total.
+  - q: Can I buy Poring Coins in the private yard?
+    a: Yes. The VRC Poring Coin shop in the private yard sells them for 20,000 Zeny each.
+
+verify:
+  - "The in-game VRC Guide says all 7 players must be in the **same** guild, but the script only checks that each player is in a Level 1 guild."
+  - "The in-game VRC Guide says the battle starts after 7 minutes, but the script uses a 10-minute preparation."
+  - "The arena's own rules are not covered by the scripts. The in-game guide refers players to Discord."
+
+related:
+  - { title: King of Emperium, page: koe.md }
+  - { title: Patch v4.2, page: changelog/27nov26-change-log.md, why: VRC Job Master changes }

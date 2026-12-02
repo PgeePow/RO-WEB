@@ -108,6 +108,7 @@ nav:
           - "🪙 Poring Coins": coin-system.md
           - "🃏 Card Trader": card-trader.md
           - "👕 Costume Converter": costume-converter.md
+          - 🎣 Fishing: features/fishing.md
       - Trading:
           - "💰 Vending & Buying Stores": vendor.md
           - "🛒 Marketplace": marketplace.md
@@ -121,10 +122,14 @@ nav:
           - "🕳️ Endless Cellar": endless-cellar.md
           - "🧸 Horror Toy Factory": horrortoyfactory.md
           - 🌊 Izlude Dungeon Access: instances/izlude-dungeon-access.md
+          - 🪲 Scaraba Dungeon Access: instances/scaraba-dungeon-access.md
       - Events:
           - "👑 King of Emperium": koe.md
           - "🎃 Halloween (seasonal)": halloween.md
           - 🔥 Monster Invasion: events/monster-invasion.md
+          - 🐉 World Bosses: events/world-bosses.md
+          - 🎄 Christmas 2026: events/christmas-2026.md
+          - ⚔️ VRC 7v7: events/vrc-7v7.md
   - Cash Shop:
       - "💎 Cash Shop": cashshop/mainpage.md
       - "🎁 Mystery Market": mysterymarket.md
