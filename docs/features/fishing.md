@@ -68,7 +68,7 @@ Prontera. The in-game fishing guide.
 ## Requirements
 
 - A **Small Fishing Rod** (2764), crafted at the Fishing Master.
-- A **Lure** (2775). Rent it at the Poring Coin Trader for **50 Poring Coins**. It lasts **8 hours**.
+- A **Lure** (2775). Get it from the **Rental Fishing Set** at the Poring Coin Trader for **50 Poring Coins**. The set rents you a Lure, **Fisher's Boots** and a **Fisher's Muffler** for **8 hours**.
 - Both must stay equipped while you fish.
 
 ## How it works
@@ -98,7 +98,7 @@ The rod is **account bound**. Lost it? The Fishing Master crafts a replacement w
 | + Fisher's Boots (2443) | 13 seconds |
 | + both | 10 seconds |
 
-The Muffler and Boots are optional. They only make you cast faster.
+The Muffler and Boots only make you cast faster. The Rental Fishing Set includes both, so wear them for the 10-second cast.
 
 ### Fishing Tiers
 
@@ -154,7 +154,7 @@ Only fish your character caught personally can be exchanged. The game keeps a pe
 
 ## Limitations
 
-- Fishing stops when you die, unequip the rod, the Lure is removed or its 8 hours run out, or your inventory reaches 90% weight.
+- Fishing stops when you die, unequip the rod, the Lure is removed or its 8 hours run out, or your inventory reaches 90% weight. The rented Boots and Muffler also expire after 8 hours.
 - Catch rates and drop chances are hidden.
 - There are no fishing points, cast limits or daily fishing limits.
 
@@ -169,7 +169,7 @@ Only fish your character caught personally can be exchanged. The game keeps a pe
 No. All spots are equal. Your Fishing Tier decides your EXP and catches.
 
 **Do I need the Fisher's Muffler or Fisher's Boots?**
-No. They're optional and only shorten the time per cast.
+No, they only shorten the time per cast. You get both, rented for 8 hours, in the Rental Fishing Set with your Lure.
 
 !!! verify "Needs confirmation"
     - The in-game Fishing Bulletin says the crafted rod is **character bound**, but the script makes it **account bound**. This page follows the script.

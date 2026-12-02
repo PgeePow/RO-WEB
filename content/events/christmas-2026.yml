@@ -1,4 +1,4 @@
-# Source: server script valkaria/xmas26.txt (and the Cookieman in bartershop.txt), read 2 Dec 2026.
+# Source: server script valkaria/xmas26.txt, Cookieman in valkaria/bartershop.txt and shop XMAS26SHOP in valkaria/barter/barter_shop.yml, read 2 Dec 2026.
 type: event
 title: Christmas 2026
 icon: "🎄"
@@ -16,7 +16,7 @@ summary: >
 glance:
   - { label: When, value: "1–31 December 2026" }
   - { label: Rewards, value: "Xmas Coupons, account bound" }
-  - { label: Exchange, value: "Cookieman, Prontera 188, 199" }
+  - { label: Exchange, value: "Cookieman, Prontera (walks around)" }
 
 npcs:
   - name: Santa's Daily Challenge
@@ -30,7 +30,7 @@ npcs:
     x: 144
     y: 180
   - name: Cookieman
-    place: Prontera. Exchanges Xmas Coupons for items.
+    place: Prontera. Exchanges Xmas Coupons for items. He starts here, walks around central Prontera and returns about every 3 minutes.
     map: prontera
     x: 188
     y: 199
@@ -89,13 +89,36 @@ how: |
   If your inventory is full when you earn a reward, it's saved for you. Collect it from
   Santa's Daily Challenge with **Collect stored rewards**.
 
+reward_groups:
+  - title: Cookieman exchange
+    amount_label: Xmas Coupons
+    note: Trade your **Xmas Coupons** (41216) at the Cookieman. Prices are per item.
+    items:
+      - { id: 11506, name: Fanta Orange, amount: 1 }
+      - { id: 11507, name: Fanta Grape, amount: 2 }
+      - { id: 11709, name: Fanta Zero Lemon, amount: 3 }
+      - { name: "Valkaria Stylist Gem (40091)", amount: 100 }
+      - { id: 5488, name: Twin Santa Hat, amount: 780 }
+      - { id: 5482, name: Dark Knight Mask, amount: "1,500" }
+      - { id: 2779, name: Dark Knight Belt, amount: "1,500" }
+      - { id: 2780, name: Dark Knight Glove, amount: "1,500" }
+      - { id: 12412, name: HE Bubble Gum, amount: "1,575" }
+      - { id: 2666, name: Lantern of Hope, amount: "1,850" }
+      - { id: 2749, name: Linen Glove, amount: "2,450" }
+      - { id: 2695, name: Safety Ring, amount: "3,085" }
+      - { id: 5395, name: Striped Hat, amount: "3,375" }
+      - { id: 5260, name: Cookie Hat, amount: "3,750" }
+      - { id: 2714, name: Marvelous Pendant, amount: "3,780" }
+      - { id: 2471, name: Shoes of Affection, amount: "4,235" }
+      - { id: 5384, name: Twin Pompom By JB, amount: "4,350" }
+      - { id: 22047, name: Felrock's Boots, amount: "4,750" }
+      - { id: 2545, name: Musika, amount: "4,780" }
+      - { id: 20744, name: Felrock's Cloak, amount: "4,885" }
+
 rules:
   - "All Christmas rewards are **account bound**."
   - "**One account per IP address** for each activity round: each cookie round, each Poring hunt, each Undercover match, the Grinch's seasonal gift, his daily reward, and the daily bonus. Other accounts on the same IP can still play but receive no rewards."
   - "The event only runs during December 2026."
-
-verify:
-  - "The Cookieman's exchange list isn't covered here yet."
 
 related:
   - { title: Monster Invasion, page: events/monster-invasion.md }

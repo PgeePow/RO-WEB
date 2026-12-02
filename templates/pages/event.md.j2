@@ -54,7 +54,7 @@ Times are in **{{ page.timezone }}**.
 {{ g.note }}
 {%- endif %}
 
-{{ m.item_table(g.items) }}
+{{ m.item_table(g.items, g.amount_label or "Amount") }}
 {%- endfor %}
 {%- endif %}
 {%- if page.rules %}

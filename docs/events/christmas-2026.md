@@ -13,7 +13,6 @@ last_verified: 2026-12-02
 <div class="vk-badges">
   <span class="vk-badge vk-badge--seasonal">Seasonal</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 Throughout **December 2026**, four Christmas activities run on their own schedules. Each one rewards **Xmas Coupons**, which you exchange with the **Cookieman** in Prontera. Finish all four in one day for a bonus from **Santa's Daily Challenge**.
@@ -21,7 +20,7 @@ Throughout **December 2026**, four Christmas activities run on their own schedul
 <div class="vk-glance" markdown>
 <div><span>When</span>1–31 December 2026</div>
 <div><span>Rewards</span>Xmas Coupons, account bound</div>
-<div><span>Exchange</span>Cookieman, Prontera 188, 199</div>
+<div><span>Exchange</span>Cookieman, Prontera (walks around)</div>
 </div>
 
 ## How to join
@@ -57,7 +56,7 @@ Prontera. Registration for Christmas Undercover.
 <p class="vk-npc__label">NPC</p>
 <p class="vk-npc__name">Cookieman</p>
 
-Prontera. Exchanges Xmas Coupons for items.
+Prontera. Exchanges Xmas Coupons for items. He starts here, walks around central Prontera and returns about every 3 minutes.
 
 ```
 /navi prontera 188/199
@@ -119,14 +118,40 @@ Your progress resets every day.
 If your inventory is full when you earn a reward, it's saved for you. Collect it from
 Santa's Daily Challenge with **Collect stored rewards**.
 
+## Rewards
+
+### Cookieman exchange
+
+Trade your **Xmas Coupons** (41216) at the Cookieman. Prices are per item.
+
+| Item | Xmas Coupons |
+|---|---|
+| <span class="vk-item">![](../assets/item/11506.png)Fanta Orange<small>11506</small></span> | <span class="vk-num">1</span> |
+| <span class="vk-item">![](../assets/item/11507.png)Fanta Grape<small>11507</small></span> | <span class="vk-num">2</span> |
+| <span class="vk-item">![](../assets/item/11709.png)Fanta Zero Lemon<small>11709</small></span> | <span class="vk-num">3</span> |
+| Valkaria Stylist Gem (40091) | <span class="vk-num">100</span> |
+| <span class="vk-item">![](../assets/item/5488.png)Twin Santa Hat<small>5488</small></span> | <span class="vk-num">780</span> |
+| <span class="vk-item">![](../assets/item/5482.png)Dark Knight Mask<small>5482</small></span> | <span class="vk-num">1,500</span> |
+| <span class="vk-item">![](../assets/item/2779.png)Dark Knight Belt<small>2779</small></span> | <span class="vk-num">1,500</span> |
+| <span class="vk-item">![](../assets/item/2780.png)Dark Knight Glove<small>2780</small></span> | <span class="vk-num">1,500</span> |
+| <span class="vk-item">![](../assets/item/12412.png)HE Bubble Gum<small>12412</small></span> | <span class="vk-num">1,575</span> |
+| <span class="vk-item">![](../assets/item/2666.png)Lantern of Hope<small>2666</small></span> | <span class="vk-num">1,850</span> |
+| <span class="vk-item">![](../assets/item/2749.png)Linen Glove<small>2749</small></span> | <span class="vk-num">2,450</span> |
+| <span class="vk-item">![](../assets/item/2695.png)Safety Ring<small>2695</small></span> | <span class="vk-num">3,085</span> |
+| <span class="vk-item">![](../assets/item/5395.png)Striped Hat<small>5395</small></span> | <span class="vk-num">3,375</span> |
+| <span class="vk-item">![](../assets/item/5260.png)Cookie Hat<small>5260</small></span> | <span class="vk-num">3,750</span> |
+| <span class="vk-item">![](../assets/item/2714.png)Marvelous Pendant<small>2714</small></span> | <span class="vk-num">3,780</span> |
+| <span class="vk-item">![](../assets/item/2471.png)Shoes of Affection<small>2471</small></span> | <span class="vk-num">4,235</span> |
+| <span class="vk-item">![](../assets/item/5384.png)Twin Pompom By JB<small>5384</small></span> | <span class="vk-num">4,350</span> |
+| <span class="vk-item">![](../assets/item/22047.png)Felrock's Boots<small>22047</small></span> | <span class="vk-num">4,750</span> |
+| <span class="vk-item">![](../assets/item/2545.png)Musika<small>2545</small></span> | <span class="vk-num">4,780</span> |
+| <span class="vk-item">![](../assets/item/20744.png)Felrock's Cloak<small>20744</small></span> | <span class="vk-num">4,885</span> |
+
 ## Rules
 
 - All Christmas rewards are **account bound**.
 - **One account per IP address** for each activity round: each cookie round, each Poring hunt, each Undercover match, the Grinch's seasonal gift, his daily reward, and the daily bonus. Other accounts on the same IP can still play but receive no rewards.
 - The event only runs during December 2026.
-
-!!! verify "Needs confirmation"
-    - The Cookieman's exchange list isn't covered here yet.
 
 <div class="vk-related" markdown>
 
