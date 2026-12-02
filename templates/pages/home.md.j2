@@ -71,4 +71,13 @@
 {%- endfor %}
 </div>
 {%- endif %}
+{%- if page.quick_links %}
+<div class="vk-home__head"><h2>Quick links</h2></div>
+<nav class="vk-quick" aria-label="Quick links">
+{%- for q in page.quick_links %}
+{%- set ext = q.link.startswith("http") %}
+<a class="vk-quick__btn" href="{{ link(q.link) }}"{% if ext %} target="_blank" rel="noopener"{% endif %}><span class="vk-quick__icon" aria-hidden="true">{{ q.icon or "" }}</span>{{ q.label }}{% if ext %}<span class="vk-quick__ext" aria-hidden="true">↗</span>{% endif %}</a>
+{%- endfor %}
+</nav>
+{%- endif %}
 </div>
