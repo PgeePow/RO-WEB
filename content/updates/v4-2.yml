@@ -8,7 +8,7 @@ description: Patch v4.2 releases the Scaraba Dungeon, the Duel System and the Op
 section: updates
 output: _prototype/generated/v4-2.md
 version: v4.2
-date: null
+date: 2026-11-27
 status: live
 last_verified: null
 
@@ -80,9 +80,6 @@ fixed:
   - title: Bug fixes
     points:
       - Fixed the Guild Emblem issue.
-
-verify:
-  - Release date is not stated in the patch notes (the changelog index still shows a placeholder instead of a date).
 
 related:
   - { title: All patch notes, page: changelog/main.md }
