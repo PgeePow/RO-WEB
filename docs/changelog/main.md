@@ -21,7 +21,7 @@ We are committed to:
 
 
 ### 📢 ValkariaRO Patch v4.2 
-**Release Date:** [Insert Release Date]
+**Release Date:** 27 November 2026
 **Status:** Live
 
 **Highlights:**

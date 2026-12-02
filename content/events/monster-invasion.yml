@@ -1,0 +1,47 @@
+# Source: Discord announcement "MONSTER INVASION EVENT" (pasted by the admin, 2 Dec 2026).
+type: event
+title: Monster Invasion
+icon: "🔥"
+description: Every Saturday and Sunday at 11:00 PM, monsters invade a random town. Clear every wave within 2 hours 30 minutes to earn rewards.
+section: events
+status: live
+custom: true
+last_verified: null
+
+summary: >
+  Hordes of monsters invade a random town. Work together to eliminate every threat before
+  time runs out. All active players on the invasion map receive rewards.
+
+glance:
+  - { label: Schedule, value: "Saturday & Sunday, 11:00 PM" }
+  - { label: Time limit, value: "2 hours 30 minutes" }
+  - { label: Rewards, value: "Account bound" }
+
+body_extra: |
+  ![Monster Invasion in town: defend the town from the invading monsters and earn rewards](../assets/events/monster-invasion/poster.webp){ loading=lazy width=480 }
+
+how:
+  - A random town is selected for the invasion.
+  - Waves of monsters spawn continuously. Several monster types may appear at once.
+  - Defeat **all** monsters before the 2 hours 30 minutes run out to clear the invasion.
+
+requirements:
+  - "You must be on the invasion map. Possible towns: Morocc, Geffen, Payon, Izlude, Aldebaran, Comodo, Amatsu, Gonryun, Louyang, Ayothaya, Hugel, Rachel and Veins."
+
+objective:
+  - Clear every monster in the invaded town before time runs out.
+  - Team up with other players to clear the invasion faster.
+
+rules:
+  - "**Stay active.** Players who are AFK or idle for more than 3 minutes do not receive the reward."
+  - No vending, chatting or AFK on the invasion map.
+  - "All active participants on the invasion map receive rewards. Rewards are account bound."
+  - Keep inventory space free before the reward is given. Fewer than 70/100 items is recommended.
+  - Make sure you are not overweight when the reward is given.
+  - GMs will not compensate missed rewards.
+
+verify:
+  - The announcement does not list the reward items.
+
+related:
+  - { title: King of Emperium, page: koe.md }
