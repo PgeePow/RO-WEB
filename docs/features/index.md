@@ -43,6 +43,7 @@ Pick a group. Every feature is one click away from this page.
     - 🪙 [Poring Coins](../coin-system.md)
     - 🃏 [Card Trader](../card-trader.md)
     - 👕 [Costume Converter](../costume-converter.md)
+    - 🎣 [Fishing](fishing.md)
 
 -   :material-storefront-outline:{ .lg } <span class="vk-card-title">Trading</span>
 

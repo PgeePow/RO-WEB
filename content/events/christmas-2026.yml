@@ -1,0 +1,102 @@
+# Source: server script valkaria/xmas26.txt (and the Cookieman in bartershop.txt), read 2 Dec 2026.
+type: event
+title: Christmas 2026
+icon: "🎄"
+description: The four ValkariaRO Christmas 2026 activities (Runaway Cookies, Santa's Poring Parade, The Grinch and Christmas Undercover), their schedules, rewards and Santa's Daily Challenge.
+section: events
+status: seasonal
+custom: true
+last_verified: 2026-12-02
+
+summary: >
+  Throughout **December 2026**, four Christmas activities run on their own schedules. Each one
+  rewards **Xmas Coupons**, which you exchange with the **Cookieman** in Prontera. Finish all
+  four in one day for a bonus from **Santa's Daily Challenge**.
+
+glance:
+  - { label: When, value: "1–31 December 2026" }
+  - { label: Rewards, value: "Xmas Coupons, account bound" }
+  - { label: Exchange, value: "Cookieman, Prontera 188, 199" }
+
+npcs:
+  - name: Santa's Daily Challenge
+    place: Prontera. Tracks your 4 daily activities and holds rewards that didn't fit.
+    map: prontera
+    x: 156
+    y: 184
+  - name: Santa's Helper
+    place: Prontera. Registration for Christmas Undercover.
+    map: prontera
+    x: 144
+    y: 180
+  - name: Cookieman
+    place: Prontera. Exchanges Xmas Coupons for items.
+    map: prontera
+    x: 188
+    y: 199
+
+how: |
+  ### Runaway Cookies
+
+  - **When:** every 3 hours at 00:20, 03:20, 06:20, 09:20, 12:20, 15:20, 18:20 and 21:20.
+  - **Where:** 10 cookies hide in the Toy Factory, 5 on each floor (xmas_dun01 and xmas_dun02). You have **1 hour** to find them.
+  - **How:** click a cookie to claim it. Each cookie gives **2 to 5 coupons**.
+  - **Jackpot:** one cookie per round holds **15 coupons**. Whoever finds it is announced to the server.
+  - **Limit:** up to **5 cookies per account** per round, and each cookie only once.
+
+  ### Santa's Poring Parade
+
+  - **When:** every 2 hours, on the hour (00:00, 02:00 … 22:00).
+  - **Where:** a random map: Lutie, Toy Factory F1 or Toy Factory F2. The announcement gives you **2 minutes** to gather.
+  - **How:** 80 to 90 Festive Santa Porings appear (3 per player on the map). Clear them all within **15 minutes**.
+  - **Rewards:**
+    - Your first kill in each hunt: **5 coupons**.
+    - Any kill: a small chance of a **Bubble Gum**.
+    - If every Poring is defeated: **10 coupons** for players who hunted, **1 coupon** for everyone else on the map.
+
+  ### The Grinch
+
+  - **When:** the Grinch moves to a new town **every 45 minutes** and the server announces a hint.
+  - **Possible towns:** Prontera, Morocc, Geffen, Alberta, Izlude, Aldebaran, Juno and Lutie.
+  - **First time you find him (once per account for the season):**
+
+  | Item | Amount |
+  |---|---|
+  | Costume Antlers (19939) | 1 |
+  | Santa's Bag (12132) | 3 |
+  | Elite Siege Supply Box (14003) | 3 |
+  | HE Bubble Gum (12412) | 2 |
+  | Guarana Candy (12414) | 10 |
+  | Premium Reset Stone (6320) | 3 |
+
+  - **Every day:** finding him again gives **5 coupons**.
+
+  ### Christmas Undercover
+
+  - **When:** registration opens about **every 75 minutes** and is announced to the server. Talk to **Santa's Helper** in Prontera (144, 180) within **2 minutes** to join. At least **4 players** are needed.
+  - **How to play:** players move to the arena in Lutie and get a random city name as an alias. Santa's Helpers all share one secret word; the impostors get a similar but different word.
+    1. Give a clue about your word **without saying it** (about 20 seconds of discussion).
+    2. Vote for the alias you suspect (about 12 seconds). The player with the most votes is eliminated and their role revealed.
+    3. Repeat until a side wins.
+  - **Helpers win** by eliminating every impostor. **Impostors win** if they survive until only one impostor and one helper are left.
+  - **Rewards:** **20 coupons** for the winning side, **5 coupons** for the losing side.
+
+  ### Santa's Daily Challenge
+
+  Complete all **4 activities** in one day, then talk to Santa's Daily Challenge in Prontera (156, 184) for **15 coupons**.
+  Your progress resets every day.
+
+  If your inventory is full when you earn a reward, it's saved for you. Collect it from
+  Santa's Daily Challenge with **Collect stored rewards**.
+
+rules:
+  - "All Christmas rewards are **account bound**."
+  - "**One account per IP address** for each activity round: each cookie round, each Poring hunt, each Undercover match, the Grinch's seasonal gift, his daily reward, and the daily bonus. Other accounts on the same IP can still play but receive no rewards."
+  - "The event only runs during December 2026."
+
+verify:
+  - "The Cookieman's exchange list isn't covered here yet."
+
+related:
+  - { title: Monster Invasion, page: events/monster-invasion.md }
+  - { title: Halloween, page: halloween.md }

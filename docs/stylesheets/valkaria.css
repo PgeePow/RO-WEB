@@ -110,10 +110,17 @@
   background: var(--vk-surface-2);
   color: var(--vk-heading);
   font-weight: 700;
-  white-space: nowrap;
 }
 .md-typeset table:not([class]) tbody tr:nth-child(even) { background: color-mix(in srgb, var(--vk-surface-2) 55%, transparent); }
 .md-typeset table:not([class]) td { vertical-align: middle; }
+/* Let tables fit the page instead of scrolling sideways: cells wrap, and phones get tighter padding. */
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .md-typeset table:not([class]) th,
+  .md-typeset table:not([class]) td { padding: .5em .6em; }
+  .md-typeset table:not([class]) .vk-item { white-space: normal; }
+}
 .md-typeset table:not([class]) img { vertical-align: middle; margin-right: .35em; }
 .md-typeset td .vk-num, .md-typeset .vk-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
