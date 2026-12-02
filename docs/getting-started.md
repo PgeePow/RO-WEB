@@ -65,7 +65,7 @@ Familiarize yourself with our custom features:
 - **Mission Board** – Daily quests with rewards  
 - **Poring Coin Trader** – Sells Item with the cost of Poring Coin.
 
-> 📍 Most utilities can be found in the **Main Town** ({{ main_town }}).
+> 📍 Most utilities can be found in the **Main Town** (Prontera).
 
 ---
 
@@ -83,7 +83,7 @@ Familiarize yourself with our custom features:
 ## 🏠 Step 7: Join the Community
 
 - Join our **[Discord Server](https://discord.gg/5sdvj8sPYg)** to chat, ask questions, or find parties  
-<!-- - Check our **[Wiki Pages]({{ wiki_url }})** for class guides, leveling spots, and updates  
+<!-- - Check our **[Wiki Pages](https://wiki.valkariaro.com/)** for class guides, leveling spots, and updates  
 - Visit the **Marketplace** to trade with other players-->
 - Attend **in-game events** for special rewards and fun activities!
 
