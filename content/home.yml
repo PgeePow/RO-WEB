@@ -53,3 +53,15 @@ event:
 start:
   link: getting-started.md
 discord: https://discord.gg/5sdvj8sPYg
+
+# Buttons at the bottom of the homepage. Wiki pages end in .md; full web
+# addresses open in a new tab. Up to 8 fit neatly (4 per row on desktop).
+quick_links:
+  - { label: Register, icon: "📝", link: "https://valkariaro.com/?module=account&action=create" }
+  - { label: Download, icon: "🚀", link: "https://valkariaro.com/?module=pages&action=download" }
+  - { label: Discord, icon: "👾", link: "https://discord.gg/5sdvj8sPYg" }
+  - { label: Marketplace, icon: "🛒", link: "https://valkariaro.com/?module=marketplace" }
+  - { label: Rules, icon: "📖", link: rules.md }
+  - { label: Troubleshooting, icon: "🛟", link: troubleshoot.md }
+  - { label: Patch Notes, icon: "📜", link: changelog/main.md }
+  - { label: Support the Server, icon: "🌳", link: supportus.md }

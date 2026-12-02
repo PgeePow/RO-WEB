@@ -75,4 +75,15 @@ hide:
 </div>
 </a>
 </div>
+<div class="vk-home__head"><h2>Quick links</h2></div>
+<nav class="vk-quick" aria-label="Quick links">
+<a class="vk-quick__btn" href="https://valkariaro.com/?module=account&action=create" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">📝</span>Register<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
+<a class="vk-quick__btn" href="https://valkariaro.com/?module=pages&action=download" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">🚀</span>Download<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
+<a class="vk-quick__btn" href="https://discord.gg/5sdvj8sPYg" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">👾</span>Discord<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
+<a class="vk-quick__btn" href="https://valkariaro.com/?module=marketplace" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">🛒</span>Marketplace<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
+<a class="vk-quick__btn" href="rules/"><span class="vk-quick__icon" aria-hidden="true">📖</span>Rules</a>
+<a class="vk-quick__btn" href="troubleshoot/"><span class="vk-quick__icon" aria-hidden="true">🛟</span>Troubleshooting</a>
+<a class="vk-quick__btn" href="changelog/main/"><span class="vk-quick__icon" aria-hidden="true">📜</span>Patch Notes</a>
+<a class="vk-quick__btn" href="supportus/"><span class="vk-quick__icon" aria-hidden="true">🌳</span>Support the Server</a>
+</nav>
 </div>

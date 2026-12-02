@@ -90,6 +90,8 @@ python tools/wiki.py build content/home.yml
 - `previous`: move the old `featured` release here when a new one arrives.
 - `patch`: version, date, 3 highlights and the patch notes page.
 - `event`: the running event. Delete the block when no event is on.
+- `quick_links`: the buttons at the bottom (label, emoji, link). Wiki pages end in
+  `.md`; full web addresses open in a new tab and show ↗. Up to 8 fit neatly.
 
 ### Add an Egg Scroll or costume collection
 
