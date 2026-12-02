@@ -1,6 +1,6 @@
 ---
 title: "Scaraba Dungeon Access: The Forgotten Seal of Kamidal"
-description: "Walkthrough of The Forgotten Seal of Kamidal, the story quest that unlocks a permanent teleport to Kamidal Tunnel and the Scaraba Dungeon."
+description: "How to start The Forgotten Seal of Kamidal, the story quest that unlocks a permanent teleport to Kamidal Tunnel and the Scaraba Dungeon."
 vk_status: live
 vk_type: quest
 last_verified: 2026-12-02
@@ -51,124 +51,6 @@ Prontera
 </div>
 </div>
 
-## Walkthrough
-
-### 1. Prologue: the Forgotten Seal
-
-Talk to **Archivist Elian** in Prontera. If you meet all five requirements, start the quest.
-Elian sends you to Umbala.
-
-### 2. Chapter I: The Voice of the Roots
-
-<div class="vk-npc vk-npc--noimg" markdown>
-<div class="vk-npc__body" markdown>
-<p class="vk-npc__label">NPC</p>
-<p class="vk-npc__name">Elder Tawan</p>
-
-Umbala
-
-```
-/navi umbala 139/112
-```
-</div>
-</div>
-
-1. Talk to **Elder Tawan**. He asks for an offering.
-2. Bring the offering to the **Whispering Root** (umbala 152, 151).
-3. Read the **Forgotten Stone** (um_fild01 151, 321) and answer its question.
-4. Return to Elder Tawan and answer his question.
-
-??? tip "Answers (spoiler)"
-    - Forgotten Stone: **The promise between peoples**
-    - Elder Tawan: **The promises**
-
-A wrong answer does nothing; just talk again and choose another.
-
-| Item | Needed |
-|---|---|
-| <span class="vk-item">![](../assets/item/711.png)Shoot<small>711</small></span> | <span class="vk-num">200</span> |
-| <span class="vk-item">![](../assets/item/704.png)Aloe<small>704</small></span> | <span class="vk-num">10</span> |
-
-### 3. Chapter II: The Buried Report
-
-<div class="vk-npc vk-npc--noimg" markdown>
-<div class="vk-npc__body" markdown>
-<p class="vk-npc__label">NPC</p>
-<p class="vk-npc__name">Nera</p>
-
-Hugel
-
-```
-/navi hugel 68/202
-```
-</div>
-</div>
-
-1. Talk to **Nera**. She gives you two tasks.
-2. **Broken Relay** (man_in01 379, 214): send pulses in the order **three, one, two**. A wrong pulse resets the sequence. The damaged relay often rejects even the correct pulse; keep sending it, your progress is kept.
-3. **Old Cipher Book** (lhz_in01 39, 264): restore **5 damaged words**. Each shows the word with missing letters and a clue. Type the full word; capitals don't matter and you can retry as often as you like. Your 5 words are chosen at random and stay the same for your character.
-4. Return to Nera and choose the conclusion for President Karl.
-
-??? tip "Answer (spoiler)"
-    Nera: **Tell the truth; stop exploitation**
-
-### 4. Chapter III: The King's Translation
-
-<div class="vk-npc vk-npc--noimg" markdown>
-<div class="vk-npc__body" markdown>
-<p class="vk-npc__label">NPC</p>
-<p class="vk-npc__name">Scholar Meren</p>
-
-Midgard Camp
-
-```
-/navi mid_camp 213/230
-```
-</div>
-</div>
-
-1. Talk to **Scholar Meren**.
-2. **Royal Prism** (mid_camp 228, 310): three pillars share 9 sparks. Move one spark at a time until **each pillar holds 3**, then activate the prism.
-3. **The King's Messenger:** start at the **Western Echo** (spl_fild02 84, 377), walk to the **Eastern Echo** (man_fild01 52, 230), then return to the Western Echo within **197 seconds**.
-4. Return to Meren and choose the right translation.
-
-During the messenger trial you can't use skills, items or commands, and you must travel **on foot**. If you're mounted the trial fails and you must start again. If time runs out, restart at the Western Echo.
-
-??? tip "Answer (spoiler)"
-    Meren: **A promise protects both sides of a boundary**
-
-### 5. Chapter IV: The Last Witness
-
-<div class="vk-npc vk-npc--noimg" markdown>
-<div class="vk-npc__body" markdown>
-<p class="vk-npc__label">NPC</p>
-<p class="vk-npc__name">Vowkeeper Crystal</p>
-
-Manuk
-
-```
-/navi manuk 310/168
-```
-</div>
-</div>
-
-1. Touch the **Vowkeeper Crystal**. A guardian's voice is trapped nearby.
-2. Free the **Violet Remnant** (man_fild02 137, 223).
-3. Return to the Vowkeeper Crystal and give its three answers, talking to it again after each one.
-
-??? tip "Answers (spoiler)"
-    - Violet Remnant: **Cut power to the extractor**, then **Shield the echo and release the bindings**
-    - Crystal, first answer: **Listen and ask permission**
-    - Crystal, second answer: **The drilling injured their home first**
-    - Crystal, third answer: **To let two peoples meet in peace**
-
-### 6. Epilogue: Return to Elian
-
-Return to **Archivist Elian** in Prontera to complete the quest. Make sure you have
-inventory space first. Your completion is announced to the server.
-
-From now on, Elian can send you to **Kamidal Tunnel** (dic_dun01) at any time.
-
 ## Rewards
 
 | Item | Amount | Notes |
@@ -178,13 +60,21 @@ From now on, Elian can send you to **Kamidal Tunnel** (dic_dun01) at any time.
 | <span class="vk-item">![](../assets/item/616.png)Old Card Album<small>616</small></span> | <span class="vk-num">1</span> | Once per account |
 | <span class="vk-item">![](../assets/item/12210.png)Bubble Gum<small>12210</small></span> | <span class="vk-num">3</span> | Once per account |
 
-## Limitations
+## What to expect
 
-- The teleport is unlocked for the character that completed the quest only.
-- Once unlocked, Elian's teleport needs no ring and no requirements.
+The story takes you across **Umbala, Hugel, Midgard Camp and Manuk**. Along the way you'll
+gather offerings, solve puzzles, decipher old records and answer questions about what you've
+learned. Read the dialogue carefully: the answers are in the story.
+
+The rest is yours to discover.
+
+!!! tip "Before you set out"
+    - One trial is timed and must be done **on foot**. Being mounted fails it.
+    - Make sure you have inventory space before you return to Elian at the end.
+    - Once you finish, Elian can send you to **Kamidal Tunnel** at any time, with no ring or requirements. The teleport is for that character only.
 
 !!! verify "Needs confirmation"
-    - Some in-game dialogue gives different coordinates from where the NPCs actually stand (for example the Whispering Root, the Western Echo and the reminders from Archivist Elian), and Nera's notes show the pulse code as "03.02.01" while the relay expects three, one, two. This page uses the NPC positions and answers from the script.
+    - Some in-game dialogue gives coordinates that differ from where the NPCs actually stand, and one in-game note shows a code in a different order from the one the puzzle expects. Players following the dialogue may get stuck until the script is fixed.
 
 <div class="vk-related" markdown>
 
