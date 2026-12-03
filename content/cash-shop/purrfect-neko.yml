@@ -1,0 +1,95 @@
+# Purrfect Neko Scroll Set (item 40022, AegisName NekoSpirit).
+# Sources: rathena/db/import/item_db_egg.yml (scroll script), item_db_costume.yml, item_db_usable.yml
+# and item_db_etc.yml (items), item_cash.yml (price, New tab), itemInfo.lua (names and descriptions).
+# Released with patch v4.1 (5 Nov 2026, "Costume Neko Spirit"). Pictures: client collection/item folders.
+# showcase.webp: promo poster from the admin (Discord, Neko_channnn.png).
+type: catalogue
+title: Purrfect Neko Scroll Set
+icon: "🥚"
+description: The five cat-themed costumes and bonus items in the Purrfect Neko Scroll Set, with item IDs, slots and bonuses.
+section: cash-shop
+status: live
+custom: true
+last_verified: 2026-12-03
+
+banner: assets/cash-shop/purrfect-neko/showcase.webp
+
+summary: >
+  A charming collection of cat-inspired costumes. Opening the **Purrfect Neko Scroll Set**
+  gives you all five costumes below, with no gacha, plus a bundle of useful items.
+
+glance:
+  - { label: Price, value: "1,470 Cash Points" }
+  - { label: Items, value: "5 costumes + 6 bonus items" }
+  - { label: Delivery, value: "Straight to your inventory" }
+  - { label: Released, value: "Patch v4.1 (5 Nov 2026)" }
+
+how:
+  - Buy the **Purrfect Neko Scroll Set** from the Cash Shop (**New** tab).
+  - Make sure you have inventory space, then open it. If your inventory is too full or too heavy, the set is given back to you unopened.
+  - All the costumes and bonus items go straight into your inventory.
+
+items_title: Costumes in this set
+items:
+  - id: 31204
+    name: Costume Drooping White Cat
+    slot: Headgear Top
+    flavour: A cute white cat hat whose expression changes to match your character's mood.
+    tradeable: false
+    stats: Weight capacity +100
+    image: assets/item/31204.png
+    worn_image: assets/cash-shop/purrfect-neko/31204.png
+  - id: 31483
+    name: Costume Cat Ear Ribbon
+    slot: Headgear Mid
+    flavour: Cute cat ears decorated with a lovely pink ribbon and a heart aura.
+    tradeable: false
+    stats: Weight capacity +200
+    image: assets/item/31483.png
+    worn_image: assets/cash-shop/purrfect-neko/31483.png
+  - id: 420743
+    # Server Name field is "c_spirit_cat_th"; this is the in-game (client) name.
+    name: Costume Cat Spirit
+    slot: Headgear Low
+    flavour: A mystical cat spirit that quietly follows its chosen master.
+    tradeable: false
+    stats: Weight capacity +300
+    image: assets/item/420743.png
+    worn_image: assets/cash-shop/purrfect-neko/420743.png
+  - id: 480431
+    name: Costume Sweet Flower Garden
+    slot: Garment
+    flavour: A parasol perfect for a sweet tea time in the flower garden.
+    # No trade restrictions in item_db_costume.yml, unlike the other costumes: left unstated.
+    stats: Weight capacity +300
+    image: assets/item/480431.png
+    worn_image: assets/cash-shop/purrfect-neko/480431.png
+  - id: 31452
+    name: Costume White Cat
+    slot: Headgear Mid
+    flavour: A white cat doll that walks along at your feet. Just like a real cat, isn't it?
+    tradeable: false
+    stats: Weight capacity +50
+    image: assets/item/31452.png
+    worn_image: assets/cash-shop/purrfect-neko/31452.png
+
+extras_title: Bonus items
+extras_intro: Every set also gives you these items.
+extras:
+  - { id: 12214, name: Convex Mirror, amount: 5 }
+  - { id: 6320, name: Premium Reset Stone, amount: 3 }
+  - { id: 12790, name: Name Change Coupon, amount: 1 }
+  - { id: 12411, name: HE Battle Manual, amount: 3 }
+  - { id: 12412, name: HE Bubble Gum, amount: 1 }
+  - { id: 12210, name: Bubble Gum, amount: 3 }
+
+limitations:
+  - Costumes marked Untradeable can't be dropped, sold or mailed.
+
+verify:
+  - Whether Costume Sweet Flower Garden can be traded. The other costumes in the set can't.
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }
+  - { title: Opulence Combo Set, page: cash-shop/opulence-combo-set.md }
+  - { title: Patch v4.1, page: changelog/05nov26-change-log.md }

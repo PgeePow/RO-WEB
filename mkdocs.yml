@@ -135,6 +135,8 @@ nav:
       - "💎 Cash Shop": cashshop/mainpage.md
       - "🎁 Mystery Market": mysterymarket.md
       - Egg Scrolls:
+          - "🥚 Opulence Combo Set": cash-shop/opulence-combo-set.md
+          - "🥚 Purrfect Neko": cash-shop/purrfect-neko.md
           - "🥚 Demon Binding Ritual": cash-shop/demon-binding-ritual.md
           - "🥚 Ravenshade": cashshop/ravenshade/main.md
           - "🥚 Wyrdweave": cashshop/wyrdweave/main.md

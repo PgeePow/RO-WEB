@@ -17,12 +17,12 @@ hide:
 <div class="vk-tile vk-tile--feature">
 <div class="vk-feature__text">
 <span class="vk-pill vk-pill--new">New in Cash Shop</span>
-<h2>Demon Binding Ritual Set</h2>
-<p>Four demonic costumes with no gacha, plus a forbidden ritual quest to unlock.</p>
-<a class="md-button md-button--primary" href="cash-shop/demon-binding-ritual/">See the costumes</a>
+<h2>Opulence Combo Set</h2>
+<p>Eleven costumes with no gacha, plus December bonus items to enjoy.</p>
+<a class="md-button md-button--primary" href="cash-shop/opulence-combo-set/">See the costumes</a>
 </div>
-<img class="vk-feature__img off-glb" src="assets/cash-shop/demon-binding-ritual/full.webp" alt="Demon Binding Ritual Set costumes preview">
-<div class="vk-feature__items"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41051-worn.webp" alt="Costume Demon's Golden Eyes" title="Costume Demon's Golden Eyes" loading="lazy"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41052-worn.webp" alt="Costume Wings of the Demon's Sixth Sense" title="Costume Wings of the Demon's Sixth Sense" loading="lazy"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41053-worn.webp" alt="Costume Demon Binding Orbs" title="Costume Demon Binding Orbs" loading="lazy"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41054-worn.webp" alt="Costume Demonic Rupture" title="Costume Demonic Rupture" loading="lazy">
+<img class="vk-feature__img off-glb" src="assets/cash-shop/opulence-combo-set/full.webp" alt="Opulence Combo Set costumes preview">
+<div class="vk-feature__items"><img class="off-glb" src="assets/item/20992.png" alt="Costume Fairy of Eden" title="Costume Fairy of Eden" loading="lazy"><img class="off-glb" src="assets/item/31388.png" alt="Costume Garden of Eden" title="Costume Garden of Eden" loading="lazy"><img class="off-glb" src="assets/item/31236.png" alt="Costume Aura of Thought (Middle)" title="Costume Aura of Thought (Middle)" loading="lazy"><img class="off-glb" src="assets/item/19865.png" alt="Costume Joker Jester" title="Costume Joker Jester" loading="lazy"><img class="off-glb" src="assets/item/31454.png" alt="Costume Love Feeling" title="Costume Love Feeling" loading="lazy"><img class="off-glb" src="assets/item/420016.png" alt="Costume Katashiro Flying" title="Costume Katashiro Flying" loading="lazy">
 </div>
 </div>
 <a class="vk-tile vk-tile--patch" href="changelog/27nov26-change-log/">
@@ -43,9 +43,9 @@ hide:
 <a class="vk-tile vk-tile--pic" href="instances/izlude-dungeon-access/" style="background-image:url('assets/instances/izlude-dungeon-access/gatekeeper.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>Izlude Dungeon Access</h3></div>
 </a>
-<a class="vk-tile vk-tile--previous" href="cashshop/mechomatrix/main/">
-<img class="off-glb" src="cashshop/mechomatrix/MechromatrixFull.png" alt="Mechromatrix Scroll preview" loading="lazy">
-<div><span class="vk-kicker">Previous release</span><h3>Mechromatrix Scroll</h3><p>Eight cybernetic-themed headgear costumes.</p></div>
+<a class="vk-tile vk-tile--previous" href="cash-shop/purrfect-neko/">
+<img class="off-glb" src="assets/cash-shop/purrfect-neko/showcase.webp" alt="Purrfect Neko Scroll Set preview" loading="lazy">
+<div><span class="vk-kicker">Previous release</span><h3>Purrfect Neko Scroll Set</h3><p>Five cat-themed costumes plus a bundle of useful items.</p></div>
 </a>
 <a class="vk-tile vk-tile--plain" href="getting-started/">
 <div><span class="vk-kicker">New player?</span><h3>Start here</h3><p>Download the game, create your character and take your first steps.</p></div>
