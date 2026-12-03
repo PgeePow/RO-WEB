@@ -8,6 +8,10 @@ site_description: Player guides, server information and patch notes for Valkaria
 exclude_docs: |
   _prototype/
 
+# Pages reached from links only (full news messages), not the menu
+not_in_nav: |
+  /news/*.md
+
 theme:
   name: material
   custom_dir: overrides
@@ -49,9 +53,9 @@ theme:
 
 extra:
   announce:
-    text: "Patch v4.2 is live: Scaraba Dungeon, Duel System and more."
-    link: changelog/27nov26-change-log/
-    link_text: Read the patch notes
+    text: "December at ValkariaRO: Christmas events, World Boss and special rewards all month."
+    link: news/december-2026/
+    link_text: Read the message
   social:
     - icon: fontawesome/brands/discord
       link: https://discord.gg/5sdvj8sPYg

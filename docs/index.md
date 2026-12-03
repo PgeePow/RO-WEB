@@ -37,11 +37,11 @@ hide:
 <p>Four activities all December. Earn Xmas Coupons and trade them with the Cookieman.</p>
 <span class="vk-more">Event guide →</span>
 </a>
+<a class="vk-tile vk-tile--pic" href="news/december-2026/" style="background-image:url('assets/news/december-2026.webp')">
+<div class="vk-tile__overlay"><span class="vk-pill vk-pill--news">News</span><h3>December: A Month to Remember</h3></div>
+</a>
 <a class="vk-tile vk-tile--pic" href="events/monster-invasion/" style="background-image:url('assets/events/monster-invasion/poster.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>Monster Invasion</h3></div>
-</a>
-<a class="vk-tile vk-tile--pic" href="instances/izlude-dungeon-access/" style="background-image:url('assets/instances/izlude-dungeon-access/gatekeeper.webp')">
-<div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>Izlude Dungeon Access</h3></div>
 </a>
 <a class="vk-tile vk-tile--previous" href="cash-shop/purrfect-neko/">
 <img class="off-glb" src="assets/cash-shop/purrfect-neko/showcase.webp" alt="Purrfect Neko Scroll Set preview" loading="lazy">
@@ -58,6 +58,14 @@ hide:
 </div>
 <div class="vk-home__head"><h2>Latest news</h2><a href="news/">All news →</a></div>
 <div class="vk-news-grid">
+<a class="vk-news" href="instances/izlude-dungeon-access/" id="2026-12-02-izlude-dungeon-access">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--guide">Guide</span><span>Discord · 2 Dec 2026</span></div>
+<h3>Izlude Dungeon Access</h3>
+<p>Finish the Merman Gatekeeper quest in iz_dun04 to unlock permanent access to iz_dun05.</p>
+<span class="vk-more">Read the guide →</span>
+</div>
+</a>
 <a class="vk-news" href="events/christmas-2026/" id="2026-12-01-christmas-2026">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--event">Event</span><span>1 Dec 2026</span></div>

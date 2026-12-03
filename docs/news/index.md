@@ -13,6 +13,14 @@ last_verified: null
 Announcements, events and updates from the ValkariaRO team, newest first. For live updates, join our [Discord](https://discord.gg/5sdvj8sPYg).
 
 <div class="vk-news-list">
+<a class="vk-news" href="december-2026/" id="2026-12-03-december-2026"><img class="vk-news__img off-glb" src="../assets/news/december-2026.webp" alt="" loading="lazy">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>3 Dec 2026</span></div>
+<h3>December: A Month to Remember</h3>
+<p>Christmas events, the World Boss, special rewards and many more surprises all December. Let's end 2026 with unforgettable memories together.</p>
+<span class="vk-more">Read the message →</span>
+</div>
+</a>
 <a class="vk-news" href="../events/monster-invasion/" id="2026-12-02-monster-invasion"><img class="vk-news__img off-glb" src="../assets/events/monster-invasion/poster.webp" alt="" loading="lazy">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--event">Event</span><span>Discord · 2 Dec 2026</span></div>
