@@ -24,6 +24,8 @@ Our Cash Shop is designed to enhance your gameplay experience while maintaining 
 
 | Scrolls   | Scrolls Name                          | Link |
 | ----------- | ------------------------------------ | -------- |
+| ![Opulence Combo Set](opulence.png) | Opulence Combo Set | [View Page](../cash-shop/opulence-combo-set.md) |
+| ![Purrfect Neko Scroll Set](purrfect-neko.png) | Purrfect Neko Scroll Set | [View Page](../cash-shop/purrfect-neko.md) |
 | ![Demon Binding Ritual Set](demon-binding.png) | Demon Binding Ritual Set | [View Page](../cash-shop/demon-binding-ritual.md) |
 | ![ravenshade](ravenshade.png)      | Ravenshade Scroll Egg  | [View Page](ravenshade/main.md)|
 |     ![Wyrdweave Scroll](wyrdweave.png)   | Wyrdweave Scroll | [View Page](wyrdweave/main.md) |

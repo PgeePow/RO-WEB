@@ -102,7 +102,9 @@ python tools/wiki.py new catalogue frostbloom
 Prepare the images first (see **Images** below), then list each item with its ID,
 name, slot, stats and image paths. Optional: `video` (a short muted .mp4 that loops
 under the summary) and `poster` (a still shown while it loads). See
-`content/cash-shop/demon-binding-ritual.yml`.
+`content/cash-shop/demon-binding-ritual.yml`. For bonus items that aren't costumes
+(bubble gum, scroll boxes), list them under `extras` (id, name, amount) with an optional
+`extras_title` and `extras_intro`. See `content/cash-shop/opulence-combo-set.yml`.
 
 ### Change an existing generated page
 

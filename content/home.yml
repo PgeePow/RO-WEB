@@ -11,23 +11,25 @@ hide: [navigation, toc]
 # Big tile: the newest costume release in the Cash Shop.
 featured:
   label: New in Cash Shop
-  title: Demon Binding Ritual Set
-  text: Four demonic costumes with no gacha, plus a forbidden ritual quest to unlock.
-  image: assets/cash-shop/demon-binding-ritual/full.webp
-  link: cash-shop/demon-binding-ritual.md
+  title: Opulence Combo Set
+  text: Eleven costumes with no gacha, plus December bonus items to enjoy.
+  image: assets/cash-shop/opulence-combo-set/full.webp
+  link: cash-shop/opulence-combo-set.md
   link_text: See the costumes
   items:   # small pictures along the bottom of the tile (up to 6 fit)
-    - { name: "Costume Demon's Golden Eyes", image: assets/cash-shop/demon-binding-ritual/41051-worn.webp }
-    - { name: "Costume Wings of the Demon's Sixth Sense", image: assets/cash-shop/demon-binding-ritual/41052-worn.webp }
-    - { name: Costume Demon Binding Orbs, image: assets/cash-shop/demon-binding-ritual/41053-worn.webp }
-    - { name: Costume Demonic Rupture, image: assets/cash-shop/demon-binding-ritual/41054-worn.webp }
+    - { name: Costume Fairy of Eden, image: assets/item/20992.png }
+    - { name: Costume Garden of Eden, image: assets/item/31388.png }
+    - { name: Costume Aura of Thought (Middle), image: assets/item/31236.png }
+    - { name: Costume Joker Jester, image: assets/item/19865.png }
+    - { name: Costume Love Feeling, image: assets/item/31454.png }
+    - { name: Costume Katashiro Flying, image: assets/item/420016.png }
 
 # The release before it.
 previous:
-  title: Mechromatrix Scroll
-  text: Eight cybernetic-themed headgear costumes.
-  image: cashshop/mechomatrix/MechromatrixFull.png
-  link: cashshop/mechomatrix/main.md
+  title: Purrfect Neko Scroll Set
+  text: Five cat-themed costumes plus a bundle of useful items.
+  image: assets/cash-shop/purrfect-neko/showcase.webp
+  link: cash-shop/purrfect-neko.md
 
 # Current patch.
 patch:

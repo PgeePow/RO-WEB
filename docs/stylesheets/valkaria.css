@@ -302,7 +302,7 @@
 
 /* ---------- Media ---------- */
 .md-typeset img { border-radius: 4px; }
-.md-typeset .vk-banner { width: 100%; height: auto; border-radius: var(--vk-radius); }
+.md-typeset .vk-banner { width: 100%; height: auto; max-height: 32rem; object-fit: contain; border-radius: var(--vk-radius); }
 
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .grid.cards > ul > li { transition: none; }

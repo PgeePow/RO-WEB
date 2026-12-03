@@ -51,6 +51,16 @@
 {%- for i in page.items %}
 | <span class="vk-num">{{ i.id }}</span> | {{ i.name }} | {{ i.slot or "" }} |{% if page.items | selectattr("stats") | list %} {{ i.stats or "" }} |{% endif %}
 {%- endfor %}
+{%- if page.extras %}
+
+## {{ page.extras_title or "Also included" }}
+{%- if page.extras_intro %}
+
+{{ page.extras_intro }}
+{%- endif %}
+
+{{ m.item_table(page.extras) }}
+{%- endif %}
 {%- if page.limitations %}
 
 ## Notes

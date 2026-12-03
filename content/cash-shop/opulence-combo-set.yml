@@ -1,0 +1,142 @@
+# Opulence Combo Set (item 40023, AegisName OpulenceComboset).
+# Sources: rathena/db/import/item_db_egg.yml (scroll script), item_db_costume.yml and
+# item_db_usable.yml (items), item_cash.yml (price, New tab), itemInfo.lua (names and descriptions).
+# Released with patch v4.2 (27 Nov 2026). Pictures: client collection/item folders.
+# full.webp is a collage of the collection pictures (no showcase video yet).
+type: catalogue
+title: Opulence Combo Set
+icon: "🥚"
+description: The eleven costumes and seven bonus item stacks in the Opulence Combo Set, with item IDs, slots and bonuses.
+section: cash-shop
+status: live
+custom: true
+last_verified: 2026-12-03
+
+banner: assets/cash-shop/opulence-combo-set/full.webp
+
+summary: >
+  A magnificent collection of extraordinary costumes. Opening the **Opulence Combo Set**
+  gives you all eleven costumes below, with no gacha. As our thank-you to everyone playing
+  with us this December, the set also comes packed with **extra items** for you to enjoy:
+  bubble gum, Neuralizers, buff scroll boxes, Convex Mirrors and a Name Change Coupon.
+
+glance:
+  - { label: Price, value: "2,500 Cash Points" }
+  - { label: Items, value: "11 costumes + 7 bonus items" }
+  - { label: Delivery, value: "Straight to your inventory" }
+  - { label: Released, value: "Patch v4.2 (27 Nov 2026)" }
+
+how:
+  - Buy the **Opulence Combo Set** from the Cash Shop (**New** tab).
+  - Make sure you have inventory space, then open it. If your inventory is too full or too heavy, the set is given back to you unopened.
+  - All the costumes and bonus items go straight into your inventory.
+
+items_title: Costumes in this set
+items:
+  - id: 20992
+    name: Costume Fairy of Eden
+    slot: Garment
+    flavour: Wings in the image of the fairies flying through the Garden of Eden.
+    tradeable: false
+    stats: Weight capacity +500, enables Lv 3 Discount and Lv 10 Overcharge
+    image: assets/item/20992.png
+    worn_image: assets/cash-shop/opulence-combo-set/20992.png
+  - id: 31388
+    name: Costume Garden of Eden
+    slot: Headgear Top
+    flavour: A large, ornately decorated hat as colorful as its name.
+    tradeable: false
+    stats: Weight capacity +300
+    image: assets/item/31388.png
+    worn_image: assets/cash-shop/opulence-combo-set/31388.png
+  - id: 31403
+    name: Costume Wall Hat
+    slot: Headgear Mid
+    tradeable: false
+    # Script gives +50 (500); the client description lists no bonus.
+    stats: Weight capacity +50
+    image: assets/item/31403.png
+    worn_image: assets/cash-shop/opulence-combo-set/31403.png
+  - id: 31236
+    name: Costume Aura of Thought (Middle)
+    slot: Headgear Mid
+    flavour: An aura that imitates the one floating around the mental body lurking in the Institute of Biotechnology.
+    tradeable: false
+    stats: Weight capacity +200
+    image: assets/item/31236.png
+    worn_image: assets/cash-shop/opulence-combo-set/31236.png
+  - id: 20131
+    name: Costume Clock Tower Manager
+    slot: Headgear Mid
+    flavour: An incom costume designed after the head part of the clock tower manager.
+    tradeable: false
+    stats: Weight capacity +50
+    image: assets/item/20131.png
+    worn_image: assets/cash-shop/opulence-combo-set/20131.png
+  - id: 19865
+    name: Costume Joker Jester
+    slot: Headgear Top
+    flavour: A comical hat worn by clowns and jesters that is rumored to protect its wearer from magic.
+    tradeable: false
+    stats: Weight capacity +50
+    image: assets/item/19865.png
+    worn_image: assets/cash-shop/opulence-combo-set/19865.png
+  - id: 20083
+    name: Costume Mythlit Hat
+    slot: Headgear Top
+    flavour: A hat that resembles Mythlit.
+    tradeable: false
+    stats: Weight capacity +100
+    image: assets/item/20083.png
+    worn_image: assets/cash-shop/opulence-combo-set/20083.png
+  - id: 20461
+    name: Costume 93 Style Bloody Wings
+    slot: Headgear Mid
+    flavour: A costume made based on Creamy's wings.
+    tradeable: false
+    stats: Weight capacity +50
+    image: assets/item/20461.png
+    worn_image: assets/cash-shop/opulence-combo-set/20461.png
+  - id: 420277
+    name: Costume Guillotine Cross Short (Light Green)
+    slot: Headgear Low
+    flavour: A costume wig modeled after the hairstyle of a certain Guillotine Cross.
+    tradeable: false
+    stats: Weight capacity +200
+    image: assets/item/420277.png
+    worn_image: assets/cash-shop/opulence-combo-set/420277.png
+  - id: 31454
+    name: Costume Love Feeling
+    slot: Headgear Low
+    flavour: My heart is pounding with love.
+    tradeable: false
+    stats: Weight capacity +100
+    image: assets/item/31454.png
+    worn_image: assets/cash-shop/opulence-combo-set/31454.png
+  - id: 420016
+    name: Costume Katashiro Flying
+    slot: Headgear Low
+    flavour: A paper doll that floats around the body, said to prevent disasters on behalf of its owner.
+    tradeable: false
+    stats: Weight capacity +100
+    image: assets/item/420016.png
+    worn_image: assets/cash-shop/opulence-combo-set/420016.png
+
+extras_title: December bonus items
+extras_intro: As a December thank-you, every set also gives you these items.
+extras:
+  - { id: 12412, name: HE Bubble Gum, amount: 5 }
+  - { id: 12210, name: Bubble Gum, amount: 10 }
+  - { id: 12213, name: Neuralizer, amount: 5 }
+  - { id: 14170, name: Increase AGI 10 Scroll Box, amount: 3 }
+  - { id: 13697, name: Blessing Scroll 10 Box, amount: 3 }
+  - { id: 12790, name: Name Change Coupon, amount: 1 }
+  - { id: 12214, name: Convex Mirror, amount: 5 }
+
+limitations:
+  - The costumes are untradeable and can't be dropped, sold or mailed.
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }
+  - { title: Purrfect Neko Scroll Set, page: cash-shop/purrfect-neko.md }
+  - { title: Patch v4.2, page: changelog/27nov26-change-log.md }
