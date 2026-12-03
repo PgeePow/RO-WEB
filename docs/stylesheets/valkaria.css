@@ -419,3 +419,6 @@
 .md-typeset .vk-quick__ext { margin-left: auto; font-size: .7rem; color: var(--vk-muted); }
 @media screen and (max-width: 45em) { .md-typeset .vk-quick { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .md-typeset .vk-quick__btn { transition: none; } }
+
+/* Showcase video on catalogue pages */
+.md-typeset .vk-video { display: block; width: 100%; max-width: 40rem; margin: 1rem auto; border-radius: 12px; background: #000; box-shadow: 0 0 0 3px color-mix(in srgb, var(--vk-gold-300) 50%, transparent), 0 12px 32px rgba(0,0,0,.35); }

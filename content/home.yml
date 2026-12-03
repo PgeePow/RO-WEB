@@ -11,25 +11,23 @@ hide: [navigation, toc]
 # Big tile: the newest costume release in the Cash Shop.
 featured:
   label: New in Cash Shop
-  title: Mechromatrix Scroll
-  text: Eight cybernetic-themed headgear costumes, delivered instantly to your in-game mailbox.
-  image: cashshop/mechomatrix/MechromatrixFull.png
-  link: cashshop/mechomatrix/main.md
+  title: Demon Binding Ritual Set
+  text: Four demonic costumes with no gacha, plus a forbidden ritual quest to unlock.
+  image: assets/cash-shop/demon-binding-ritual/full.webp
+  link: cash-shop/demon-binding-ritual.md
   link_text: See the costumes
   items:   # small pictures along the bottom of the tile (up to 6 fit)
-    - { name: "Medarot's Headpiece", image: cashshop/mechomatrix/31849W.png }
-    - { name: Twin Cannons, image: cashshop/mechomatrix/31671W.png }
-    - { name: Observer, image: cashshop/mechomatrix/20141W.png }
-    - { name: Analyze Eye, image: cashshop/mechomatrix/20315W.png }
-    - { name: Mobile Pursuit System, image: cashshop/mechomatrix/31572W.png }
-    - { name: Digital Space, image: cashshop/mechomatrix/20535W.png }
+    - { name: "Costume Demon's Golden Eyes", image: assets/cash-shop/demon-binding-ritual/41051-worn.webp }
+    - { name: "Costume Wings of the Demon's Sixth Sense", image: assets/cash-shop/demon-binding-ritual/41052-worn.webp }
+    - { name: Costume Demon Binding Orbs, image: assets/cash-shop/demon-binding-ritual/41053-worn.webp }
+    - { name: Costume Demonic Rupture, image: assets/cash-shop/demon-binding-ritual/41054-worn.webp }
 
 # The release before it.
 previous:
-  title: Wicked Whisper Scroll
-  text: 6 costumes, including the Archmage Wand weapon costume.
-  image: cashshop/wickedwhisper/WickedWhisperFull.png
-  link: cashshop/wickedwhisper/main.md
+  title: Mechromatrix Scroll
+  text: Eight cybernetic-themed headgear costumes.
+  image: cashshop/mechomatrix/MechromatrixFull.png
+  link: cashshop/mechomatrix/main.md
 
 # Current patch.
 patch:

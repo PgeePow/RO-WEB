@@ -135,6 +135,7 @@ nav:
       - "💎 Cash Shop": cashshop/mainpage.md
       - "🎁 Mystery Market": mysterymarket.md
       - Egg Scrolls:
+          - "🥚 Demon Binding Ritual": cash-shop/demon-binding-ritual.md
           - "🥚 Ravenshade": cashshop/ravenshade/main.md
           - "🥚 Wyrdweave": cashshop/wyrdweave/main.md
           - "🥚 Oathbound": cashshop/oathbound/main.md
