@@ -88,7 +88,7 @@ hide:
 <a class="vk-quick__btn" href="https://valkariaro.com/?module=account&action=create" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">📝</span>Register<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
 <a class="vk-quick__btn" href="https://valkariaro.com/?module=pages&action=download" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">🚀</span>Download<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
 <a class="vk-quick__btn" href="https://discord.gg/5sdvj8sPYg" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">👾</span>Discord<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
-<a class="vk-quick__btn" href="https://valkariaro.com/?module=marketplace" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">🛒</span>Marketplace<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
+<a class="vk-quick__btn" href="https://valkariaro.com/?module=midgardmarket" target="_blank" rel="noopener"><span class="vk-quick__icon" aria-hidden="true">🛒</span>Marketplace<span class="vk-quick__ext" aria-hidden="true">↗</span></a>
 <a class="vk-quick__btn" href="rules/"><span class="vk-quick__icon" aria-hidden="true">📖</span>Rules</a>
 <a class="vk-quick__btn" href="troubleshoot/"><span class="vk-quick__icon" aria-hidden="true">🛟</span>Troubleshooting</a>
 <a class="vk-quick__btn" href="changelog/main/"><span class="vk-quick__icon" aria-hidden="true">📜</span>Patch Notes</a>

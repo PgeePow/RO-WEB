@@ -60,7 +60,7 @@ quick_links:
   - { label: Register, icon: "📝", link: "https://valkariaro.com/?module=account&action=create" }
   - { label: Download, icon: "🚀", link: "https://valkariaro.com/?module=pages&action=download" }
   - { label: Discord, icon: "👾", link: "https://discord.gg/5sdvj8sPYg" }
-  - { label: Marketplace, icon: "🛒", link: "https://valkariaro.com/?module=marketplace" }
+  - { label: Marketplace, icon: "🛒", link: "https://valkariaro.com/?module=midgardmarket" }
   - { label: Rules, icon: "📖", link: rules.md }
   - { label: Troubleshooting, icon: "🛟", link: troubleshoot.md }
   - { label: Patch Notes, icon: "📜", link: changelog/main.md }
