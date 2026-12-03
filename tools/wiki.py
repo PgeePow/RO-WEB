@@ -211,15 +211,16 @@ def render(page: dict, src: Path, out: Path) -> tuple[str, list[str]]:
         p, _, frag = path.partition("#")
         if not (DOCS / p).exists():
             problems.append(f"link not found: {p}")
-        if not p.endswith(".md"):
-            return asset(p).replace(" ", "%20") + (f"#{frag}" if frag else "")
-
         def url_dir(md: str) -> str:
             stem = md[:-3]
             if stem == "index" or stem.endswith("/index"):
                 stem = stem[:-5].rstrip("/")
             return stem or "."
+        # Relative to the page's URL (x.md is served as x/), not to the .md file.
         here = url_dir(out.relative_to(DOCS).as_posix())
+        if not p.endswith(".md"):
+            r = os.path.relpath(p, here).replace(os.sep, "/")
+            return r.replace(" ", "%20") + (f"#{frag}" if frag else "")
         r = os.path.relpath(url_dir(p), here).replace(os.sep, "/")
         return ("./" if r == "." else r + "/") + (f"#{frag}" if frag else "")
 
@@ -571,6 +572,9 @@ def cmd_check(a: argparse.Namespace) -> int:
                 continue
             path = url.split("#")[0].split("?")[0]
             target = (md.parent / path.replace("%20", " ")).resolve()
+            if not target.exists() and md.stem != "index":
+                # Raw HTML src is resolved from the page's URL (x.md is served as x/).
+                target = (md.parent / md.stem / path.replace("%20", " ")).resolve()
             if not target.exists():
                 issues_e.append(f"{'image' if bang else 'link'} not found: {url}")
             if bang and not alt.strip():

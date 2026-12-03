@@ -24,6 +24,7 @@ Our Cash Shop is designed to enhance your gameplay experience while maintaining 
 
 | Scrolls   | Scrolls Name                          | Link |
 | ----------- | ------------------------------------ | -------- |
+| ![Demon Binding Ritual Set](demon-binding.png) | Demon Binding Ritual Set | [View Page](../cash-shop/demon-binding-ritual.md) |
 | ![ravenshade](ravenshade.png)      | Ravenshade Scroll Egg  | [View Page](ravenshade/main.md)|
 |     ![Wyrdweave Scroll](wyrdweave.png)   | Wyrdweave Scroll | [View Page](wyrdweave/main.md) |
 |  ![Wicked Whisper](WickedWhisper.png)   | Wicked Whisper Scroll | [View Page](wickedwhisper/main.md) |

@@ -100,7 +100,9 @@ python tools/wiki.py new catalogue frostbloom
 ```
 
 Prepare the images first (see **Images** below), then list each item with its ID,
-name, slot, stats and image paths.
+name, slot, stats and image paths. Optional: `video` (a short muted .mp4 that loops
+under the summary) and `poster` (a still shown while it loads). See
+`content/cash-shop/demon-binding-ritual.yml`.
 
 ### Change an existing generated page
 

@@ -17,12 +17,12 @@ hide:
 <div class="vk-tile vk-tile--feature">
 <div class="vk-feature__text">
 <span class="vk-pill vk-pill--new">New in Cash Shop</span>
-<h2>Mechromatrix Scroll</h2>
-<p>Eight cybernetic-themed headgear costumes, delivered instantly to your in-game mailbox.</p>
-<a class="md-button md-button--primary" href="cashshop/mechomatrix/main/">See the costumes</a>
+<h2>Demon Binding Ritual Set</h2>
+<p>Four demonic costumes with no gacha, plus a forbidden ritual quest to unlock.</p>
+<a class="md-button md-button--primary" href="cash-shop/demon-binding-ritual/">See the costumes</a>
 </div>
-<img class="vk-feature__img off-glb" src="cashshop/mechomatrix/MechromatrixFull.png" alt="Mechromatrix Scroll costumes preview">
-<div class="vk-feature__items"><img class="off-glb" src="cashshop/mechomatrix/31849W.png" alt="Medarot's Headpiece" title="Medarot's Headpiece" loading="lazy"><img class="off-glb" src="cashshop/mechomatrix/31671W.png" alt="Twin Cannons" title="Twin Cannons" loading="lazy"><img class="off-glb" src="cashshop/mechomatrix/20141W.png" alt="Observer" title="Observer" loading="lazy"><img class="off-glb" src="cashshop/mechomatrix/20315W.png" alt="Analyze Eye" title="Analyze Eye" loading="lazy"><img class="off-glb" src="cashshop/mechomatrix/31572W.png" alt="Mobile Pursuit System" title="Mobile Pursuit System" loading="lazy"><img class="off-glb" src="cashshop/mechomatrix/20535W.png" alt="Digital Space" title="Digital Space" loading="lazy">
+<img class="vk-feature__img off-glb" src="assets/cash-shop/demon-binding-ritual/full.webp" alt="Demon Binding Ritual Set costumes preview">
+<div class="vk-feature__items"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41051-worn.webp" alt="Costume Demon's Golden Eyes" title="Costume Demon's Golden Eyes" loading="lazy"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41052-worn.webp" alt="Costume Wings of the Demon's Sixth Sense" title="Costume Wings of the Demon's Sixth Sense" loading="lazy"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41053-worn.webp" alt="Costume Demon Binding Orbs" title="Costume Demon Binding Orbs" loading="lazy"><img class="off-glb" src="assets/cash-shop/demon-binding-ritual/41054-worn.webp" alt="Costume Demonic Rupture" title="Costume Demonic Rupture" loading="lazy">
 </div>
 </div>
 <a class="vk-tile vk-tile--patch" href="changelog/27nov26-change-log/">
@@ -43,9 +43,9 @@ hide:
 <a class="vk-tile vk-tile--pic" href="instances/izlude-dungeon-access/" style="background-image:url('assets/instances/izlude-dungeon-access/gatekeeper.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>Izlude Dungeon Access</h3></div>
 </a>
-<a class="vk-tile vk-tile--previous" href="cashshop/wickedwhisper/main/">
-<img class="off-glb" src="cashshop/wickedwhisper/WickedWhisperFull.png" alt="Wicked Whisper Scroll preview" loading="lazy">
-<div><span class="vk-kicker">Previous release</span><h3>Wicked Whisper Scroll</h3><p>6 costumes, including the Archmage Wand weapon costume.</p></div>
+<a class="vk-tile vk-tile--previous" href="cashshop/mechomatrix/main/">
+<img class="off-glb" src="cashshop/mechomatrix/MechromatrixFull.png" alt="Mechromatrix Scroll preview" loading="lazy">
+<div><span class="vk-kicker">Previous release</span><h3>Mechromatrix Scroll</h3><p>Eight cybernetic-themed headgear costumes.</p></div>
 </a>
 <a class="vk-tile vk-tile--plain" href="getting-started/">
 <div><span class="vk-kicker">New player?</span><h3>Start here</h3><p>Download the game, create your character and take your first steps.</p></div>

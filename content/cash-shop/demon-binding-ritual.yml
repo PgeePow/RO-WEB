@@ -1,0 +1,92 @@
+# Demon Binding Ritual Set (item 40021, AegisName DemonBindSet).
+# Sources: rathena/db/import/item_db_egg.yml (scroll script), item_db_costume.yml (costumes),
+# item_cash.yml (price, New + Limited tabs), itemInfo.lua (names and descriptions),
+# valkaria/demonritual.txt (Ritual Keeper). Pictures: client collection/item folders.
+# Video: binding set showcase.mp4 from the admin (cropped, sound removed).
+# Released September 2026 (exact day not recorded); documented on the wiki on 3 Dec 2026.
+type: catalogue
+title: Demon Binding Ritual Set
+icon: "🥚"
+description: The four costumes in the Demon Binding Ritual Set, with item IDs, slots and bonuses, and how to start the Ritual Binding Seal Quest.
+section: cash-shop
+status: live
+custom: true
+last_verified: 2026-12-03
+
+video: assets/cash-shop/demon-binding-ritual/showcase.mp4
+poster: assets/cash-shop/demon-binding-ritual/full.webp
+
+summary: >
+  A forbidden ritual sealed within a single package. Opening the **Demon Binding Ritual Set**
+  gives you all four demonic costumes below, with no gacha, and unlocks the
+  **Ritual Binding Seal Quest**. Complete the binding and discover what the demon has left behind.
+
+glance:
+  - { label: Price, value: "2,500 Cash Points" }
+  - { label: Items, value: "4 costumes" }
+  - { label: Delivery, value: "Straight to your inventory" }
+  - { label: Trade, value: "Untradeable" }
+
+how:
+  - Buy the **Demon Binding Ritual Set** from the Cash Shop (**New** or **Limited** tab).
+  - Make sure you have inventory space, then open it. If your inventory is too full or too heavy, the set is given back to you unopened.
+  - The four costumes go straight into your inventory and the **Ritual Binding Seal Quest** is unlocked.
+
+items_title: Costumes in this set
+items:
+  - id: 41051
+    name: Costume Demon's Golden Eyes
+    slot: Headgear Mid
+    flavour: Eyes awakened through a forbidden Demon Binding Ritual. Once awakened, nothing remains unseen.
+    tradeable: false
+    # Admin decision (3 Dec 2026): follow the item description (+100). The script still has
+    # bonus bAddMaxWeight,100 (= +10); it needs 1000 to match.
+    stats: Weight capacity +100
+    image: assets/item/41051.png
+    worn_image: assets/cash-shop/demon-binding-ritual/41051-worn.webp
+  - id: 41052
+    name: Costume Wings of the Demon's Sixth Sense
+    slot: Garment
+    flavour: Wings that sense the presence of darkness beyond mortal perception. What the eyes cannot see, the demon can feel.
+    tradeable: false
+    stats: Weight capacity +500, enables Lv 3 Discount and Lv 10 Overcharge
+    image: assets/item/41052.png
+    worn_image: assets/cash-shop/demon-binding-ritual/41052-worn.webp
+  - id: 41053
+    name: Costume Demon Binding Orbs
+    slot: Headgear Top
+    flavour: Three forbidden orbs that endlessly circle their bearer. Bind the demon. Command the void.
+    tradeable: false
+    stats: Weight capacity +300
+    image: assets/item/41053.png
+    worn_image: assets/cash-shop/demon-binding-ritual/41053-worn.webp
+  - id: 41054
+    name: Costume Demonic Rupture
+    slot: Headgear Low
+    flavour: Dark energy leaks through a broken seal as the imprisoned demon struggles to break free.
+    tradeable: false
+    stats: Weight capacity +200
+    image: assets/item/41054.png
+    worn_image: assets/cash-shop/demon-binding-ritual/41054-worn.webp
+
+body_extra: |
+  ## Ritual Binding Seal Quest
+
+  Opening the set unlocks a quest. Seek out the **Ritual Keeper** in Niflheim to begin the ceremony:
+
+  ```
+  /navi niflheim 214/121
+  ```
+
+  !!! tip "One ritual at a time"
+      You can only work on one ritual at a time. If you open another set before finishing,
+      the extra ritual is saved and you can start it once the current one is done.
+
+  What happens next is for you to discover.
+
+limitations:
+  - The costumes are untradeable and can't be dropped, sold or mailed.
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }
+  - { title: Mechromatrix Scroll, page: cashshop/mechomatrix/main.md }

@@ -1,6 +1,10 @@
 {% import "_macros.md.j2" as m with context -%}
 {{ m.header(page) }}
 {{ m.glance(page.glance) }}
+{%- if page.video %}
+
+<video class="vk-video" src="{{ link(page.video) }}"{% if page.poster %} poster="{{ link(page.poster) }}"{% endif %} autoplay muted loop playsinline aria-label="{{ page.title }} worn in game"></video>
+{%- endif %}
 {%- if page.how %}
 
 ## How to get it
