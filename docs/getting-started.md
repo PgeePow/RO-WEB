@@ -4,7 +4,16 @@ Welcome to **ValkariaRO**, a pre-renewal Ragnarok Online server designed for fun
 
 ---
 
-## 📝 Step 1: Register an Account
+## 💬 Step 1: Join Discord
+
+- Join our **[Discord Server](https://discord.gg/5sdvj8sPYg)** to chat, ask questions, or find parties  
+<!-- - Check our **[Wiki Pages](https://wiki.valkariaro.com/)** for class guides, leveling spots, and updates  
+- Visit the **Marketplace** to trade with other players-->
+- Attend **in-game events** for special rewards and fun activities!
+
+---
+
+## 📝 Step 2: Register an Account
 
 1. Visit our **[Registration Page](https://valkariaro.com/?module=account&action=create)**.
 2. Fill in your desired username, password, and email.
@@ -14,7 +23,7 @@ Welcome to **ValkariaRO**, a pre-renewal Ragnarok Online server designed for fun
 
 ---
 
-## 💻 Step 2: Download & Install the Game
+## 💻 Step 3: Download & Install the Game
 
 1. Go to the **[Downloads Page](https://valkariaro.com/?module=pages&action=download)**.
 2. Download the **Full Client**.
@@ -26,7 +35,7 @@ Welcome to **ValkariaRO**, a pre-renewal Ragnarok Online server designed for fun
 
 ---
 
-## 🎮 Step 3: Create Your Character
+## 🎮 Step 4: Create Your Character
 
 1. Log in using your account credentials.
 2. Choose your character slot and create your adventurer.
@@ -35,7 +44,7 @@ Welcome to **ValkariaRO**, a pre-renewal Ragnarok Online server designed for fun
 
 ---
 
-## 🧙 Step 4: Choose Your First Job
+## 🧙 Step 5: Choose Your First Job
 
 At **Job Level 10**, head to your chosen job’s guild:
 
@@ -54,7 +63,7 @@ Follow the quest instructions to complete your job change.
 
 ---
 
-## ⚙️ Step 5: Learn the Server Features
+## ⚙️ Step 6: Learn the Server Features
 
 Familiarize yourself with our custom features:
 
@@ -69,23 +78,16 @@ Familiarize yourself with our custom features:
 
 ---
 
-## 📈 Step 6: Level Up Efficiently
+## 📈 Step 7: Level Up Efficiently
 
 - **Levels 1–30**: Spores, Willows, Fabres near Prontera  
 - **Levels 30–60**: Wolves, Mantis, Orc Dungeon  
 - **Levels 60–90**: Geographers, High Orcs, Clock Tower  
-- **Levels 90+**: Magma Dungeon, Glast Heim, Party Hunts  
+- **Levels 90+**: Magma Dungeon, Glast Heim  
+
+> 🤝 Party hunting is welcome at any level — find a group on Discord!
 
 > ⚔️ Don’t forget to upgrade your gear and stock up on potions!
-
----
-
-## 🏠 Step 7: Join the Community
-
-- Join our **[Discord Server](https://discord.gg/5sdvj8sPYg)** to chat, ask questions, or find parties  
-<!-- - Check our **[Wiki Pages](https://wiki.valkariaro.com/)** for class guides, leveling spots, and updates  
-- Visit the **Marketplace** to trade with other players-->
-- Attend **in-game events** for special rewards and fun activities!
 
 ---
 
