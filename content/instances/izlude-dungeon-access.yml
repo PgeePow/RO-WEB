@@ -36,7 +36,6 @@ stages:
     text: >
       Go to **iz_dun04** and look for the **Merman Gatekeeper** at 114, 248.
 
-
       ![Minimap of iz_dun04 with the Gatekeeper's position at 114, 248](../assets/instances/izlude-dungeon-access/minimap.webp){ loading=lazy }
   - title: Finish the quest
     text: >
@@ -45,10 +44,6 @@ stages:
     text: >
       Once you succeed you have **permanent access to iz_dun05**.
       You can warp there anytime via the Gatekeeper.
-
-verify:
-  - The announcement does not list the quest steps or any items the Gatekeeper asks for.
-  - "The announcement names the floors in two ways: its title says \"Izlude Dungeon 06\", while the text calls iz_dun04 \"Izlude Dungeon 4\" and iz_dun05 \"Izlude Dungeon 5\". This page uses the map names (iz_dun04, iz_dun05) only."
 
 related:
   - { title: Warper, page: warper-quest.md, why: Getting to Izlude quickly }

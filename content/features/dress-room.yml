@@ -77,11 +77,6 @@ limitations:
   - Every change costs 100,000 zeny and 50 Poring Coins, even switching between the 3rd job outfit and the jRO costume.
   - The ticket can't be traded, dropped, sold or mailed.
 
-verify:
-  - "The NPC's message says Job Level 70, but the script checks for Job Level 50."
-  - "The 13 June 2026 patch notes list the 3rd Job Sprites as a 22-day rental, but the current script has no time limit."
-  - "Whether Super Novice, Star Gladiator and Soul Linker can use the Dress Room. They aren't named in the script, so they are left out of the table."
-
 related:
   - { title: Poring Coins, page: coin-system.md, why: How to earn the 50 Poring Coins each change costs }
   - { title: Cash Shop, page: cashshop/mainpage.md, why: Where to buy the Valro 3rd Job Costume Ticket }

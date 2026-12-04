@@ -140,11 +140,6 @@ faq:
   - q: Do I need the Fisher's Muffler or Fisher's Boots?
     a: No, they only shorten the time per cast. You get both, rented for 8 hours, in the Rental Fishing Set with your Lure.
 
-verify:
-  - "The in-game Fishing Bulletin says the crafted rod is **character bound**, but the script makes it **account bound**. This page follows the script."
-  - "Tier 6 gives 0 Base and Job EXP per cast in the script, although the Fishing Master's Tier Rewards menu lists Base and Job EXP for Tier 6."
-  - "Learning fishing has no Base Level check in the script, although the script's settings list Base Level 50 for Tier 1."
-
 related:
   - { title: Poring Coins, page: coin-system.md, why: Where to rent the Lure }
   - { title: Repeatable Quests, page: daily-quest.md, why: Another steady EXP source }

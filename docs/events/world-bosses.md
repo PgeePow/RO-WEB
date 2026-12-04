@@ -13,7 +13,6 @@ last_verified: 2026-12-02
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 World bosses are an event: the admin turns them on and the start is announced to the whole server. Defeating one rewards active Valkarians with a **Spirit** item, which you exchange at **Juliet** in Prontera for a large bundle of consumables, EXP and Zeny.
@@ -120,9 +119,6 @@ If you carry more than one kind of Spirit, Juliet takes them in this order: Peac
 - Stay active. Vending, an open chat room, or idling (1 minute for Thanatos, 2 minutes for Maestra) means no reward.
 - Thanatos: one reward per IP address.
 - Marionette Maestra: one character per IP address or device inside the world boss map.
-
-!!! verify "Needs confirmation"
-    - World Boss 3, the source of Spirit of Union, doesn't have its own section yet.
 
 <div class="vk-related" markdown>
 

@@ -13,7 +13,6 @@ last_verified: 2026-12-02
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 Fishing is a slow, relaxing way to earn Base and Job EXP. Click a fishing spot **once** and your character keeps casting on its own. Higher Fishing Tiers give more EXP per cast and unlock rarer catches, including the ultra-rare **Golden Fish In Mouth**.
@@ -170,11 +169,6 @@ No. All spots are equal. Your Fishing Tier decides your EXP and catches.
 
 **Do I need the Fisher's Muffler or Fisher's Boots?**
 No, they only shorten the time per cast. You get both, rented for 8 hours, in the Rental Fishing Set with your Lure.
-
-!!! verify "Needs confirmation"
-    - The in-game Fishing Bulletin says the crafted rod is **character bound**, but the script makes it **account bound**. This page follows the script.
-    - Tier 6 gives 0 Base and Job EXP per cast in the script, although the Fishing Master's Tier Rewards menu lists Base and Job EXP for Tier 6.
-    - Learning fishing has no Base Level check in the script, although the script's settings list Base Level 50 for Tier 1.
 
 <div class="vk-related" markdown>
 

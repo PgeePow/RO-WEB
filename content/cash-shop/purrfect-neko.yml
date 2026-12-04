@@ -86,9 +86,6 @@ extras:
 limitations:
   - Costumes marked Untradeable can't be dropped, sold or mailed.
 
-verify:
-  - Whether Costume Sweet Flower Garden can be traded. The other costumes in the set can't.
-
 related:
   - { title: Cash Shop, page: cashshop/mainpage.md }
   - { title: Opulence Combo Set, page: cash-shop/opulence-combo-set.md }

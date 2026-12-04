@@ -58,9 +58,6 @@ rewards:
   - { id: 616, name: Old Card Album, amount: 1, note: Once per account, account bound }
   - { id: 12210, name: Bubble Gum, amount: 3, note: Once per account, account bound }
 
-verify:
-  - "Some in-game dialogue gives coordinates that differ from where the NPCs actually stand, and one in-game note shows a code in a different order from the one the puzzle expects. Players following the dialogue may get stuck until the script is fixed."
-
 related:
   - { title: Patch v4.2, page: changelog/27nov26-change-log.md, why: Scaraba Dungeon release }
   - { title: Izlude Dungeon Access, page: instances/izlude-dungeon-access.md, why: Another dungeon access quest }

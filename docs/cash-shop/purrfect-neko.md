@@ -13,7 +13,6 @@ last_verified: 2026-12-03
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 ![Purrfect Neko Scroll Set banner](../assets/cash-shop/purrfect-neko/showcase.webp){ .vk-banner loading=lazy }
@@ -134,9 +133,6 @@ Every set also gives you these items.
 ## Notes
 
 - Costumes marked Untradeable can't be dropped, sold or mailed.
-
-!!! verify "Needs confirmation"
-    - Whether Costume Sweet Flower Garden can be traded. The other costumes in the set can't.
 
 <div class="vk-related" markdown>
 

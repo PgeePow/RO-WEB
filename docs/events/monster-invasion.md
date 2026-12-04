@@ -13,7 +13,6 @@ last_verified: null
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 Hordes of monsters invade a random town. Work together to eliminate every threat before time runs out. All active players on the invasion map receive rewards.
@@ -49,9 +48,6 @@ Hordes of monsters invade a random town. Work together to eliminate every threat
 - GMs will not compensate missed rewards.
 
 ![Monster Invasion in town: defend the town from the invading monsters and earn rewards](../assets/events/monster-invasion/poster.webp){ loading=lazy width=480 }
-
-!!! verify "Needs confirmation"
-    - The announcement does not list the reward items.
 
 <div class="vk-related" markdown>
 

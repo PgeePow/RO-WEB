@@ -13,7 +13,6 @@ last_verified: null
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 Deep within the waters of Izlude Dungeon, a mysterious Gatekeeper guards access to the abyss. Only those who prove their strength, persistence and resolve may pass. Finish the **Merman Gatekeeper** quest to unlock permanent access to **iz_dun05**.
@@ -50,7 +49,6 @@ Izlude Dungeon (iz_dun04)
 ### 1. Find the Merman Gatekeeper
 
 Go to **iz_dun04** and look for the **Merman Gatekeeper** at 114, 248.
-
 ![Minimap of iz_dun04 with the Gatekeeper's position at 114, 248](../assets/instances/izlude-dungeon-access/minimap.webp){ loading=lazy }
 
 ### 2. Finish the quest
@@ -60,10 +58,6 @@ Talk to the Gatekeeper and finish the quest. You must be Base Level 95 or higher
 ### 3. Enter iz_dun05
 
 Once you succeed you have **permanent access to iz_dun05**. You can warp there anytime via the Gatekeeper.
-
-!!! verify "Needs confirmation"
-    - The announcement does not list the quest steps or any items the Gatekeeper asks for.
-    - The announcement names the floors in two ways: its title says "Izlude Dungeon 06", while the text calls iz_dun04 "Izlude Dungeon 4" and iz_dun05 "Izlude Dungeon 5". This page uses the map names (iz_dun04, iz_dun05) only.
 
 <div class="vk-related" markdown>
 
