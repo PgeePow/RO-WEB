@@ -19,6 +19,7 @@ Pick a group. Every feature is one click away from this page.
 
     - 🌀 [Warper](../warper-quest.md): how to unlock destinations
     - 🩹 [Healer & Buffs](../healer.md): healing and buffs before you head out
+    - 👗 [Dress Room](dress-room.md): change your look to your 3rd job outfit
 
 -   :material-script-text-outline:{ .lg } <span class="vk-card-title">Quests</span>
 

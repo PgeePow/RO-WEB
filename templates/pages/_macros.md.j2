@@ -145,7 +145,14 @@ hide:
 # {{ page.title }}
 
 {{ badges(page) }}
-{%- if page.banner %}
+{%- if page.banner_scene %}
+{%- set bsize = img_size(page.banner) %}
+
+<div class="vk-anim-banner" data-scene="{{ link(page.banner_scene) }}"><img class="vk-anim-banner__img off-glb" src="{{ link(page.banner) }}"{% if page.banner_small %} srcset="{{ link(page.banner_small) }} 1200w, {{ link(page.banner) }} {{ bsize[0] }}w" sizes="(max-width: 76.25em) 100vw, 1220px"{% endif %} width="{{ bsize[0] }}" height="{{ bsize[1] }}" alt="{{ page.title }} banner" decoding="async" fetchpriority="high"></div>
+{%- elif page.banner_video %}
+
+<video class="vk-banner" src="{{ link(page.banner_video) }}"{% if page.banner %} poster="{{ link(page.banner) }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ page.title }} banner"></video>
+{%- elif page.banner %}
 
 ![{{ page.title }} banner]({{ asset(page.banner) }}){ .vk-banner loading=lazy }
 {%- endif %}

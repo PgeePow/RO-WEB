@@ -65,6 +65,11 @@ extra_css:
   - stylesheets/neoteroi-mkdocs.min.css
   - stylesheets/neoteroi-timeline.css
   - stylesheets/valkaria.css
+  - stylesheets/vk-anim-banner.css
+
+# Animated page banners (loads GSAP only on pages that have one)
+extra_javascript:
+  - javascripts/vk-anim-banner.js
 
 markdown_extensions:
   - neoteroi.timeline
@@ -101,6 +106,7 @@ nav:
       - Town Services:
           - "🌀 Warper": warper-quest.md
           - "🩹 Healer & Buffs": healer.md
+          - 👗 Dress Room: features/dress-room.md
       - Quests:
           - "🎉 Repeatable Quests": daily-quest.md
           - "🎯 Hunting Missions": hunting-mission.md
