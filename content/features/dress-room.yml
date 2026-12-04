@@ -1,0 +1,88 @@
+# Source: server script valkaria/DressRoom.txt (same as rathena/npc/custom/valkaria/DressRoom.txt),
+# read 4 Dec 2026. Ticket: item_db_etc.yml (41212 Valro_Sprite_Ticket), price from import/item_cash.yml (New tab).
+type: feature
+title: Dress Room (3rd Job Costume)
+nav_title: Dress Room
+icon: "👗"
+description: How to unlock the Dress Room in Prontera and change your character's look to its 3rd job outfit, what it costs and which classes can use it.
+section: guides
+category: Town Services
+output: features/dress-room.md
+status: live
+custom: true
+# Animated banner: the picture stays as is, scene.json places the effects (see PUBLISHING.md)
+banner: assets/features/dress-room-banner/banner.webp
+banner_small: assets/features/dress-room-banner/banner-1200.webp
+banner_scene: assets/features/dress-room-banner/scene.json
+last_verified: 2026-12-04
+
+summary: >
+  The **Dress Room** changes how your character looks into the 3rd job version of your class,
+  for example a Lord Knight dressed as a Rune Knight. It only changes your appearance: your class,
+  skills and stats stay exactly the same. Most classes can also pick an alternative 3rd job outfit.
+
+glance:
+  - { label: Unlock, value: "1 Valro 3rd Job Costume Ticket, once per account" }
+  - { label: Each change, value: "100,000 zeny + 50 Poring Coins" }
+  - { label: Level, value: "Base 99, Job 50" }
+  - { label: Lasts, value: "Until you change it back" }
+
+npcs:
+  - name: 3rd Job Sprite Costume
+    place: Prontera. Look for the "3rd Job Costume" chat bubble.
+    map: prontera
+    x: 187
+    y: 198
+
+requirements:
+  - Base Level 99 and Job Level 50.
+  - "A class listed in **What each class turns into** below."
+  - "First visit only: 1 **Valro 3rd Job Costume Ticket** (Cash Shop, **New** tab, 2,500 Cash Points). It unlocks the Dress Room for every character on your account."
+  - "Every change: 100,000 zeny and 50 Poring Coins."
+
+how:
+  - Talk to the **3rd Job Sprite Costume** NPC in Prontera.
+  - On your first visit, hand over the ticket to unlock the Dress Room for your whole account. The ticket is used up.
+  - "Pick a look: your class's **3rd job outfit**, the **New jRO costume** (an alternative 3rd job outfit, if your class has one) or **Restore Original Appearance**."
+  - The NPC takes 100,000 zeny and 50 Poring Coins and changes your look straight away.
+
+body_extra: |
+  ## What each class turns into
+
+  | Your class | 3rd job look | New jRO costume |
+  |---|---|---|
+  | Knight, Lord Knight | Rune Knight | ✓ |
+  | Crusader, Paladin | Royal Guard | ✓ |
+  | Wizard, High Wizard | Warlock | ✓ |
+  | Sage, Professor | Sorcerer | ✓ |
+  | Hunter, Sniper | Ranger | ✓ |
+  | Bard, Clown | Minstrel | ✓ |
+  | Dancer, Gypsy | Wanderer | ✓ |
+  | Priest, High Priest | Arch Bishop | ✓ |
+  | Monk, Champion | Sura | ✓ |
+  | Blacksmith, Whitesmith | Mechanic | ✓ |
+  | Alchemist, Creator | Genetic | ✓ |
+  | Assassin, Assassin Cross | Guillotine Cross | ✓ |
+  | Rogue, Stalker | Shadow Chaser | ✓ |
+  | Ninja | Kagerou (male) or Oboro (female) | — |
+  | Gunslinger | Rebellion | — |
+
+  !!! tip "Changing back is free"
+      **Restore Original Appearance** puts your normal look back at no cost.
+
+limitations:
+  - The Dress Room changes your appearance only. It doesn't change your class, skills or stats.
+  - Your new look stays when you log out and back in, until you restore it.
+  - If your Base Level drops below 99 (for example after rebirth), your normal look comes back the next time you log in. Visit the NPC again once you reach 99.
+  - Every change costs 100,000 zeny and 50 Poring Coins, even switching between the 3rd job outfit and the jRO costume.
+  - The ticket can't be traded, dropped, sold or mailed.
+
+verify:
+  - "The NPC's message says Job Level 70, but the script checks for Job Level 50."
+  - "The 13 June 2026 patch notes list the 3rd Job Sprites as a 22-day rental, but the current script has no time limit."
+  - "Whether Super Novice, Star Gladiator and Soul Linker can use the Dress Room. They aren't named in the script, so they are left out of the table."
+
+related:
+  - { title: Poring Coins, page: coin-system.md, why: How to earn the 50 Poring Coins each change costs }
+  - { title: Cash Shop, page: cashshop/mainpage.md, why: Where to buy the Valro 3rd Job Costume Ticket }
+  - { title: Costume Converter, page: costume-converter.md, why: Turn headgear into costumes }

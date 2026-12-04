@@ -1,0 +1,153 @@
+/* ValkariaRO animated banner (vk-anim-banner). Engine: docs/javascripts/vk-anim-banner.js
+   The <img> inside is the banner itself; everything else is an overlay added by the script. */
+
+.md-typeset .vk-anim-banner {
+  --vk-ab-i: 1;                          /* intensity, set by the script */
+  position: relative;
+  container-type: inline-size;           /* overlay sizes use cqw = 1% of banner width */
+  overflow: hidden;
+  border-radius: var(--vk-radius, 6px);
+  margin: 0 0 1.2em;
+  line-height: 0;
+  isolation: isolate;
+  background: #2a1240;                   /* behind the image while it loads */
+  aspect-ratio: 2000 / 667;
+}
+.md-typeset .vk-anim-banner__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  margin: 0;
+}
+
+.vk-ab__fx, .vk-ab__layer, .vk-ab__titlewrap,
+.vk-ab__warp, .vk-ab__particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vk-ab__warp, .vk-ab__particles { width: 100%; height: 100%; }
+.vk-ab__titlewrap { will-change: transform; }
+
+/* window light rays */
+.vk-ab__ray {
+  position: absolute;
+  transform-origin: 50% 0;
+  background: radial-gradient(ellipse 50% 100% at 50% 0%,
+              rgba(255, 244, 226, 0.55) 0%, rgba(255, 228, 246, 0.18) 45%, rgba(255, 228, 246, 0) 72%);
+  opacity: 0;
+  animation: vk-ab-ray 8s ease-in-out infinite;
+}
+
+/* mirror glow and sheen */
+.vk-ab__mirror-glow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(214, 228, 255, 0.42), rgba(196, 176, 255, 0.14) 55%, rgba(196, 176, 255, 0) 100%);
+  opacity: calc(0.55 * var(--vk-ab-i));
+  animation: vk-ab-glow 6.4s ease-in-out infinite;
+}
+.vk-ab__mirror {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 50% 50% 4% 4% / 20% 20% 2% 2%;
+}
+.vk-ab__mirror > i {
+  position: absolute;
+  top: -10%;
+  left: 0;
+  width: 38%;
+  height: 120%;
+  transform: skewX(-18deg);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(240, 246, 255, 0.5) 50%, rgba(255, 255, 255, 0));
+  opacity: 0;
+}
+
+/* title: everything inside is clipped to the lettering by the mask set inline */
+.vk-ab__title {
+  position: absolute;
+  overflow: hidden;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.vk-ab__title-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 55%, rgba(255, 226, 150, 0.9), rgba(255, 210, 120, 0.5));
+  opacity: 0;
+  animation: vk-ab-title-glow 6.8s ease-in-out infinite;
+}
+.vk-ab__title-band {
+  position: absolute;
+  top: -25%;
+  left: 0;
+  width: 30%;
+  height: 150%;
+  transform: rotate(16deg);
+  background: linear-gradient(90deg,
+              rgba(255, 250, 230, 0) 0%, rgba(255, 244, 205, 0.35) 30%,
+              rgba(255, 255, 245, 0.95) 50%, rgba(255, 244, 205, 0.35) 70%, rgba(255, 250, 230, 0) 100%);
+  opacity: 0;
+}
+
+/* sparkles, glints, twinkles */
+.vk-ab__star {
+  position: absolute;
+  display: block;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0);
+}
+.vk-ab__star::before {            /* soft halo */
+  content: "";
+  position: absolute;
+  inset: -40%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 236, 180, 0.65), rgba(255, 220, 150, 0));
+}
+.vk-ab__star svg { position: relative; display: block; width: 100%; height: 100%; }
+
+/* Poring eyelids (hidden until a blink) */
+.vk-ab__lidwrap { position: absolute; display: block; }
+.vk-ab__lid {                     /* soft-edged patch of the Poring's own pink */
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--lid) 68%, transparent 100%);
+  transform-origin: 50% 0;
+  transform: scaleY(0);
+}
+.vk-ab__lid::after {              /* the closed-eye curve */
+  content: "";
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  top: 40%;
+  height: 26%;
+  border-bottom: 0.075cqw solid var(--line);
+  border-radius: 0 0 50% 50%;
+}
+
+/* paused (off-screen / hidden tab) */
+.vk-anim-banner.is-paused .vk-ab__fx * { animation-play-state: paused !important; }
+
+@keyframes vk-ab-ray {
+  0%, 100% { opacity: calc(0.10 * var(--vk-ab-i)); }
+  50%      { opacity: calc(0.34 * var(--vk-ab-i)); }
+}
+@keyframes vk-ab-glow {
+  0%, 100% { opacity: calc(0.40 * var(--vk-ab-i)); }
+  50%      { opacity: calc(0.80 * var(--vk-ab-i)); }
+}
+@keyframes vk-ab-title-glow {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: calc(0.16 * var(--vk-ab-i)); }
+}
+
+/* Reduced motion: the static banner only. The script also stays off. */
+@media (prefers-reduced-motion: reduce) {
+  .vk-anim-banner .vk-ab__fx { display: none !important; }
+}

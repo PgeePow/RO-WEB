@@ -225,6 +225,16 @@ def render(page: dict, src: Path, out: Path) -> tuple[str, list[str]]:
         r = os.path.relpath(url_dir(p), here).replace(os.sep, "/")
         return ("./" if r == "." else r + "/") + (f"#{frag}" if frag else "")
 
+    def img_size(path) -> tuple[int, int]:
+        """(width, height) of an image in docs/, so banners reserve their space."""
+        try:
+            from PIL import Image
+            with Image.open(DOCS / str(path)) as im:
+                return im.size
+        except Exception:
+            problems.append(f"can't read image size: {path}")
+            return (0, 0)
+
     def nice_date(d) -> str:
         try:
             d = dt.date.fromisoformat(str(d)[:10])
@@ -237,7 +247,7 @@ def render(page: dict, src: Path, out: Path) -> tuple[str, list[str]]:
         news, bad = load_news()
         problems += bad
 
-    env.globals.update(asset=asset, icon_path=item_icon, mob_path=mob_icon, link=link, news=news)
+    env.globals.update(asset=asset, icon_path=item_icon, mob_path=mob_icon, link=link, news=news, img_size=img_size)
     env.filters["yq"] = lambda s: yaml_dq(str(s))
     env.filters["nice_date"] = nice_date
     tpl = env.get_template(f"{page['type']}.md.j2")

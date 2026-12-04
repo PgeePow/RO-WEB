@@ -1,0 +1,69 @@
+{
+  "_about": "Scene for the animated Dress Room banner. All x/y/size values are pixels of banner.webp (2000 x 667). Periods are seconds. See planning/dress-room-banner-animation.md.",
+  "size": [2000, 667],
+
+  "_warp_help": "Soft elliptical regions the WebGL layer moves. t: sway (cloth/hair, anchored at the region top), float (whole region drifts up/down), breathe (stretches up from the region bottom), bounce (squash from the region bottom). c centre, r radii, f feather 0-1, a amplitude px, p period s, ph phase 0-1. Keep regions off faces.",
+  "warp": [
+    { "n": "curtain top-left",  "t": "sway",    "c": [250, 35],   "r": [290, 95],  "f": 0.5,  "a": 4.0, "p": 9.0, "ph": 0.00 },
+    { "n": "drape lower-left",  "t": "sway",    "c": [120, 615],  "r": [150, 80],  "f": 0.5,  "a": 3.2, "p": 8.2, "ph": 0.37 },
+    { "n": "curtain top-right", "t": "sway",    "c": [1965, 40],  "r": [70, 70],   "f": 0.5,  "a": 2.9, "p": 8.7, "ph": 0.61 },
+
+    { "n": "title block",       "t": "float",   "c": [370, 250],  "r": [330, 290], "f": 0.35, "a": 2.6, "p": 6.2, "ph": 0.00 },
+    { "n": "measuring tape",    "t": "sway",    "c": [125, 425],  "r": [85, 38],   "f": 0.6,  "a": 2.2, "p": 5.6, "ph": 0.22 },
+
+    { "n": "blond cape hem",    "t": "sway",    "c": [640, 590],  "r": [70, 110],  "f": 0.55, "a": 3.8, "p": 6.3, "ph": 0.12 },
+    { "n": "red girl hair L",   "t": "sway",    "c": [880, 458],  "r": [18, 40],   "f": 0.6,  "a": 2.6, "p": 4.7, "ph": 0.55 },
+    { "n": "red girl hair R",   "t": "sway",    "c": [1044, 438], "r": [20, 42],   "f": 0.6,  "a": 2.6, "p": 5.1, "ph": 0.81 },
+    { "n": "red girl skirt",    "t": "sway",    "c": [955, 635],  "r": [115, 55],  "f": 0.55, "a": 3.0, "p": 5.4, "ph": 0.30 },
+    { "n": "silver cloak L",    "t": "sway",    "c": [1090, 570], "r": [52, 105],  "f": 0.55, "a": 3.5, "p": 6.8, "ph": 0.66 },
+    { "n": "silver cloak R",    "t": "sway",    "c": [1282, 570], "r": [52, 105],  "f": 0.55, "a": 3.5, "p": 7.1, "ph": 0.08 },
+    { "n": "purple hair L",     "t": "sway",    "c": [1306, 470], "r": [28, 85],   "f": 0.6,  "a": 2.9, "p": 5.2, "ph": 0.44 },
+    { "n": "purple hair R",     "t": "sway",    "c": [1462, 465], "r": [24, 78],   "f": 0.6,  "a": 2.7, "p": 5.8, "ph": 0.91 },
+    { "n": "purple skirt",      "t": "sway",    "c": [1400, 638], "r": [90, 48],   "f": 0.55, "a": 2.4, "p": 6.0, "ph": 0.17 },
+    { "n": "fur cape L hem",    "t": "sway",    "c": [1482, 605], "r": [40, 70],   "f": 0.6,  "a": 2.9, "p": 6.6, "ph": 0.73 },
+    { "n": "fur cape R hem",    "t": "sway",    "c": [1692, 590], "r": [45, 92],   "f": 0.55, "a": 3.8, "p": 6.5, "ph": 0.39 },
+    { "n": "green hair L",      "t": "sway",    "c": [1716, 492], "r": [30, 100],  "f": 0.6,  "a": 3.2, "p": 4.9, "ph": 0.05 },
+    { "n": "green hair R",      "t": "sway",    "c": [1860, 505], "r": [20, 78],   "f": 0.6,  "a": 2.6, "p": 5.5, "ph": 0.58 },
+    { "n": "green skirt",       "t": "sway",    "c": [1800, 635], "r": [100, 45],  "f": 0.55, "a": 2.4, "p": 6.4, "ph": 0.84 },
+    { "n": "green hair bow",    "t": "sway",    "c": [1722, 342], "r": [16, 18],   "f": 0.6,  "a": 1.4, "p": 4.1, "ph": 0.26 },
+    { "n": "back blonde hair",  "t": "sway",    "c": [904, 285],  "r": [22, 55],   "f": 0.6,  "a": 1.9, "p": 5.7, "ph": 0.48 },
+    { "n": "back orange hair",  "t": "sway",    "c": [1658, 275], "r": [22, 50],   "f": 0.6,  "a": 1.9, "p": 5.3, "ph": 0.69 },
+
+    { "n": "blond chest",       "t": "breathe", "c": [780, 478],  "r": [70, 58],   "f": 0.6,  "a": 1.4, "p": 4.2, "ph": 0.10 },
+    { "n": "red girl chest",    "t": "breathe", "c": [962, 485],  "r": [62, 52],   "f": 0.6,  "a": 1.4, "p": 3.6, "ph": 0.62 },
+    { "n": "silver chest",      "t": "breathe", "c": [1175, 478], "r": [70, 58],   "f": 0.6,  "a": 1.4, "p": 4.7, "ph": 0.33 },
+    { "n": "purple chest",      "t": "breathe", "c": [1395, 488], "r": [58, 52],   "f": 0.6,  "a": 1.3, "p": 3.9, "ph": 0.86 },
+    { "n": "blond 2 chest",     "t": "breathe", "c": [1592, 468], "r": [72, 58],   "f": 0.6,  "a": 1.4, "p": 4.4, "ph": 0.51 },
+    { "n": "green chest",       "t": "breathe", "c": [1800, 470], "r": [62, 52],   "f": 0.6,  "a": 1.3, "p": 3.4, "ph": 0.24 },
+
+    { "n": "poring",            "t": "bounce",  "c": [1943, 423], "r": [50, 42],   "f": 0.4,  "a": 3.8, "p": 3.8, "ph": 0.00 }
+  ],
+
+  "title": {
+    "box": [150, 90, 610, 480],
+    "mask": "title-mask.png",
+    "float": "title block",
+    "glints": [[236, 214], [332, 262], [398, 254], [452, 250], [506, 244], [292, 318], [382, 330], [452, 330], [541, 326], [206, 120], [312, 116], [490, 118]],
+    "sparkles": [[66, 265], [212, 372], [482, 212], [526, 232], [120, 205], [600, 262], [565, 440], [140, 470], [335, 178], [250, 470], [420, 172], [605, 360]]
+  },
+
+  "rays": [
+    { "x": 1150, "y": -30, "w": 95, "l": 560, "rot": 18, "p": 7.6 },
+    { "x": 1232, "y": -30, "w": 60, "l": 500, "rot": 9,  "p": 9.3 },
+    { "x": 1075, "y": -30, "w": 70, "l": 440, "rot": 27, "p": 8.4 }
+  ],
+
+  "mirror": { "box": [1712, 38, 1882, 445], "glow": [1798, 230, 130, 250] },
+
+  "twinkles": [[592, 78], [648, 128], [690, 182], [622, 215], [1930, 255], [1972, 282], [1952, 322], [1952, 108], [1990, 92], [1745, 32], [1882, 70]],
+
+  "poring": {
+    "region": "poring",
+    "eyes": [[1915.5, 428.5], [1946, 428]],
+    "eye": [15, 15],
+    "lid": "#f8bfc3",
+    "line": "#7a3b42"
+  },
+
+  "particles": { "motes": 34, "petals": 7, "petal": "#f6a6d0", "mote": "#ffe9b8" }
+}

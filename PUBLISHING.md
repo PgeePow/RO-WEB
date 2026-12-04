@@ -106,6 +106,25 @@ under the summary) and `poster` (a still shown while it loads). See
 (bubble gum, scroll boxes), list them under `extras` (id, name, amount) with an optional
 `extras_title` and `extras_intro`. See `content/cash-shop/opulence-combo-set.yml`.
 
+Any page can show a banner under its title: `banner` (an image). For a moving banner,
+add `banner_video` (a short muted .mp4 that loops; `banner` becomes its still while it
+loads).
+
+For a softly animated banner that keeps the picture exactly as drawn, add `banner_scene`
+(a `scene.json` saying where hair and cloth sway, where the title shines, where the
+sparkles go) and optionally `banner_small` (a 1200 px copy for phones). The picture itself
+is the fallback for visitors who turn animations off. See `content/features/dress-room.yml`
+and `docs/assets/features/dress-room-banner/`; the plan and the performance numbers are in
+`planning/dress-room-banner-animation.md`.
+
+- **Feel of every animated banner** (speed, strength, particles, which effects run):
+  the `CONFIG` block at the top of `docs/javascripts/vk-anim-banner.js`.
+- **One banner only**: add `data-speed`, `data-intensity` or `data-particles` to its
+  `<div class="vk-anim-banner">` (for example `data-intensity="0.7"`), or
+  `data-animate="false"` to keep it still.
+- **Where things move**: the banner's `scene.json` (pixel positions in the original picture).
+- **Title mask**: after changing the picture, run `python tools/banner_assets.py`.
+
 ### Change an existing generated page
 
 Edit its YAML file and run `build` again. Do **not** edit the generated `.md`.
