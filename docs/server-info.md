@@ -53,29 +53,42 @@
 
 Below is a list of available in-game commands on **ValkariaRO** and what they do:
 
-| Command            | Description                                                                 |
-|--------------------|-----------------------------------------------------------------------------|
-| `@commands`        | Displays a list of all available commands.                                  |
-| `@mi` or `@mobinfo`| Shows detailed information about a monster (HP, drops, etc.).               |
-| `@ii` or `@iteminfo`| Shows detailed information about an item.                                  |
-| `@whodrops`        | Lists monsters that drop a specified item.                                  |
-| `@autotrade`       | Enables vending or buying while offline.                                    |
-| `@rates`           | Displays the server's current EXP, drop, and job rate settings.             |
-| `@uptime`          | Shows how long the server has been online without restarting.               |
-| `@exp`             | Displays how much EXP you need to reach the next base and job level.        |
-| `@servertime`      | Displays the current server time.                                            |
-| `@hominfo`         | Displays information about your Homunculus (level, stats, intimacy, etc.).  |
-| `@autoloot`        | Automatically loots all dropped items from monsters.                        |
-| `@nolootid`   | Sets specific item not to be looted if @autoloot is active |
-| `@alootid`         | Sets specific item IDs to auto-loot.                                        |
-| `@alootid2` | Advance option for @alootid |
-| `@autoloottype`    | Sets auto-loot behavior by item type (e.g. equipment, consumables).         |
-| `@ltp` | Show last teleport location in minimap |
-| `@request`         | Sends a support request to GMs or staff online.                             |
-| `@noks`            | Prevents kill-stealing by locking monsters you hit first.                   |
-| `@whereis`         | Shows maps where a specific monster can be found.                           |
-| `@showexp`         | Displays the amount of EXP you gained after killing a monster.              |
-| `@searchstore` or `@ss` | Searches for a specific item being sold in player vending shops. Check [Vendor](vendor.md) for more info.      |
+=== "ℹ️ Information (12)"
+
+    | Command            | Description                                                                 |
+    |--------------------|-----------------------------------------------------------------------------|
+    | `@commands`        | Displays a list of all available commands.                                  |
+    | `@mi` or `@mobinfo`| Shows detailed information about a monster (HP, drops, etc.).               |
+    | `@ii` or `@iteminfo`| Shows detailed information about an item.                                  |
+    | `@whodrops`        | Lists monsters that drop a specified item.                                  |
+    | `@rates`           | Displays the server's current EXP, drop, and job rate settings.             |
+    | `@uptime`          | Shows how long the server has been online without restarting.               |
+    | `@exp`             | Displays how much EXP you need to reach the next base and job level.        |
+    | `@servertime`      | Displays the current server time.                                            |
+    | `@hominfo`         | Displays information about your Homunculus (level, stats, intimacy, etc.).  |
+    | `@ltp` | Show last teleport location in minimap |
+    | `@whereis`         | Shows maps where a specific monster can be found.                           |
+    | `@showexp`         | Displays the amount of EXP you gained after killing a monster.              |
+
+=== "🎒 Auto-loot (5)"
+
+    | Command            | Description                                                                 |
+    |--------------------|-----------------------------------------------------------------------------|
+    | `@autoloot`        | Automatically loots all dropped items from monsters.                        |
+    | `@nolootid`   | Sets specific item not to be looted if @autoloot is active |
+    | `@alootid`         | Sets specific item IDs to auto-loot.                                        |
+    | `@alootid2` | Advance option for @alootid |
+    | `@autoloottype`    | Sets auto-loot behavior by item type (e.g. equipment, consumables).         |
+
+=== "🛠️ Other (4)"
+
+    | Command            | Description                                                                 |
+    |--------------------|-----------------------------------------------------------------------------|
+    | `@autotrade`       | Enables vending or buying while offline.                                    |
+    | `@request`         | Sends a support request to GMs or staff online.                             |
+    | `@noks`            | Prevents kill-stealing by locking monsters you hit first.                   |
+    | `@searchstore` or `@ss` | Searches for a specific item being sold in player vending shops. Check [Vendor](vendor.md) for more info.      |
+
 
 > 💡 Tip: Use these commands in-game by typing them in the chat window.
 

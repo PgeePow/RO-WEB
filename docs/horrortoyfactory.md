@@ -132,48 +132,53 @@ Gather your party, prepare your consumables, and get ready.
 
 ## 🚫 Restrictions
 
-## Forbidden Skills
-| Skill |
-|-------|
-| Teleport |
-| Ice Wall |
-| Hocus |
-| Redemptio |
-| Snatch |
-| Warp Portal |
-| Steal |
-| Gangster Paradise |
-| Basilica |
-| Moonlit |
-| Tarot Card of Fate |
-| Shadow Jump |
-| Pang Voice |
-| Wink |
-| Ankle Snare |
-| Gravitation Field |
-| Bioexplosion |
-| H.R.F |
-| Eska |
-| Eswoo |
-| Eske |
-| Kaizel |
-| Gospel |
-| Feeling |
-| Hatred |
-| Conforts |
-| Whistle |
-| Heats |
+## Forbidden Skills and Equipment
 
-## Restricted Equipment
-| Equipment / Card |
-|------------------|
-| MVP Cards (All) |
-| Deviling Card |
-| Angeling Card |
-| Ghostring Card |
-| Coma Items (Ledger of Death, etc.) |
-| Hylozoist Card |
-| Antonio Card |
-| Wanderer Card |
-| Ring of Flame Lord |
-| Ring of Resonance |
+=== "🚫 Forbidden Skills (28)"
+
+    | Skill |
+    |-------|
+    | Teleport |
+    | Ice Wall |
+    | Hocus |
+    | Redemptio |
+    | Snatch |
+    | Warp Portal |
+    | Steal |
+    | Gangster Paradise |
+    | Basilica |
+    | Moonlit |
+    | Tarot Card of Fate |
+    | Shadow Jump |
+    | Pang Voice |
+    | Wink |
+    | Ankle Snare |
+    | Gravitation Field |
+    | Bioexplosion |
+    | H.R.F |
+    | Eska |
+    | Eswoo |
+    | Eske |
+    | Kaizel |
+    | Gospel |
+    | Feeling |
+    | Hatred |
+    | Conforts |
+    | Whistle |
+    | Heats |
+
+=== "🛡️ Restricted Equipment (10)"
+
+    | Equipment / Card |
+    |------------------|
+    | MVP Cards (All) |
+    | Deviling Card |
+    | Angeling Card |
+    | Ghostring Card |
+    | Coma Items (Ledger of Death, etc.) |
+    | Hylozoist Card |
+    | Antonio Card |
+    | Wanderer Card |
+    | Ring of Flame Lord |
+    | Ring of Resonance |
+
