@@ -1,8 +1,3 @@
-
-!!! note 
-    The page still under contruction, all new details will be added in fuuture
-
-
 Here’s a quick note on **Headgear Quests** in our server:  
 
 ### **Title Headgear Quest System**  
@@ -22,7 +17,7 @@ Here’s a quick note on **Headgear Quests** in our server:
     -  Instance Completion – Finish dungeons or boss fights. (Coming Soon)  
 
 3. **Rewards:**  
-    -  Unique **Headgear** with a official **stats**.  
+    -  Unique **Headgear** with official **stats**.  
 
 ### **Available Quest:**  
 Headgears are grouped by where they're worn. Pick a tab to see them.

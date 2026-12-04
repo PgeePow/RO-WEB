@@ -1,9 +1,6 @@
-!!! Attention 
-    This features is still under development. Will be released soon
-
 # 🛍️ Mystery Market Guide
 
-Welcome to the **Mystery Market** a special shop that refreshes daily with **unique offers** for every player!  
+Welcome to the **Mystery Market**, a special shop that refreshes daily with **unique offers** for every player!  
 This system brings variety, excitement, and a chance to preview costumes and equipment before you buy them.
 
 
@@ -12,16 +9,16 @@ This system brings variety, excitement, and a chance to preview costumes and equ
 ---
 ## ✨ Where To Find
 
-Talk to Mystery Market NPC located at `/navi prontera 166/177`
+Talk to the Mystery Market NPC at `/navi prontera 166/177`
 
-![alt text](assets/image.png)
+![Mystery Market NPC](assets/image.png)
 
 ## ✨ How It Works
 
 1. **Daily Refresh**  
     - Every day, the Mystery Market generates **4 random items** just for you.  
     - These offers are unique per player, so what you see may be different from your friends.
-    - Once our Egg Scroll offer ended, all item will be added into the **Mystery Market**
+    - When an Egg Scroll offer ends, all its items are added to the **Mystery Market**.
 
 2. **Items Available**  
     - Only **Costumes** will appear.  
@@ -34,8 +31,8 @@ Talk to Mystery Market NPC located at `/navi prontera 166/177`
      - Your appearance will return to normal after closing the preview.
 
 4. **Purchasing Items**  
-    - Spend your **Cash Points** to claim items.  
-    - Unlimited Purchase
+    - Spend your **Cash Points** to buy items.  
+    - There's no limit on how many you can buy.
     - Once purchased, the item goes directly into your inventory.
 
 5. **Daily Reset**  
