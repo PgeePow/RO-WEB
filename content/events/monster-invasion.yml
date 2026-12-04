@@ -40,8 +40,5 @@ rules:
   - Make sure you are not overweight when the reward is given.
   - GMs will not compensate missed rewards.
 
-verify:
-  - The announcement does not list the reward items.
-
 related:
   - { title: King of Emperium, page: koe.md }

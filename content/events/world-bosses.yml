@@ -114,9 +114,6 @@ rules:
   - "Thanatos: one reward per IP address."
   - "Marionette Maestra: one character per IP address or device inside the world boss map."
 
-verify:
-  - "World Boss 3, the source of Spirit of Union, doesn't have its own section yet."
-
 related:
   - { title: Monster Invasion, page: events/monster-invasion.md }
   - { title: King of Emperium, page: koe.md }

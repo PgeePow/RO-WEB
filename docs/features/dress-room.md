@@ -13,7 +13,6 @@ last_verified: 2026-12-04
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 <div class="vk-anim-banner" data-scene="../../assets/features/dress-room-banner/scene.json"><img class="vk-anim-banner__img off-glb" src="../../assets/features/dress-room-banner/banner.webp" srcset="../../assets/features/dress-room-banner/banner-1200.webp 1200w, ../../assets/features/dress-room-banner/banner.webp 2000w" sizes="(max-width: 76.25em) 100vw, 1220px" width="2000" height="667" alt="Dress Room (3rd Job Costume) banner" decoding="async" fetchpriority="high"></div>
@@ -86,11 +85,6 @@ Prontera. Look for the "3rd Job Costume" chat bubble.
 
 !!! tip "Changing back is free"
     **Restore Original Appearance** puts your normal look back at no cost.
-
-!!! verify "Needs confirmation"
-    - The NPC's message says Job Level 70, but the script checks for Job Level 50.
-    - The 13 June 2026 patch notes list the 3rd Job Sprites as a 22-day rental, but the current script has no time limit.
-    - Whether Super Novice, Star Gladiator and Soul Linker can use the Dress Room. They aren't named in the script, so they are left out of the table.
 
 <div class="vk-related" markdown>
 

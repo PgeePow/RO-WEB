@@ -13,7 +13,6 @@ last_verified: 2026-12-02
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 A stone older than any kingdom carries Utan symbols, the signs of the Wise King and a Rekenber seal. Follow its story through Umbala, Hugel, Midgard Camp and Manuk to unlock a **permanent teleport to Kamidal Tunnel**, the way into the Scaraba Dungeon.
@@ -72,9 +71,6 @@ The rest is yours to discover.
     - One trial is timed and must be done **on foot**. Being mounted fails it.
     - Make sure you have inventory space before you return to Elian at the end.
     - Once you finish, Elian can send you to **Kamidal Tunnel** at any time, with no ring or requirements. The teleport is for that character only.
-
-!!! verify "Needs confirmation"
-    - Some in-game dialogue gives coordinates that differ from where the NPCs actually stand, and one in-game note shows a code in a different order from the one the puzzle expects. Players following the dialogue may get stuck until the script is fixed.
 
 <div class="vk-related" markdown>
 

@@ -112,11 +112,6 @@ faq:
   - q: Can I buy Poring Coins in the private yard?
     a: Yes. The VRC Poring Coin shop in the private yard sells them for 20,000 Zeny each.
 
-verify:
-  - "The in-game VRC Guide says all 7 players must be in the **same** guild, but the script only checks that each player is in a Level 1 guild."
-  - "The in-game VRC Guide says the battle starts after 7 minutes, but the script uses a 10-minute preparation."
-  - "The arena's own rules are not covered by the scripts. The in-game guide refers players to Discord."
-
 related:
   - { title: King of Emperium, page: koe.md }
   - { title: Patch v4.2, page: changelog/27nov26-change-log.md, why: VRC Job Master changes }

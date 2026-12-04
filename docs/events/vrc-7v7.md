@@ -13,7 +13,6 @@ last_verified: 2026-12-02
 <div class="vk-badges">
   <span class="vk-badge vk-badge--live">Live</span>
   <span class="vk-badge vk-badge--custom">Custom system</span>
-  <span class="vk-badge vk-badge--verify">Has unconfirmed details</span>
 </div>
 
 The **Valkaria Ragnarok Championship (VRC) 7v7** is a party-versus-party arena. You build a dedicated VRC character in a private yard, form a party of seven, and fight another party of seven with gear bought inside the arena. The current arena is a **practice map**.
@@ -152,11 +151,6 @@ The VRC Emperium Officer in the private yard gives 1 Emperium per claim, up to 2
 
 **Can I buy Poring Coins in the private yard?**
 Yes. The VRC Poring Coin shop in the private yard sells them for 20,000 Zeny each.
-
-!!! verify "Needs confirmation"
-    - The in-game VRC Guide says all 7 players must be in the **same** guild, but the script only checks that each player is in a Level 1 guild.
-    - The in-game VRC Guide says the battle starts after 7 minutes, but the script uses a 10-minute preparation.
-    - The arena's own rules are not covered by the scripts. The in-game guide refers players to Discord.
 
 <div class="vk-related" markdown>
 
