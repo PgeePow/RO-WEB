@@ -32,11 +32,9 @@
 + Instant Cast : 150 Dex
 + Multi Client : NO
 + Party Share Range : Within Screen
-+ Minimum Skill Delay : TBC
-+ Minimum Usable Item Delay : TBC
 + International Server
 + Server Language : English
-+ Server Time : CET +8
++ Server Time : GMT+8
 
 ## **Server Features**
 

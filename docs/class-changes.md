@@ -47,7 +47,7 @@ This page covers the custom class changes made in ValkariaRO. These adjustments 
 |---|---|---|
 | Enchant Poison | Official Behaviour | Duration increased from 165 seconds to 300 seconds |
 | Poison React | Official Behaviour | Duration increased from 65 seconds to 300 seconds |
-| Venom Splasher | Official Behaviour | Removed Red Gemstone requirement. Cooldown at Level 10 reduced to 3 seconds |
+| Venom Splasher | Official Behaviour | Removed Red Gemstone requirement. Cooldown at Level 10 reduced to 3 seconds. Damage increased from 1000% to 1500% ATK at Level 10, plus 20% per learned Poison React level (up to 1700%) |
 | Sonic Blow | Official Behaviour | Slightly reduced after-cast walk/action delay. Skill duration reduced by 50% |
 | Enchant Deadly Poison | Official Behaviour | Duration increased from 1 minute to 3 minutes |
 
