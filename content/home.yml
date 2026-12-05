@@ -58,7 +58,7 @@ discord: https://discord.gg/5sdvj8sPYg
 # addresses open in a new tab. Up to 8 fit neatly (4 per row on desktop).
 quick_links:
   - { label: Register, icon: "📝", link: "https://valkariaro.com/?module=account&action=create" }
-  - { label: Download, icon: "🚀", link: "https://valkariaro.com/?module=pages&action=download" }
+  - { label: Direct Download, icon: "⬇️", link: download.md }
   - { label: Discord, icon: "👾", link: "https://discord.gg/5sdvj8sPYg" }
   - { label: Marketplace, icon: "🛒", link: "https://valkariaro.com/?module=midgardmarket" }
   - { label: Rules, icon: "📖", link: rules.md }
