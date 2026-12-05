@@ -1,12 +1,13 @@
-# Source: server scripts valkaria/worldboss1.txt and worldboss2.txt, read 2 Dec 2026.
+# Source: server scripts valkaria/worldboss1.txt, worldboss2.txt and worldboss3.txt, read 6 Dec 2026.
 type: event
 title: World Bosses
 icon: "🐉"
-description: Thanatos Pendulum Maxima and Marionette Maestra, ValkariaRO's GM-summoned world bosses, their rewards and the Spirit exchange at Juliet in Prontera.
+description: Thanatos Pendulum Maxima, Marionette Maestra and PGEE the Ancient Geode, ValkariaRO's GM-summoned world bosses, their rewards and the Spirit exchange at Juliet in Prontera.
 section: events
 status: live
 custom: true
-last_verified: 2026-12-02
+last_verified: 2026-12-06
+banner: assets/events/world-bosses/ancient-geode.webp
 
 summary: >
   World bosses are an event: the admin turns them on and the start is announced to the whole server. Defeating one
@@ -37,6 +38,16 @@ how: |
   - **Who gets it:** players **inside prt_q** when she falls, except players who are vending, have a chat room open, or have been idle for more than 2 minutes.
   - Teleporter NPC (during the event): **World Boss Maestra Cha** in Prontera (173, 179). Only **one character per IP address or device** may be inside the world boss map.
   - Talk to **GM Cha** (prt_q 141, 181) for the story.
+
+  ### PGEE, the Ancient Geode
+
+  The earth trembles and a seal shatters deep underground: PGEE, the Ancient Geode, has awakened. Shatter it before the cavern collapses.
+
+  - **Map:** 1@pump. The boss appears at (87, 73) and shows in game as **PGGE Ancient Geode**.
+  - **Monster:** based on Lockstep: level 131, Demon race, Neutral 2 element, Medium size.
+  - **Reward:** 1 **Spirit of Union** (7241), account bound.
+  - **Who gets it:** every online player, not only those at the fight, **except** players who are vending, have a chat room (pub) open, or have been idle for more than 2 minutes.
+  - Teleporter NPC (during the event): **World Boss PGEE** in Prontera (123, 198).
 
   ### Juliet: Spirit exchange
 
@@ -87,7 +98,7 @@ how: |
 
   === "Spirit of Union (7241)"
 
-      From **World Boss 3**.
+      From **PGEE, the Ancient Geode**.
 
       | Reward | Amount |
       |---|---|
@@ -110,7 +121,7 @@ how: |
   If you carry more than one kind of Spirit, Juliet takes them in this order: Peace, then Determination, then Union.
 
 rules:
-  - "Stay active. Vending, an open chat room, or idling (1 minute for Thanatos, 2 minutes for Maestra) means no reward."
+  - "Stay active. Vending, an open chat room, or idling (1 minute for Thanatos, 2 minutes for Maestra and PGEE) means no reward."
   - "Thanatos: one reward per IP address."
   - "Marionette Maestra: one character per IP address or device inside the world boss map."
 
