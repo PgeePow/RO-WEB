@@ -15,7 +15,7 @@ We believe in being transparent and community-driven. This roadmap highlights ou
 - 🛠️ **Ongoing Development**: We constantly improve gameplay quality, balance, and content.  
 - 🎉 **Monthly Scroll Eggs**: Every month brings a new scroll with fun cosmetics.  
 - 🧩 **Feature Drops**: Gacha systems, ranking mechanics, PvP content, and major city releases.  
-- 🏆 **MVP Slayer Rankings**: Compete and be recognized monthly!  
+- 🏆 **MVP Slayer Rankings**: Compete and be recognized monthly! See the [November 2026 winners](news/mvp-hunter-rankings-november-2026.md).  
 - ⚔️ **War of Emperium (WoE)**: Epic guild battles are coming — plan and prepare!
 
 We hope this roadmap helps you plan your journey, form your goals, and grow alongside ValkariaRO’s world.

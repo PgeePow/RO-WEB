@@ -13,6 +13,14 @@ last_verified: null
 Announcements, events and updates from the ValkariaRO team, newest first. For live updates, join our [Discord](https://discord.gg/5sdvj8sPYg).
 
 <div class="vk-news-list">
+<a class="vk-news" href="mvp-hunter-rankings-november-2026/" id="2026-12-05-mvp-hunter-rankings-november-2026"><img class="vk-news__img off-glb" src="../assets/news/mvp-hunter-rankings-november-2026.webp" alt="" loading="lazy">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>Discord · 5 Dec 2026</span></div>
+<h3>MVP Hunter Rankings: November 2026</h3>
+<p>Congratulations to Mustapha and My LordKnight, our top 2 MVP hunters for November! Each receives an exclusive special costume (expires 30 days after it is received).</p>
+<span class="vk-more">Read the announcement →</span>
+</div>
+</a>
 <a class="vk-news" href="december-2026/" id="2026-12-03-december-2026"><img class="vk-news__img off-glb" src="../assets/news/december-2026.webp" alt="" loading="lazy">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>3 Dec 2026</span></div>

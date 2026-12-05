@@ -37,11 +37,11 @@ hide:
 <p>Four activities all December. Earn Xmas Coupons and trade them with the Cookieman.</p>
 <span class="vk-more">Event guide →</span>
 </a>
+<a class="vk-tile vk-tile--pic" href="news/mvp-hunter-rankings-november-2026/" style="background-image:url('assets/news/mvp-hunter-rankings-november-2026.webp')">
+<div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>MVP Hunter Rankings: November 2026</h3></div>
+</a>
 <a class="vk-tile vk-tile--pic" href="news/december-2026/" style="background-image:url('assets/news/december-2026.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--news">News</span><h3>December: A Month to Remember</h3></div>
-</a>
-<a class="vk-tile vk-tile--pic" href="events/monster-invasion/" style="background-image:url('assets/events/monster-invasion/poster.webp')">
-<div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>Monster Invasion</h3></div>
 </a>
 <a class="vk-tile vk-tile--previous" href="cash-shop/purrfect-neko/">
 <img class="off-glb" src="assets/cash-shop/purrfect-neko/showcase.webp" alt="Purrfect Neko Scroll Set preview" loading="lazy">
@@ -58,6 +58,14 @@ hide:
 </div>
 <div class="vk-home__head"><h2>Latest news</h2><a href="news/">All news →</a></div>
 <div class="vk-news-grid">
+<a class="vk-news" href="events/monster-invasion/" id="2026-12-02-monster-invasion">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--event">Event</span><span>Discord · 2 Dec 2026</span></div>
+<h3>Monster Invasion</h3>
+<p>Every Saturday and Sunday at 11:00 PM, monsters invade a random town. Clear every wave within 2 hours 30 minutes to earn rewards.</p>
+<span class="vk-more">Event guide →</span>
+</div>
+</a>
 <a class="vk-news" href="instances/izlude-dungeon-access/" id="2026-12-02-izlude-dungeon-access">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--guide">Guide</span><span>Discord · 2 Dec 2026</span></div>
@@ -72,14 +80,6 @@ hide:
 <h3>Christmas 2026 has begun</h3>
 <p>Runaway Cookies, Santa's Poring Parade, The Grinch and Christmas Undercover run all December. Trade your Xmas Coupons with the Cookieman.</p>
 <span class="vk-more">Christmas guide →</span>
-</div>
-</a>
-<a class="vk-news" href="changelog/27nov26-change-log/" id="2026-11-27-patch-v4-2">
-<div class="vk-news__body">
-<div class="vk-news__meta"><span class="vk-pill vk-pill--patch">Patch</span><span>27 Nov 2026</span></div>
-<h3>Patch v4.2 is live</h3>
-<p>The Scaraba Dungeon is officially released, along with the new Duel System and the Opulence Combo Set.</p>
-<span class="vk-more">Read the patch notes →</span>
 </div>
 </a>
 </div>
