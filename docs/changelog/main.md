@@ -20,6 +20,18 @@ We are committed to:
 > *Content listed here is subject to change.*
 
 
+### 🔧 Dev Blog: December 2026
+**Published:** 6 December 2026
+**Status:** Updated as work lands
+
+How we see the server today, our plan to bring players together again, and everything we've changed so far:
+wiki fixes, the reworked weekend boost, job-change reward fixes and more.
+
+👉 [Read the Dev Blog](./dec26-dev-blog.md)
+
+---
+
+
 ### 📢 ValkariaRO Patch v4.2 
 **Release Date:** 27 November 2026
 **Status:** Live
@@ -46,6 +58,7 @@ We are committed to:
 
 ### 2026
 
+#### 🔧 [6-Dec-26 Dev Blog](./dec26-dev-blog.md)
 #### 🔧[27-Nov-26 Change Logs](./27nov26-change-log.md)
 #### 🔧[5-Nov-26 Change Logs](./05nov26-change-log.md)
 #### 🔧[2-Oct-26 Change Logs](./02oct26-change-log.md)
