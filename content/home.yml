@@ -50,6 +50,20 @@ event:
   link: events/christmas-2026.md
   theme: festive   # festive (red) or plain (navy)
 
+# Dev blog: a full-width tile under the others, with a short preview.
+# Delete this block to hide it. Up to 4 points.
+devblog:
+  label: Dev Blog · December 2026
+  title: Where we are, and where we're going
+  text: An honest look at the server today, what we believe makes players stay, and our plan to make ValkariaRO a server worth playing together.
+  points:
+    - Why the server is quieter than a year ago
+    - Our five-step plan to bring players together
+    - How we're approaching balance changes
+    - What's already done and what's coming next
+  link: changelog/dec26-dev-blog.md
+  link_text: Read the dev blog
+
 start:
   link: getting-started.md
 discord: https://discord.gg/5sdvj8sPYg

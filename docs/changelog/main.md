@@ -21,11 +21,10 @@ We are committed to:
 
 
 ### 🔧 Dev Blog: December 2026
-**Published:** 6 December 2026
+**Published:** 10 December 2026
 **Status:** Updated as work lands
 
-How we see the server today, our plan to bring players together again, and everything we've changed so far:
-wiki fixes, the reworked weekend boost, job-change reward fixes and more.
+How we see the server today, what we believe, and our plan to make ValkariaRO a server worth playing together.
 
 👉 [Read the Dev Blog](./dec26-dev-blog.md)
 
@@ -58,7 +57,7 @@ wiki fixes, the reworked weekend boost, job-change reward fixes and more.
 
 ### 2026
 
-#### 🔧 [6-Dec-26 Dev Blog](./dec26-dev-blog.md)
+#### 🔧 [10-Dec-26 Dev Blog](./dec26-dev-blog.md)
 #### 🔧[27-Nov-26 Change Logs](./27nov26-change-log.md)
 #### 🔧[5-Nov-26 Change Logs](./05nov26-change-log.md)
 #### 🔧[2-Oct-26 Change Logs](./02oct26-change-log.md)

@@ -62,6 +62,20 @@
 <div><span class="vk-kicker">Community</span><h3>👾 Join Discord</h3><p>News, events and support from the team.</p></div>
 <span class="vk-tile__button">Open Discord →</span>
 </a>
+{%- if page.devblog %}
+{%- set d = page.devblog %}
+<a class="vk-tile vk-tile--devblog" href="{{ link(d.link) }}">
+<div class="vk-devblog__text">
+<span class="vk-pill vk-pill--devblog">{{ d.label or "Dev Blog" }}</span>
+<h3>{{ d.title }}</h3>
+<p>{{ d.text }}</p>
+{%- if d.points %}
+<ul>{% for pt in d.points[:4] %}<li>{{ pt }}</li>{% endfor %}</ul>
+{%- endif %}
+</div>
+<span class="vk-tile__button vk-devblog__button">{{ d.link_text or "Read the dev blog" }} →</span>
+</a>
+{%- endif %}
 </div>
 {%- if rest %}
 <div class="vk-home__head"><h2>Latest news</h2><a href="{{ link('news/index.md') }}">All news →</a></div>

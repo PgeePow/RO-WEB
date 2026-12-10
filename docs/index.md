@@ -55,6 +55,15 @@ hide:
 <div><span class="vk-kicker">Community</span><h3>👾 Join Discord</h3><p>News, events and support from the team.</p></div>
 <span class="vk-tile__button">Open Discord →</span>
 </a>
+<a class="vk-tile vk-tile--devblog" href="changelog/dec26-dev-blog/">
+<div class="vk-devblog__text">
+<span class="vk-pill vk-pill--devblog">Dev Blog · December 2026</span>
+<h3>Where we are, and where we're going</h3>
+<p>An honest look at the server today, what we believe makes players stay, and our plan to make ValkariaRO a server worth playing together.</p>
+<ul><li>Why the server is quieter than a year ago</li><li>Our five-step plan to bring players together</li><li>How we're approaching balance changes</li><li>What's already done and what's coming next</li></ul>
+</div>
+<span class="vk-tile__button vk-devblog__button">Read the dev blog →</span>
+</a>
 </div>
 <div class="vk-home__head"><h2>Latest news</h2><a href="news/">All news →</a></div>
 <div class="vk-news-grid">
