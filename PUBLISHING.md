@@ -90,6 +90,8 @@ python tools/wiki.py build content/home.yml
 - `previous`: move the old `featured` release here when a new one arrives.
 - `patch`: version, date, 3 highlights and the patch notes page.
 - `event`: the running event. Delete the block when no event is on.
+- `devblog`: a full-width dev blog tile with a preview (label, title, text, up to 4
+  `points`, link). Delete the block to hide it.
 - `quick_links`: the buttons at the bottom (label, emoji, link). Wiki pages end in
   `.md`; full web addresses open in a new tab and show ↗. Up to 8 fit neatly.
 
