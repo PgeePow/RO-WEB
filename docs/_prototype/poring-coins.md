@@ -16,7 +16,7 @@ Poring Coins are a server currency that drops from monsters and MVPs. Spend them
 
 <div class="vk-glance" markdown>
 <div><span>Item</span>Poring Coin <small class="vk-num">#7539</small></div>
-<div><span>Normal drop</span><span class="vk-num">1%</span></div>
+<div><span>Normal drop</span><span class="vk-num">3%</span></div>
 <div><span>MVP reward</span><span class="vk-num">5–10 coins</span></div>
 <div><span>Tradeable</span>Yes</div>
 <div><span>Spend at</span>Poring Coin Trader</div>
@@ -48,14 +48,14 @@ Prontera Main Office
 
 | Monster type | Drop chance | Coins | Notes |
 |---|---|---|---|
-| Normal monster | <span class="vk-num">1%</span> | 1 | Standard chance |
-| Reduced monster | <span class="vk-num">0.5%</span> | 1 | Lowered to stop easy farming |
+| Normal monster | <span class="vk-num">3%</span> | 1 | Standard chance |
+| Reduced monster | <span class="vk-num">1.5%</span> | 1 | Lowered to stop easy farming |
 | Excluded monster | <span class="vk-num">0%</span> | — | Never drops a coin |
 | MVP | <span class="vk-num">100%</span> | 5–10 | Given to the MVP killer and announced server-wide |
 
 Excluded monsters never drop a Poring Coin, regardless of event bonuses or drop modifiers.
 
-??? info "Reduced drop monsters (0.5%)"
+??? info "Reduced drop monsters (1.5%)"
 
     | Monster | ID |
     |---|---|
@@ -65,25 +65,23 @@ Excluded monsters never drop a Poring Coin, regardless of event bonuses or drop 
     | Thief Bug Male | 1054 |
     | Marin | 1242 |
     | Familiar | 1005 |
+    | Poporing | 1031 |
 
 ??? info "Excluded monsters (no drop)"
 
     | Monster | ID | Monster | ID |
     |---|---|---|---|
-    | Poring | 1002 | Shining Plant | 1083 |
-    | Drops | 1015 | Black Mushroom | 1084 |
-    | Hydra | 1068 | Red Mushroom | 1085 |
-    | Ant Egg | 1097 | Thief Bug | 1051 |
+    | Poring | 1002 | White Plant | 1082 |
+    | Zombie | 1015 | Shining Plant | 1083 |
+    | Hydra | 1068 | Black Mushroom | 1084 |
+    | Ant Egg | 1097 | Red Mushroom | 1085 |
     | Meta Ant Egg | 1236 | Tarou | 1175 |
     | Cramp | 1209 | Plankton | 1161 |
     | Les | 1881 | Sohee | 1770 |
     | Wood Goblin | 1880 | Blue Plant | 1079 |
     | Thief Bug Egg | 1048 | Green Plant | 1080 |
     | Peco Peco Egg | 1232 | Yellow Plant | 1081 |
-    | White Plant | 1082 | | |
-
-!!! verify "Needs confirmation"
-    **Thief Bug (1051)** appears in both the reduced list and the excluded list. The script decides which one applies. This note stays until it is checked.
+    | Drops | 1113 | | |
 
 ## Coin Trader shop
 

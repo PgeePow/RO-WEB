@@ -7,24 +7,25 @@ This system provides balanced rewards for active players while preventing abuse 
 ---
 
 ## 🎯 Normal Monster Drops
-- **Base Drop Chance:** `1%`
+- **Base Drop Chance:** `3%`
 - **Item ID:** `7539` (Poring Coin)
 
-Every time you defeat a monster, there is a 1% chance to obtain a **Poring Coin** — unless the monster is in the *Excluded* or *Reduced Drop* list.
+Every time you defeat a monster, there is a 3% chance to obtain a **Poring Coin** — unless the monster is in the *Excluded* or *Reduced Drop* list.
 
 ---
 
 ## ⚖️ Reduced Drop Rate Monsters
-Certain monsters have their Poring Coin drop chance reduced by **50%** (from 1% → 0.5%) to avoid easy farming.
+Certain monsters have their Poring Coin drop chance reduced by **50%** (from 3% → 1.5%) to avoid easy farming.
 
 | Monster Name        | Monster ID | Drop Rate |
 |----------------------|-------------|------------|
-| Orc Zombie           | 1153        | 0.5% |
-| Thief Bug            | 1051        | 0.5% |
-| Thief Bug Female     | 1053        | 0.5% |
-| Thief Bug Male       | 1054        | 0.5% |
-| Marin                | 1242        | 0.5% |
-| Familiar             | 1005        | 0.5% |
+| Orc Zombie           | 1153        | 1.5% |
+| Thief Bug            | 1051        | 1.5% |
+| Thief Bug Female     | 1053        | 1.5% |
+| Thief Bug Male       | 1054        | 1.5% |
+| Marin                | 1242        | 1.5% |
+| Familiar             | 1005        | 1.5% |
+| Poporing             | 1031        | 1.5% |
 
 ---
 
@@ -35,7 +36,8 @@ They are excluded because they are too common, easy to kill, or used in farming 
 | Monster Name      | Monster ID |
 |--------------------|-------------|
 | Poring             | 1002 |
-| Drops              | 1015 |
+| Zombie             | 1015 |
+| Drops              | 1113 |
 | Hydra              | 1068 |
 | Ant Egg            | 1097 |
 | Meta Ant Egg       | 1236 |
@@ -51,7 +53,6 @@ They are excluded because they are too common, easy to kill, or used in farming 
 | Shining Plant      | 1083 |
 | Black Mushroom     | 1084 |
 | Red Mushroom       | 1085 |
-| Thief Bug          | 1051 |
 | Tarou              | 1175 |
 | Plankton           | 1161 |
 | Sohee              | 1770 |
@@ -76,8 +77,8 @@ Defeating MVPs always rewards **Poring Coins** directly.
 
 | Monster Type     | Drop Chance | Coin Quantity | Notes |
 |------------------|-------------|----------------|--------|
-| Normal Monster   | 1%          | 1 Coin         | Standard chance |
-| Reduced Monster  | 0.5%        | 1 Coin         | Limited due to farming concerns |
+| Normal Monster   | 3%          | 1 Coin         | Standard chance |
+| Reduced Monster  | 1.5%        | 1 Coin         | Limited due to farming concerns |
 | Excluded Monster | 0%          | —              | No drop |
 | MVP Monster      | 100%        | 5–10 Coins     | Always announced server-wide |
 
