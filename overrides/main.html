@@ -4,6 +4,10 @@
 {% block extrahead %}
   {{ super() }}
   <link rel="apple-touch-icon" href="{{ 'assets/brand/icon-180.png' | url }}">
+  {#- Opt-in per page: front matter `robots: noindex, nofollow` keeps search engines out -#}
+  {% if page.meta and page.meta.robots %}
+  <meta name="robots" content="{{ page.meta.robots }}">
+  {% endif %}
 {% endblock %}
 
 {#- Browser-tab / search-engine title: drop the menu emoji ("🌌 Stat Disciplines" -> "Stat Disciplines") -#}

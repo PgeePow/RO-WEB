@@ -11,6 +11,7 @@ exclude_docs: |
 # Pages reached from links only (full news messages), not the menu
 not_in_nav: |
   /news/*.md
+  /internal/*.md
 
 theme:
   name: material
