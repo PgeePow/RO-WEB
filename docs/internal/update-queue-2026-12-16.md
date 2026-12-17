@@ -2,6 +2,8 @@
 title: "Update Queue: 16 Dec 2026 (Admin Only)"
 description: "Internal list of items in the upcoming server update, checked against the upload package."
 robots: noindex, nofollow
+search:
+  exclude: true
 ---
 
 # 🛠️ Update Queue: 16 December 2026
