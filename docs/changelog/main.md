@@ -20,24 +20,6 @@ We are committed to:
 > *Content listed here is subject to change.*
 
 
-### 🛠️ Coming at the Next Maintenance
-**Last updated:** 16 December 2026
-**Status:** Not live yet
-
-**Highlights:**
-- New Poring Coin Shop prices (buff scrolls, Token of Siegfried, potions, manuals)
-- Weekend Boost on Saturday and Sunday: +30% solo, +70% in a party of 3+
-- Hunting Missions reworked: open from Level 50, new Hunting Medal shop
-- One daily mini-event timetable and a new `@events` command
-- Fewer monsters per map (173% to 150%)
-- Job-change rewards and kill rewards no longer go missing
-- New `@settings` command that remembers your settings
-
-👉 [See everything that's coming](./dec26-next-maintenance.md)
-
----
-
-
 ### 🔧 Dev Blog: December 2026
 **Published:** 10 December 2026
 **Status:** Updated as work lands
