@@ -120,6 +120,7 @@ nav:
           - "🃏 Card Trader": card-trader.md
           - "👕 Costume Converter": costume-converter.md
           - 🎣 Fishing: features/fishing.md
+          - "🤝 Adventurer's Agency": features/adventurers-agency.md
       - Trading:
           - "💰 Vending & Buying Stores": vendor.md
           - "🛒 Marketplace": marketplace.md
