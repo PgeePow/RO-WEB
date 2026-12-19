@@ -45,6 +45,7 @@ Pick a group. Every feature is one click away from this page.
     - 🃏 [Card Trader](../card-trader.md)
     - 👕 [Costume Converter](../costume-converter.md)
     - 🎣 [Fishing](fishing.md)
+    - 🤝 [Adventurer's Agency](adventurers-agency.md)
 
 -   :material-storefront-outline:{ .lg } <span class="vk-card-title">Trading</span>
 
