@@ -1,10 +1,12 @@
 ---
 title: Endless Cellar
-description: "How to enter the Endless Cellar instance on ValkariaRO: requirements, entry fee, all 77 floors and their monsters, the floor 41 shortcut and the final rewards."
+description: "How to enter the Endless Cellar instance on ValkariaRO: requirements, entry fee, all 77 floors and their monsters, the floor 41 shortcut, the final boss fights and the rewards."
 ---
 
-<!-- Source: rathena npc/instances/EndlessCellar.txt, db/pre-re/instance_db.yml and the Captain Janssen
-     NPC in npc/instances/EndlessTower.txt. Monster names from mob_db. Checked 5 Dec 2026. -->
+<!-- Source: reworked npc/instances/EndlessCellar.txt ("integrity revision 2.0", test server, 18 Dec 2026),
+     live db/pre-re/instance_db.yml and the Captain Janssen NPC in npc/instances/EndlessTower.txt.
+     Monster names from mob_db. Owner asked to use the rework on 20 Dec 2026; it goes live with the next
+     maintenance. Checked 20 Dec 2026. -->
 
 # 🕳️ Endless Cellar
 
@@ -12,13 +14,17 @@ description: "How to enter the Endless Cellar instance on ValkariaRO: requiremen
 to the next one. Every few floors an MVP waits for you, and the last floor ends with a series of boss fights
 and a reward for everyone who makes it.
 
+!!! info "Coming with the next maintenance"
+    This page describes the **reworked Endless Cellar** that arrives with the next maintenance.
+    Until then, the current Cellar still has a **30-second cooldown** and **no level cap**.
+
 | | |
 |---|---|
-| **Level** | Base Level 90 or higher |
+| **Level** | Base Level 90 to 99 |
 | **Party** | You must be in a party. A party of 1 is fine. |
-| **Entry fee** | 100,000 zeny for each party member who is online |
+| **Entry fee** | 100,000 zeny for each party member who is online when the leader reserves |
 | **Time limit** | 2 hours |
-| **Cooldown** | 30 seconds |
+| **Cooldown** | 7 days per account. It starts when the leader reserves. |
 | **Floors** | 77 |
 
 ## How to get there
@@ -30,11 +36,19 @@ and a reward for everyone who makes it.
 
 ## Entering the Cellar
 
-- The **party leader** picks **Enter Endless Cellar**. Every party member who is online must meet the level
-  requirement, have 100,000 zeny and be off cooldown. The fee is then taken from each of them.
-- Other party members then pick **Return Endless Cellar** at the stone to go in.
-- The party leader can pick **Destroy Endless Cellar** to close the instance.
-- Picking **Nevermind** at the stone takes you back to Alberta.
+- The **party leader** picks **Reserve Endless Cellar** and confirms. Every party member who is online must
+  meet the level requirement, have 100,000 zeny and be off cooldown. If anyone fails a check, nobody pays
+  and no cooldown starts.
+- When the reservation goes through, the fee is taken from **every online party member** and their
+  **7-day cooldown starts right away**, even if the run is abandoned later.
+- Only the members who were **online at reservation** are registered for the run. A member who was offline
+  can't join this run later.
+- Registered members pick **Return to Endless Cellar** at the stone to go in. Going back in is free.
+- The party leader can pick **Destroy Endless Cellar** to close the instance. Fees and cooldowns are not
+  refunded.
+- **Return to Alberta** takes you back to Alberta. **Cancel** closes the menu.
+- The party is locked while the Cellar is open. A player who isn't registered for the run is sent back to
+  their save point.
 
 ## How the floors work
 
@@ -43,22 +57,25 @@ and a reward for everyone who makes it.
 - An MVP (marked 👑 below) appears every few floors.
 
 !!! tip "Shortcut to floor 41"
-    After you clear **floor 40**, step on its exit **within 60 seconds** to receive **1 Ashes of Darkness**.
-    On a later run, the party leader can give it to **Angel Pori Pori** at the start of the Cellar to skip
-    straight to floor 41. Ashes of Darkness can't be traded, dropped, sold or mailed.
+    After you clear **floor 40**, each registered member who steps on its exit **within 60 seconds** receives
+    **1 Ashes of Darkness** (one each; you need a free inventory slot). On a later run, the **party leader**
+    can give one to **Angel Pori Pori** at the start of the Cellar to skip straight to floor 41.
+    Ashes of Darkness can't be traded, dropped, sold or mailed.
 
 ## The final floor (77)
 
-Floor 77 is a chain of boss fights. Each fight starts when the previous one ends:
+Floor 77 is a chain of boss fights. Each fight starts only when **every monster** of the previous one,
+including its helpers, has been defeated:
 
 1. A single **Poring**. Defeating it wakes up the "Six Great Pains".
-2. The Pains, one at a time: High Priest Margaretha, High Wizard Kathryne, Sniper Cecil, Assassin Cross Eremes, Whitesmith Howard, Whitesmith Howard.
-3. Baphomet, Piamette ×3, Wish Maiden ×3.
-4. Pori Pori, Golden Savage ×10, Pouring ×10, Bomb Poring ×20.
+2. The Pains, one at a time: High Priest Margaretha, High Wizard Kathryne, Sniper Cecil, Assassin Cross Eremes, Whitesmith Howard, Lord Knight Seyren.
+3. Baphomet, Piamette ×3, Wish Maiden ×3. All seven must fall.
+4. Pori Pori, Golden Savage ×10, Pouring ×10, Bomb Poring ×20. All 41 must fall.
 
 ## Rewards
 
-When Pori Pori is defeated, **Arc Pori Pori** appears. Talk to it to receive:
+When the last monster on floor 77 is defeated, **Arc Pori Pori** appears. Each registered member can talk
+to it **once** to receive:
 
 | Reward | Amount |
 |---|---|
@@ -67,8 +84,12 @@ When Pori Pori is defeated, **Arc Pori Pori** appears. Talk to it to receive:
 | ![Poring Box](assets/item/12109.png) Poring Box | 1 |
 | ![Cookie Bag](assets/item/12130.png) Cookie Bag | 1 |
 
-!!! warning "Be quick"
-    The Cellar closes **15 seconds** after Pori Pori is defeated. Talk to Arc Pori Pori straight away.
+Make sure you have free inventory space and aren't overweight before you talk to it. After you claim, you
+are sent back to your save point.
+
+!!! warning "You have 5 minutes"
+    Once the Cellar is cleared, you have **5 minutes** to claim your reward. When time runs out, the Cellar
+    closes and everyone still inside is sent back.
 
 ## Monsters on each floor
 
@@ -129,7 +150,7 @@ When Pori Pori is defeated, **Arc Pori Pori** appears. Talk to it to receive:
     | 41 | ![Remover](assets/mob/1682.gif) Remover ×25 <br>![Gemini-S58](assets/mob/1681.gif) Gemini-S58 ×25 |
     | 42 | ![Breeze](assets/mob/1692.gif) Breeze ×30 <br>![Roween](assets/mob/1782.gif) Roween ×30 |
     | 43 | ![Gremlin](assets/mob/1632.gif) Gremlin ×25 <br>![Hodremlin](assets/mob/1773.gif) Hodremlin ×25 |
-    | 44 | ![Novus](assets/mob/1715.gif) Novus ×25 <br>![Acidus](assets/mob/1716.gif) Acidus ×25 <br>![Detardeurus](assets/mob/1719.gif) Detardeurus 👑 ×1 |
+    | 44 | ![Novus](assets/mob/1715.gif) Novus ×25 <br>![Novus](assets/mob/1718.gif) Novus ×25 <br>![Detardeurus](assets/mob/1719.gif) Detardeurus 👑 ×1 |
     | 45 | ![Nightmare](assets/mob/1061.gif) Nightmare ×25 <br>![Nightmare Terror](assets/mob/1379.gif) Nightmare Terror ×25 |
     | 46 | ![Beholder master](assets/mob/1975.gif) Beholder master ×25 <br>![Beholder](assets/mob/1633.gif) Beholder ×15 <br>![Seeker](assets/mob/1774.gif) Seeker ×15 |
     | 47 | ![Cobalt Mineral](assets/mob/1976.gif) Cobalt Mineral ×25 <br>![Heavy Metaling](assets/mob/1977.gif) Heavy Metaling ×25 |
@@ -165,7 +186,7 @@ When Pori Pori is defeated, **Arc Pori Pori** appears. Talk to it to receive:
     | 72 | ![Drake](assets/mob/1112.gif) Drake 👑 ×1 |
     | 73 | ![Byorgue](assets/mob/1839.gif) Byorgue ×16 |
     | 74 | ![Lord Knight Seyren](assets/mob/1640.gif) Lord Knight Seyren ×2 <br>![Assassin Cross Eremes](assets/mob/1641.gif) Assassin Cross Eremes ×2 <br>![Whitesmith Howard](assets/mob/1642.gif) Whitesmith Howard ×2 <br>![High Priest Margaretha](assets/mob/1643.gif) High Priest Margaretha ×2 <br>![Sniper Cecil](assets/mob/1644.gif) Sniper Cecil ×2 <br>![High Wizard Kathryne](assets/mob/1645.gif) High Wizard Kathryne ×2 |
-    | 75 | ![Bloody Knight](assets/mob/1268.gif) Bloody Knight ×7 <br>![Bow Master](assets/mob/1830.gif) Bow Master ×7 <br>![Dimik](assets/mob/1671.gif) Dimik ×7 <br>Kasa ×7 |
+    | 75 | ![Bloody Knight](assets/mob/1268.gif) Bloody Knight ×7 <br>![Bow Master](assets/mob/1830.gif) Bow Master ×7 <br>![Dimik](assets/mob/1671.gif) Dimik ×7 <br>![Kasa](assets/mob/1833.gif) Kasa ×7 |
     | 76 | ![Ifrit](assets/mob/1832.gif) Ifrit 👑 ×1 |
     | 77 | See [The final floor](#the-final-floor-77) |
 
