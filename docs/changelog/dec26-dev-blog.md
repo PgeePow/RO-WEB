@@ -7,6 +7,9 @@ description: "How the ValkariaRO team sees the server today, and our plan to mak
 
 **Last updated:** 10 December 2026
 
+!!! tip "Part 2 is out"
+    See what we've built and tested since this post: **[Dev Blog: December 2026, Part 2](dec26-dev-blog-part2.md)**.
+
 > *Where we are, what we think is wrong, and how we plan to fix it.*
 
 Valkarians, this one is a little different from our usual patch notes. Over the past days the team took an honest

@@ -53,15 +53,15 @@ event:
 # Dev blog: a full-width tile under the others, with a short preview.
 # Delete this block to hide it. Up to 4 points.
 devblog:
-  label: Dev Blog · December 2026
-  title: Where we are, and where we're going
-  text: An honest look at the server today, what we believe makes players stay, and our plan to make ValkariaRO a server worth playing together.
+  label: Dev Blog · December 2026, Part 2
+  title: Behind the scenes, and a big maintenance ahead
+  text: Ten days of building and testing. Here's what the team has been up to since our last dev blog, and what's coming next.
   points:
-    - Why the server is quieter than a year ago
-    - Our five-step plan to bring players together
-    - How we're approaching balance changes
-    - What's already done and what's coming next
-  link: changelog/dec26-dev-blog.md
+    - The test world we built to try every change first
+    - Making party play pay off, and how we tested it
+    - Why we put our effort into the Adventurer's Agency
+    - A Christmas Sale on the way, and a big next maintenance
+  link: changelog/dec26-dev-blog-part2.md
   link_text: Read the dev blog
 
 start:

@@ -167,6 +167,7 @@ nav:
       - "📜 All Patch Notes": changelog/main.md
       - "🗺️ Roadmap": roadmap.md
       - "2026":
+          - Dev Blog December 2026 (Part 2): changelog/dec26-dev-blog-part2.md
           - Dev Blog December 2026: changelog/dec26-dev-blog.md
           - v4.2: changelog/27nov26-change-log.md
           - v4.1: changelog/05nov26-change-log.md

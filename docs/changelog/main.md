@@ -20,6 +20,17 @@ We are committed to:
 > *Content listed here is subject to change.*
 
 
+### 🔧 Dev Blog: December 2026, Part 2
+**Published:** 20 December 2026
+**Status:** New
+
+Ten days of building and testing: our new test world, making party play pay off, the Adventurer's Agency, a Christmas Sale on the way, and why the next maintenance is a big one.
+
+👉 [Read Part 2](./dec26-dev-blog-part2.md)
+
+---
+
+
 ### 🔧 Dev Blog: December 2026
 **Published:** 10 December 2026
 **Status:** Updated as work lands
@@ -57,6 +68,7 @@ How we see the server today, what we believe, and our plan to make ValkariaRO a 
 
 ### 2026
 
+#### 🔧 [20-Dec-26 Dev Blog, Part 2](./dec26-dev-blog-part2.md)
 #### 🔧 [10-Dec-26 Dev Blog](./dec26-dev-blog.md)
 #### 🔧[27-Nov-26 Change Logs](./27nov26-change-log.md)
 #### 🔧[5-Nov-26 Change Logs](./05nov26-change-log.md)

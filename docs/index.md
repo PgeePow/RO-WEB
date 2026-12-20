@@ -55,12 +55,12 @@ hide:
 <div><span class="vk-kicker">Community</span><h3>👾 Join Discord</h3><p>News, events and support from the team.</p></div>
 <span class="vk-tile__button">Open Discord →</span>
 </a>
-<a class="vk-tile vk-tile--devblog" href="changelog/dec26-dev-blog/">
+<a class="vk-tile vk-tile--devblog" href="changelog/dec26-dev-blog-part2/">
 <div class="vk-devblog__text">
-<span class="vk-pill vk-pill--devblog">Dev Blog · December 2026</span>
-<h3>Where we are, and where we're going</h3>
-<p>An honest look at the server today, what we believe makes players stay, and our plan to make ValkariaRO a server worth playing together.</p>
-<ul><li>Why the server is quieter than a year ago</li><li>Our five-step plan to bring players together</li><li>How we're approaching balance changes</li><li>What's already done and what's coming next</li></ul>
+<span class="vk-pill vk-pill--devblog">Dev Blog · December 2026, Part 2</span>
+<h3>Behind the scenes, and a big maintenance ahead</h3>
+<p>Ten days of building and testing. Here's what the team has been up to since our last dev blog, and what's coming next.</p>
+<ul><li>The test world we built to try every change first</li><li>Making party play pay off, and how we tested it</li><li>Why we put our effort into the Adventurer's Agency</li><li>A Christmas Sale on the way, and a big next maintenance</li></ul>
 </div>
 <span class="vk-tile__button vk-devblog__button">Read the dev blog →</span>
 </a>
