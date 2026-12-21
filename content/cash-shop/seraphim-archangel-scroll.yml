@@ -1,0 +1,106 @@
+# Scheduled 23 December. Scroll 40024, staged item_cash and item_db_egg.
+# Costume slots and restrictions from item_db_costume. Names match the English client.
+# Owner-supplied Seraphim Archangel Showcase. Individual images are client illustrations.
+type: catalogue
+title: Seraphim Archangel Scroll
+icon: "🥚"
+description: Preview the five costumes and seven guaranteed bonus stacks in the Seraphim Archangel Scroll, including both wing styles.
+section: cash-shop
+status: soon
+custom: true
+last_verified: 2026-12-22
+
+banner: assets/cash-shop/seraphim-archangel-scroll/showcase.webp
+
+summary: >
+  White wings or gold? The **Seraphim Archangel Scroll** gives you both.
+  Every scroll contains **all five costumes** and **seven bonus stacks**.
+  No gacha. The cards below use the names you’ll see in your inventory.
+
+glance:
+  - { label: Price, value: "2,400 Cash Points" }
+  - { label: Items, value: "5 costumes + 7 bonus stacks" }
+  - { label: Delivery, value: "Straight to your inventory" }
+  - { label: Coming, value: "23 December 2026" }
+
+how:
+  - Once the scroll arrives, open the **Cash Shop** and select the **New** tab.
+  - Buy the **Seraphim Archangel Scroll** for **2,400 Cash Points**.
+  - Leave room for all 12 stacks and open the scroll. If your inventory is too full or heavy, you’ll get the scroll back unopened.
+
+items_title: Costumes in this set
+items:
+  - id: 20316
+    name: Costume Seraph Wing Helm
+    slot: Headgear Top
+    flavour: Blue and white feathers frame a golden circlet. Shown as “Seraph Wing” on the poster.
+    image: assets/item/20316.png
+    worn_image: assets/cash-shop/seraphim-archangel-scroll/20316.png
+  - id: 20404
+    name: Costume Blessing of Angel
+    slot: Headgear Mid
+    flavour: A trio of tiny angels with golden halos. Shown as “Blessing of Angels” on the poster.
+    image: assets/item/20404.png
+    worn_image: assets/cash-shop/seraphim-archangel-scroll/20404.png
+  - id: 31438
+    name: Costume Fluffy Angel Cape
+    slot: Headgear Low
+    flavour: A short cape with a heart clasp and a pair of tiny wings. Wear it with either garment.
+    image: assets/item/31438.png
+    worn_image: assets/cash-shop/seraphim-archangel-scroll/31438.png
+  - id: 20606
+    name: Costume Love Dad Golden Wing
+    slot: Garment
+    flavour: The golden pair shown as “Archangel Wings (Gold)” on the poster.
+    tradeable: false
+    stats: Weight capacity +500, enables Lv 3 Discount and Lv 10 Overcharge
+    image: assets/item/20606.png
+    worn_image: assets/cash-shop/seraphim-archangel-scroll/20606.png
+  - id: 20765
+    name: Costume Archangel Wings
+    slot: Garment
+    flavour: The white pair shown as “Archangel Wings (White)” on the poster.
+    tradeable: false
+    stats: Weight capacity +500, enables Lv 3 Discount and Lv 10 Overcharge
+    image: assets/item/20765.png
+    worn_image: assets/cash-shop/seraphim-archangel-scroll/20765.png
+
+extras_title: Bonus items
+extras_intro: Every scroll also gives you these items.
+extras:
+  - { id: 12412, name: HE Bubble Gum, amount: 5 }
+  - { id: 12210, name: Bubble Gum, amount: 10 }
+  - { id: 12213, name: Neuralizer, amount: 5 }
+  - { id: 14170, name: Increase Agility Scroll Box (10), amount: 3 }
+  - { id: 12790, name: Name Change Coupon, amount: 1 }
+  - { id: 12214, name: Convex Mirror, amount: 5 }
+  - { id: 13697, name: Blessing Scroll Box (10), amount: 3 }
+
+limitations:
+  - Both pairs of wings use the garment slot. Equip one pair at a time alongside all three headgear pieces.
+  - The scroll and both pairs of wings cannot be traded, dropped, sold or mailed.
+
+body_extra: |
+  ??? info "Christmas Sale prices · 23 December 2026"
+      Looking for just the wings? **Archangel Wings** and **Love Dad Golden Wing** will each cost **990 CP** in the Rental tab. That’s **45% off** the regular 1,800 CP price. The new Seraphim scroll is sold separately at **2,400 CP**.
+
+      | Item | Tab | Regular CP | Sale CP |
+      | :--- | :--- | ---: | ---: |
+      | All 47 Rental listings | Rental | 1,800 | **990** |
+      | Opulence Combo Set | New | 2,500 | **2,000** |
+      | Purrfect Neko Scroll Set | New | 1,470 | **1,180** |
+      | Radiant Solstice Egg | New | 1,300 | **980** |
+      | Dark Lord Cloak Costume Bundle | Limited | 1,700 | **1,360** |
+      | Dark Lord Manteau Costume Bundle | Limited | 1,800 | **1,440** |
+      | Everfrost Noel Scroll Egg | Limited | 1,450 | **1,090** |
+      | Black Flame Majestic Box | New & Limited | 1,600 | **1,280** |
+      | Cosmic Saiyan Costume Set | New & Limited | 1,450 | **1,160** |
+      | Demon Binding Ritual Set | New & Limited | 2,500 | **2,000** |
+      | Light Majestic Box | New & Limited | 1,600 | **1,280** |
+
+      Items listed under both New and Limited have the same sale price in either tab. All prices are in Cash Points (CP).
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }
+  - { title: Purrfect Neko Scroll Set, page: cash-shop/purrfect-neko.md }
+  - { title: Opulence Combo Set, page: cash-shop/opulence-combo-set.md }
