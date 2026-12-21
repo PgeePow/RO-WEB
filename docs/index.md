@@ -16,13 +16,13 @@ hide:
 <div class="vk-bento">
 <div class="vk-tile vk-tile--feature">
 <div class="vk-feature__text">
-<span class="vk-pill vk-pill--new">New in Cash Shop</span>
-<h2>Opulence Combo Set</h2>
-<p>Eleven costumes with no gacha, plus December bonus items to enjoy.</p>
-<a class="md-button md-button--primary" href="cash-shop/opulence-combo-set/">See the costumes</a>
+<span class="vk-pill vk-pill--new">Coming 23 Dec · Cash Shop</span>
+<h2>Seraphim Archangel Scroll</h2>
+<p>White wings or gold? Get both, plus three more costumes and seven bonus stacks. No gacha, 2,400 Cash Points.</p>
+<a class="md-button md-button--primary" href="cash-shop/seraphim-archangel-scroll/">Preview the costumes</a>
 </div>
-<img class="vk-feature__img off-glb" src="assets/cash-shop/opulence-combo-set/full.webp" alt="Opulence Combo Set costumes preview">
-<div class="vk-feature__items"><img class="off-glb" src="assets/item/20992.png" alt="Costume Fairy of Eden" title="Costume Fairy of Eden" loading="lazy"><img class="off-glb" src="assets/item/31388.png" alt="Costume Garden of Eden" title="Costume Garden of Eden" loading="lazy"><img class="off-glb" src="assets/item/31236.png" alt="Costume Aura of Thought (Middle)" title="Costume Aura of Thought (Middle)" loading="lazy"><img class="off-glb" src="assets/item/19865.png" alt="Costume Joker Jester" title="Costume Joker Jester" loading="lazy"><img class="off-glb" src="assets/item/31454.png" alt="Costume Love Feeling" title="Costume Love Feeling" loading="lazy"><img class="off-glb" src="assets/item/420016.png" alt="Costume Katashiro Flying" title="Costume Katashiro Flying" loading="lazy">
+<img class="vk-feature__img off-glb" src="assets/cash-shop/seraphim-archangel-scroll/showcase.webp" alt="Seraphim Archangel Scroll costumes preview">
+<div class="vk-feature__items"><img class="off-glb" src="assets/item/20316.png" alt="Costume Seraph Wing Helm" title="Costume Seraph Wing Helm" loading="lazy"><img class="off-glb" src="assets/item/20404.png" alt="Costume Blessing of Angel" title="Costume Blessing of Angel" loading="lazy"><img class="off-glb" src="assets/item/31438.png" alt="Costume Fluffy Angel Cape" title="Costume Fluffy Angel Cape" loading="lazy"><img class="off-glb" src="assets/item/20765.png" alt="Costume Archangel Wings" title="Costume Archangel Wings" loading="lazy"><img class="off-glb" src="assets/item/20606.png" alt="Costume Love Dad Golden Wing" title="Costume Love Dad Golden Wing" loading="lazy">
 </div>
 </div>
 <a class="vk-tile vk-tile--patch" href="changelog/27nov26-change-log/">
@@ -43,9 +43,9 @@ hide:
 <a class="vk-tile vk-tile--pic" href="news/december-2026/" style="background-image:url('assets/news/december-2026.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--news">News</span><h3>December: A Month to Remember</h3></div>
 </a>
-<a class="vk-tile vk-tile--previous" href="cash-shop/purrfect-neko/">
-<img class="off-glb" src="assets/cash-shop/purrfect-neko/showcase.webp" alt="Purrfect Neko Scroll Set preview" loading="lazy">
-<div><span class="vk-kicker">Previous release</span><h3>Purrfect Neko Scroll Set</h3><p>Five cat-themed costumes plus a bundle of useful items.</p></div>
+<a class="vk-tile vk-tile--previous" href="cash-shop/opulence-combo-set/">
+<img class="off-glb" src="assets/cash-shop/opulence-combo-set/full.webp" alt="Opulence Combo Set preview" loading="lazy">
+<div><span class="vk-kicker">Previous release</span><h3>Opulence Combo Set</h3><p>Eleven costumes with no gacha, plus December bonus items to enjoy.</p></div>
 </a>
 <a class="vk-tile vk-tile--plain" href="getting-started/">
 <div><span class="vk-kicker">New player?</span><h3>Start here</h3><p>Download the game, create your character and take your first steps.</p></div>

@@ -10,26 +10,25 @@ hide: [navigation, toc]
 
 # Big tile: the newest costume release in the Cash Shop.
 featured:
-  label: New in Cash Shop
+  label: Coming 23 Dec · Cash Shop
+  title: Seraphim Archangel Scroll
+  text: White wings or gold? Get both, plus three more costumes and seven bonus stacks. No gacha, 2,400 Cash Points.
+  image: assets/cash-shop/seraphim-archangel-scroll/showcase.webp
+  link: cash-shop/seraphim-archangel-scroll.md
+  link_text: Preview the costumes
+  items:   # small pictures along the bottom of the tile (up to 6 fit)
+    - { name: Costume Seraph Wing Helm, image: assets/item/20316.png }
+    - { name: Costume Blessing of Angel, image: assets/item/20404.png }
+    - { name: Costume Fluffy Angel Cape, image: assets/item/31438.png }
+    - { name: Costume Archangel Wings, image: assets/item/20765.png }
+    - { name: Costume Love Dad Golden Wing, image: assets/item/20606.png }
+
+# The release before it.
+previous:
   title: Opulence Combo Set
   text: Eleven costumes with no gacha, plus December bonus items to enjoy.
   image: assets/cash-shop/opulence-combo-set/full.webp
   link: cash-shop/opulence-combo-set.md
-  link_text: See the costumes
-  items:   # small pictures along the bottom of the tile (up to 6 fit)
-    - { name: Costume Fairy of Eden, image: assets/item/20992.png }
-    - { name: Costume Garden of Eden, image: assets/item/31388.png }
-    - { name: Costume Aura of Thought (Middle), image: assets/item/31236.png }
-    - { name: Costume Joker Jester, image: assets/item/19865.png }
-    - { name: Costume Love Feeling, image: assets/item/31454.png }
-    - { name: Costume Katashiro Flying, image: assets/item/420016.png }
-
-# The release before it.
-previous:
-  title: Purrfect Neko Scroll Set
-  text: Five cat-themed costumes plus a bundle of useful items.
-  image: assets/cash-shop/purrfect-neko/showcase.webp
-  link: cash-shop/purrfect-neko.md
 
 # Current patch.
 patch:
