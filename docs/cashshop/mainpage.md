@@ -22,6 +22,8 @@ Our Cash Shop is designed to enhance your gameplay experience while maintaining 
 
 # 🎰 Costume Bundle Egg
 
+**Coming 23 December 2026** · [Seraphim Archangel Scroll costume showcase and Christmas Sale prices](../cash-shop/seraphim-archangel-scroll.md)
+
 | Scrolls   | Scrolls Name                          | Link |
 | ----------- | ------------------------------------ | -------- |
 | ![Opulence Combo Set](opulence.png) | Opulence Combo Set | [View Page](../cash-shop/opulence-combo-set.md) |
