@@ -1,0 +1,111 @@
+# Radiant Solstice Egg (item 40001, AegisName Radiant_Solstice_Egg). Older egg, page added 24 Dec 2026.
+# Sources: rathena/db/import/item_db_egg.yml (the second, effective 40001 entry: script gives all 8 costumes),
+# item_db_costume.yml (slots, weight bonuses, trade flags), item_cash.yml (New tab, 1,300 CP; 980 CP in the
+# Christmas Sale patch of 23 Dec 2026), itemInfo.lua (in-game names and descriptions).
+# Pictures: client collection and item folders (magenta made transparent). No poster exists for this egg.
+# Release date not known; left out on purpose.
+type: catalogue
+title: Radiant Solstice Egg
+icon: "🥚"
+description: The eight sun and fire costumes in the Radiant Solstice Egg, with item IDs, slots and weight bonuses.
+section: cash-shop
+status: live
+custom: true
+last_verified: 2026-12-24
+
+summary: >
+  Sunshine, summer and fire. Opening the **Radiant Solstice Egg** gives you
+  **all eight costumes** below, with no gacha. The cards use the names you’ll see in your inventory.
+
+glance:
+  - { label: Price, value: "1,300 Cash Points" }
+  - { label: Items, value: "8 costumes" }
+  - { label: Delivery, value: "Straight to your inventory" }
+  - { label: Shop tab, value: "New" }
+
+how:
+  - Open the **Cash Shop** and select the **New** tab.
+  - Buy the **Radiant Solstice Egg** for **1,300 Cash Points**.
+  - Leave room for all 8 costumes and open the egg. If your inventory is too full or heavy, you’ll get the egg back unopened.
+
+items_title: Costumes in this egg
+items:
+  - id: 20245
+    name: Costume Cat Paw Hairpin
+    slot: Headgear Top
+    flavour: A hairpin shaped like a cat’s paw.
+    tradeable: false
+    stats: Weight capacity +50
+    image: assets/item/20245.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/20245.png
+  - id: 20320
+    name: Costume Red Bandana
+    slot: Headgear Top
+    flavour: A bold bandana, possibly left over from the 80s.
+    tradeable: false
+    stats: Weight capacity +50
+    image: assets/item/20320.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/20320.png
+  - id: 20122
+    name: Costume Happy Summer Ribbon
+    slot: Headgear Top
+    flavour: Green mountains, white clouds and a blue sea, tied up in one happy ribbon.
+    tradeable: false
+    stats: Weight capacity +100
+    image: assets/item/20122.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/20122.png
+  - id: 19855
+    name: Costume Happy Summer Wig
+    slot: Headgear Top
+    flavour: A big, colourful wig that brings the happy feeling of summer.
+    tradeable: false
+    stats: Weight capacity +100
+    image: assets/item/19855.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/19855.png
+  - id: 41000
+    name: Costume Solar Hat
+    slot: Headgear Top
+    flavour: The cap of the sun.
+    tradeable: false
+    stats: Weight capacity +200
+    image: assets/item/41000.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/41000.png
+  - id: 20399
+    name: Costume Crow Tengu Mask
+    slot: Headgear Mid
+    flavour: The mask of a fallen shinobi.
+    tradeable: false
+    stats: Weight capacity +200
+    image: assets/item/20399.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/20399.png
+  - id: 19934
+    # Server Name field is "Costume Alive Ten Gallon Hat Of Flame"; this is the in-game (client) name.
+    name: Costume Flaming Ten Gallon Hat
+    slot: Headgear Top
+    flavour: A ten-gallon hat with holy fireworks sealed inside.
+    tradeable: false
+    stats: Weight capacity +300
+    image: assets/item/19934.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/19934.png
+  - id: 31719
+    # Server Name field is "Costume Master of Fire"; this is the in-game (client) name.
+    name: Costume Flame Master
+    slot: Headgear Low
+    flavour: Intense flames that make anyone look strong just by wearing them.
+    tradeable: false
+    stats: Weight capacity +300
+    image: assets/item/31719.png
+    worn_image: assets/cash-shop/radiant-solstice-egg/31719.png
+
+limitations:
+  - Six of the eight costumes use the top headgear slot, so you can wear one of them at a time, plus the Crow Tengu Mask (middle) and Flame Master (lower).
+  - The egg and all eight costumes cannot be traded, dropped, sold or mailed.
+
+body_extra: |
+  ??? info "Christmas Sale price · from 23 December 2026"
+      During the Christmas Sale, the Radiant Solstice Egg costs **980 CP** instead of 1,300 CP in the **New** tab. The end date of the sale will be announced on the wiki and Discord.
+
+related:
+  - { title: Cash Shop, page: cashshop/mainpage.md }
+  - { title: Seraphim Archangel Scroll, page: cash-shop/seraphim-archangel-scroll.md }
+  - { title: Purrfect Neko Scroll Set, page: cash-shop/purrfect-neko.md }
