@@ -1,14 +1,14 @@
-# Scheduled 23 December. Scroll 40024, staged item_cash and item_db_egg.
+# Released 23 December 2026 (owner confirmed live). Scroll 40024, item_cash and item_db_egg.
 # Costume slots and restrictions from item_db_costume. Names match the English client.
 # Owner-supplied Seraphim Archangel Showcase. Individual images are client illustrations.
 type: catalogue
 title: Seraphim Archangel Scroll
 icon: "🥚"
-description: Preview the five costumes and seven guaranteed bonus stacks in the Seraphim Archangel Scroll, including both wing styles.
+description: The five costumes and seven guaranteed bonus stacks in the Seraphim Archangel Scroll, including both wing styles.
 section: cash-shop
-status: soon
+status: live
 custom: true
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 
 banner: assets/cash-shop/seraphim-archangel-scroll/showcase.webp
 
@@ -21,10 +21,10 @@ glance:
   - { label: Price, value: "2,400 Cash Points" }
   - { label: Items, value: "5 costumes + 7 bonus stacks" }
   - { label: Delivery, value: "Straight to your inventory" }
-  - { label: Coming, value: "23 December 2026" }
+  - { label: Released, value: "23 December 2026" }
 
 how:
-  - Once the scroll arrives, open the **Cash Shop** and select the **New** tab.
+  - Open the **Cash Shop** and select the **New** tab.
   - Buy the **Seraphim Archangel Scroll** for **2,400 Cash Points**.
   - Leave room for all 12 stacks and open the scroll. If your inventory is too full or heavy, you’ll get the scroll back unopened.
 
@@ -81,8 +81,8 @@ limitations:
   - The scroll and both pairs of wings cannot be traded, dropped, sold or mailed.
 
 body_extra: |
-  ??? info "Christmas Sale prices · 23 December 2026"
-      Looking for just the wings? **Archangel Wings** and **Love Dad Golden Wing** will each cost **990 CP** in the Rental tab. That’s **45% off** the regular 1,800 CP price. The new Seraphim scroll is sold separately at **2,400 CP**.
+  ??? info "Christmas Sale prices · from 23 December 2026"
+      Looking for just the wings? **Archangel Wings** and **Love Dad Golden Wing** each cost **990 CP** in the Rental tab during the sale. That’s **45% off** the regular 1,800 CP price. The new Seraphim scroll is sold separately at **2,400 CP**.
 
       | Item | Tab | Regular CP | Sale CP |
       | :--- | :--- | ---: | ---: |

@@ -20,6 +20,16 @@ We are committed to:
 > *Content listed here is subject to change.*
 
 
+### 🎄 Christmas Update · 23 December 2026
+**Published:** 23 December 2026
+**Status:** Live
+
+The Christmas Sale is live, the new Seraphim Archangel Scroll is in the Cash Shop, @settings remembers your preferences, job-change rewards can no longer be lost, and the Midgard Market now shows price tags.
+
+👉 [Read the update notes](./23dec26-change-log.md)
+
+---
+
 ### 🔧 Dev Blog: December 2026, Part 2
 **Published:** 20 December 2026
 **Status:** New
