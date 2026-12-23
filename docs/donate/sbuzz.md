@@ -12,6 +12,27 @@ Support the server and receive Coin Points (CP) that you can use in-game!
 !!! warning You need to alert admin team by creating a ticket in discord if you plan to make a payment using other than MYR (outside Malaysia).  
 ---
 
+## 🎁 Bonus Threshold
+
+Bigger donations get extra bonus CP:
+
+| Donation amount | Bonus CP |
+|---|---:|
+| RM100 | 5% |
+| RM101 – RM299 | 10% |
+| RM300 – RM499 | 15% |
+| RM500 and above | 20% |
+
+!!! info "SocioBuzz bonus needs a ticket"
+    The bonus is **not added automatically** for SocioBuzz donations. After you donate, open a **ticket** in our [Discord server](https://discord.gg/5sdvj8sPYg) (**submit-ticket** section) and send:
+
+    - A screenshot of your donation
+    - Your account username
+
+    The team will then add your bonus CP. Donations made with **Stripe** get the bonus automatically.
+
+---
+
 ## 📝 Step-by-Step Donation Guide
 
 ### 1. Visit the Donation Page

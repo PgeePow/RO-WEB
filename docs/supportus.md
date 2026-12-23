@@ -26,6 +26,24 @@ Payments are securely handled via **PayPal**.
 
 ---
 
+## 🎁 Bonus Threshold
+
+Bigger donations get extra bonus CP:
+
+| Donation amount | Bonus CP |
+|---|---:|
+| RM100 | 5% |
+| RM101 – RM299 | 10% |
+| RM300 – RM499 | 15% |
+| RM500 and above | 20% |
+
+How you get the bonus depends on how you donate:
+
+- 💳 **Stripe:** the bonus is added **automatically**.
+- 🎁 **SocioBuzz:** the bonus is **not automatic**. After donating, open a **ticket** in our [Discord server](https://discord.gg/5sdvj8sPYg) (**submit-ticket** section) with a screenshot of your donation and your account username to claim it. See the [SocioBuzz guide](donate/sbuzz.md#bonus-threshold).
+
+---
+
 ## 🛍️ How to Receive Your CP (Cash Points)
 
 Once your payment is completed:
