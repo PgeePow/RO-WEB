@@ -16,19 +16,19 @@ hide:
 <div class="vk-bento">
 <div class="vk-tile vk-tile--feature">
 <div class="vk-feature__text">
-<span class="vk-pill vk-pill--new">Coming 23 Dec · Cash Shop</span>
+<span class="vk-pill vk-pill--new">New · Cash Shop</span>
 <h2>Seraphim Archangel Scroll</h2>
 <p>White wings or gold? Get both, plus three more costumes and seven bonus stacks. No gacha, 2,400 Cash Points.</p>
-<a class="md-button md-button--primary" href="cash-shop/seraphim-archangel-scroll/">Preview the costumes</a>
+<a class="md-button md-button--primary" href="cash-shop/seraphim-archangel-scroll/">See the costumes</a>
 </div>
 <img class="vk-feature__img off-glb" src="assets/cash-shop/seraphim-archangel-scroll/showcase.webp" alt="Seraphim Archangel Scroll costumes preview">
 <div class="vk-feature__items"><img class="off-glb" src="assets/item/20316.png" alt="Costume Seraph Wing Helm" title="Costume Seraph Wing Helm" loading="lazy"><img class="off-glb" src="assets/item/20404.png" alt="Costume Blessing of Angel" title="Costume Blessing of Angel" loading="lazy"><img class="off-glb" src="assets/item/31438.png" alt="Costume Fluffy Angel Cape" title="Costume Fluffy Angel Cape" loading="lazy"><img class="off-glb" src="assets/item/20765.png" alt="Costume Archangel Wings" title="Costume Archangel Wings" loading="lazy"><img class="off-glb" src="assets/item/20606.png" alt="Costume Love Dad Golden Wing" title="Costume Love Dad Golden Wing" loading="lazy">
 </div>
 </div>
-<a class="vk-tile vk-tile--patch" href="changelog/27nov26-change-log/">
-<span class="vk-pill vk-pill--patch">Patch v4.2</span>
-<h3>Now live · 27 Nov 2026</h3>
-<ul><li>Scaraba Dungeon</li><li>Duel System</li><li>Opulence Combo Set</li></ul>
+<a class="vk-tile vk-tile--patch" href="changelog/23dec26-change-log/">
+<span class="vk-pill vk-pill--patch">Patch 23 Dec</span>
+<h3>Now live · 23 Dec 2026</h3>
+<ul><li>Christmas Sale</li><li>Seraphim Archangel Scroll</li><li>New @settings command</li></ul>
 <span class="vk-more">Patch notes →</span>
 </a>
 <a class="vk-tile vk-tile--event vk-tile--festive" href="events/christmas-2026/">
@@ -37,11 +37,11 @@ hide:
 <p>Four activities all December. Earn Xmas Coupons and trade them with the Cookieman.</p>
 <span class="vk-more">Event guide →</span>
 </a>
+<a class="vk-tile vk-tile--pic" href="changelog/23dec26-change-log/" style="background-image:url('assets/cash-shop/seraphim-archangel-scroll/showcase.webp')">
+<div class="vk-tile__overlay"><span class="vk-pill vk-pill--patch">Patch</span><h3>The Christmas Update is live</h3></div>
+</a>
 <a class="vk-tile vk-tile--pic" href="news/mvp-hunter-rankings-november-2026/" style="background-image:url('assets/news/mvp-hunter-rankings-november-2026.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>MVP Hunter Rankings: November 2026</h3></div>
-</a>
-<a class="vk-tile vk-tile--pic" href="news/december-2026/" style="background-image:url('assets/news/december-2026.webp')">
-<div class="vk-tile__overlay"><span class="vk-pill vk-pill--news">News</span><h3>December: A Month to Remember</h3></div>
 </a>
 <a class="vk-tile vk-tile--previous" href="cash-shop/opulence-combo-set/">
 <img class="off-glb" src="assets/cash-shop/opulence-combo-set/full.webp" alt="Opulence Combo Set preview" loading="lazy">
@@ -67,6 +67,14 @@ hide:
 </div>
 <div class="vk-home__head"><h2>Latest news</h2><a href="news/">All news →</a></div>
 <div class="vk-news-grid">
+<a class="vk-news" href="news/december-2026/" id="2026-12-03-december-2026">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>3 Dec 2026</span></div>
+<h3>December: A Month to Remember</h3>
+<p>Christmas events, the World Boss, special rewards and many more surprises all December. Let's end 2026 with unforgettable memories together.</p>
+<span class="vk-more">Read the message →</span>
+</div>
+</a>
 <a class="vk-news" href="events/monster-invasion/" id="2026-12-02-monster-invasion">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--event">Event</span><span>Discord · 2 Dec 2026</span></div>
@@ -81,14 +89,6 @@ hide:
 <h3>Izlude Dungeon Access</h3>
 <p>Finish the Merman Gatekeeper quest in iz_dun04 to unlock permanent access to iz_dun05.</p>
 <span class="vk-more">Read the guide →</span>
-</div>
-</a>
-<a class="vk-news" href="events/christmas-2026/" id="2026-12-01-christmas-2026">
-<div class="vk-news__body">
-<div class="vk-news__meta"><span class="vk-pill vk-pill--event">Event</span><span>1 Dec 2026</span></div>
-<h3>Christmas 2026 has begun</h3>
-<p>Runaway Cookies, Santa's Poring Parade, The Grinch and Christmas Undercover run all December. Trade your Xmas Coupons with the Cookieman.</p>
-<span class="vk-more">Christmas guide →</span>
 </div>
 </a>
 </div>

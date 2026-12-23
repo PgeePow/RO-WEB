@@ -146,7 +146,7 @@ nav:
       - "💎 Cash Shop": cashshop/mainpage.md
       - "🎁 Mystery Market": mysterymarket.md
       - Egg Scrolls:
-          - "🥚 Seraphim Archangel Scroll (Preview)": cash-shop/seraphim-archangel-scroll.md
+          - "🥚 Seraphim Archangel Scroll": cash-shop/seraphim-archangel-scroll.md
           - "🥚 Opulence Combo Set": cash-shop/opulence-combo-set.md
           - "🥚 Purrfect Neko": cash-shop/purrfect-neko.md
           - "🥚 Demon Binding Ritual": cash-shop/demon-binding-ritual.md
@@ -168,6 +168,7 @@ nav:
       - "📜 All Patch Notes": changelog/main.md
       - "🗺️ Roadmap": roadmap.md
       - "2026":
+          - Christmas Update (23 Dec 2026): changelog/23dec26-change-log.md
           - Dev Blog December 2026 (Part 2): changelog/dec26-dev-blog-part2.md
           - Dev Blog December 2026: changelog/dec26-dev-blog.md
           - v4.2: changelog/27nov26-change-log.md

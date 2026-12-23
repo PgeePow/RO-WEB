@@ -10,12 +10,12 @@ hide: [navigation, toc]
 
 # Big tile: the newest costume release in the Cash Shop.
 featured:
-  label: Coming 23 Dec · Cash Shop
+  label: New · Cash Shop
   title: Seraphim Archangel Scroll
   text: White wings or gold? Get both, plus three more costumes and seven bonus stacks. No gacha, 2,400 Cash Points.
   image: assets/cash-shop/seraphim-archangel-scroll/showcase.webp
   link: cash-shop/seraphim-archangel-scroll.md
-  link_text: Preview the costumes
+  link_text: See the costumes
   items:   # small pictures along the bottom of the tile (up to 6 fit)
     - { name: Costume Seraph Wing Helm, image: assets/item/20316.png }
     - { name: Costume Blessing of Angel, image: assets/item/20404.png }
@@ -32,13 +32,13 @@ previous:
 
 # Current patch.
 patch:
-  version: v4.2
-  date: 2026-11-27
+  version: 23 Dec
+  date: 2026-12-23
   highlights:
-    - Scaraba Dungeon
-    - Duel System
-    - Opulence Combo Set
-  link: changelog/27nov26-change-log.md
+    - Christmas Sale
+    - Seraphim Archangel Scroll
+    - New @settings command
+  link: changelog/23dec26-change-log.md
 
 # Running event. Delete this block when no event is on.
 event:

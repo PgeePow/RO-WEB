@@ -13,6 +13,14 @@ last_verified: null
 Announcements, events and updates from the ValkariaRO team, newest first. For live updates, join our [Discord](https://discord.gg/5sdvj8sPYg).
 
 <div class="vk-news-list">
+<a class="vk-news" href="../changelog/23dec26-change-log/" id="2026-12-23-christmas-update"><img class="vk-news__img off-glb" src="../assets/cash-shop/seraphim-archangel-scroll/showcase.webp" alt="" loading="lazy">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--patch">Patch</span><span>23 Dec 2026</span></div>
+<h3>The Christmas Update is live</h3>
+<p>The Christmas Sale has started, the Seraphim Archangel Scroll is in the Cash Shop, and @settings now remembers your preferences.</p>
+<span class="vk-more">Read the update notes →</span>
+</div>
+</a>
 <a class="vk-news" href="mvp-hunter-rankings-november-2026/" id="2026-12-05-mvp-hunter-rankings-november-2026"><img class="vk-news__img off-glb" src="../assets/news/mvp-hunter-rankings-november-2026.webp" alt="" loading="lazy">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>Discord · 5 Dec 2026</span></div>
