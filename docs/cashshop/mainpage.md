@@ -22,13 +22,15 @@ Our Cash Shop is designed to enhance your gameplay experience while maintaining 
 
 # 🎰 Costume Bundle Egg
 
-**Coming 23 December 2026** · [Seraphim Archangel Scroll costume showcase and Christmas Sale prices](../cash-shop/seraphim-archangel-scroll.md)
+**New since 23 December 2026** · [Seraphim Archangel Scroll costume showcase and Christmas Sale prices](../cash-shop/seraphim-archangel-scroll.md)
 
 | Scrolls   | Scrolls Name                          | Link |
 | ----------- | ------------------------------------ | -------- |
+| ![Seraphim Archangel Scroll](seraphim.png) | Seraphim Archangel Scroll | [View Page](../cash-shop/seraphim-archangel-scroll.md) |
 | ![Opulence Combo Set](opulence.png) | Opulence Combo Set | [View Page](../cash-shop/opulence-combo-set.md) |
 | ![Purrfect Neko Scroll Set](purrfect-neko.png) | Purrfect Neko Scroll Set | [View Page](../cash-shop/purrfect-neko.md) |
 | ![Demon Binding Ritual Set](demon-binding.png) | Demon Binding Ritual Set | [View Page](../cash-shop/demon-binding-ritual.md) |
+| ![Radiant Solstice Egg](radiant-solstice.png) | Radiant Solstice Egg | [View Page](../cash-shop/radiant-solstice-egg.md) |
 | ![ravenshade](ravenshade.png)      | Ravenshade Scroll Egg  | [View Page](ravenshade/main.md)|
 |     ![Wyrdweave Scroll](wyrdweave.png)   | Wyrdweave Scroll | [View Page](wyrdweave/main.md) |
 |  ![Wicked Whisper](WickedWhisper.png)   | Wicked Whisper Scroll | [View Page](wickedwhisper/main.md) |
