@@ -126,5 +126,6 @@ rules:
   - "Marionette Maestra: one character per IP address or device inside the world boss map."
 
 related:
+  - { title: Christmas World Boss, page: events/christmas-world-boss.md }
   - { title: Monster Invasion, page: events/monster-invasion.md }
   - { title: King of Emperium, page: koe.md }

@@ -121,5 +121,6 @@ rules:
   - "The event only runs during December 2026."
 
 related:
+  - { title: Christmas World Boss, page: events/christmas-world-boss.md }
   - { title: Monster Invasion, page: events/monster-invasion.md }
   - { title: Halloween, page: halloween.md }

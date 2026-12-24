@@ -157,6 +157,7 @@ Trade your **Xmas Coupons** (41216) at the Cookieman. Prices are per item.
 
 ## Related guides
 
+- [Christmas World Boss](christmas-world-boss.md)
 - [Monster Invasion](monster-invasion.md)
 - [Halloween](../halloween.md)
 

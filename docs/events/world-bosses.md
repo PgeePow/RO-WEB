@@ -136,6 +136,7 @@ If you carry more than one kind of Spirit, Juliet takes them in this order: Peac
 
 ## Related guides
 
+- [Christmas World Boss](christmas-world-boss.md)
 - [Monster Invasion](monster-invasion.md)
 - [King of Emperium](../koe.md)
 
