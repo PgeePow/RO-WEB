@@ -37,11 +37,11 @@ hide:
 <p>Four activities all December. Earn Xmas Coupons and trade them with the Cookieman.</p>
 <span class="vk-more">Event guide →</span>
 </a>
+<a class="vk-tile vk-tile--pic" href="news/christmas-world-boss-thank-you/" style="background-image:url('assets/news/christmas-world-boss-thank-you.webp')">
+<div class="vk-tile__overlay"><span class="vk-pill vk-pill--event">Event</span><h3>Thank You, Valkarians!</h3></div>
+</a>
 <a class="vk-tile vk-tile--pic" href="changelog/23dec26-change-log/" style="background-image:url('assets/cash-shop/seraphim-archangel-scroll/showcase.webp')">
 <div class="vk-tile__overlay"><span class="vk-pill vk-pill--patch">Patch</span><h3>The Christmas Update is live</h3></div>
-</a>
-<a class="vk-tile vk-tile--pic" href="news/mvp-hunter-rankings-november-2026/" style="background-image:url('assets/news/mvp-hunter-rankings-november-2026.webp')">
-<div class="vk-tile__overlay"><span class="vk-pill vk-pill--discord">From Discord</span><h3>MVP Hunter Rankings: November 2026</h3></div>
 </a>
 <a class="vk-tile vk-tile--previous" href="cash-shop/opulence-combo-set/">
 <img class="off-glb" src="assets/cash-shop/opulence-combo-set/full.webp" alt="Opulence Combo Set preview" loading="lazy">
@@ -67,6 +67,14 @@ hide:
 </div>
 <div class="vk-home__head"><h2>Latest news</h2><a href="news/">All news →</a></div>
 <div class="vk-news-grid">
+<a class="vk-news" href="news/mvp-hunter-rankings-november-2026/" id="2026-12-05-mvp-hunter-rankings-november-2026">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>Discord · 5 Dec 2026</span></div>
+<h3>MVP Hunter Rankings: November 2026</h3>
+<p>Congratulations to Mustapha and My LordKnight, our top 2 MVP hunters for November! Each receives an exclusive special costume (expires 30 days after it is received).</p>
+<span class="vk-more">Read the announcement →</span>
+</div>
+</a>
 <a class="vk-news" href="news/december-2026/" id="2026-12-03-december-2026">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--news">News</span><span>3 Dec 2026</span></div>
@@ -81,14 +89,6 @@ hide:
 <h3>Monster Invasion</h3>
 <p>Every Saturday and Sunday at 11:00 PM, monsters invade a random town. Clear every wave within 2 hours 30 minutes to earn rewards.</p>
 <span class="vk-more">Event guide →</span>
-</div>
-</a>
-<a class="vk-news" href="instances/izlude-dungeon-access/" id="2026-12-02-izlude-dungeon-access">
-<div class="vk-news__body">
-<div class="vk-news__meta"><span class="vk-pill vk-pill--guide">Guide</span><span>Discord · 2 Dec 2026</span></div>
-<h3>Izlude Dungeon Access</h3>
-<p>Finish the Merman Gatekeeper quest in iz_dun04 to unlock permanent access to iz_dun05.</p>
-<span class="vk-more">Read the guide →</span>
 </div>
 </a>
 </div>
