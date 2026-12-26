@@ -13,6 +13,14 @@ last_verified: null
 Announcements, events and updates from the ValkariaRO team, newest first. For live updates, join our [Discord](https://discord.gg/5sdvj8sPYg).
 
 <div class="vk-news-list">
+<a class="vk-news" href="christmas-world-boss-thank-you/" id="2026-12-27-christmas-world-boss-thank-you"><img class="vk-news__img off-glb" src="../assets/news/christmas-world-boss-thank-you.webp" alt="" loading="lazy">
+<div class="vk-news__body">
+<div class="vk-news__meta"><span class="vk-pill vk-pill--event">Event</span><span>27 Dec 2026</span></div>
+<h3>Thank You, Valkarians!</h3>
+<p>The turnout for the Christmas World Boss was overwhelming. Thank you to every player who came together and made the night one to remember.</p>
+<span class="vk-more">Read our message →</span>
+</div>
+</a>
 <a class="vk-news" href="../changelog/23dec26-change-log/" id="2026-12-23-christmas-update"><img class="vk-news__img off-glb" src="../assets/cash-shop/seraphim-archangel-scroll/showcase.webp" alt="" loading="lazy">
 <div class="vk-news__body">
 <div class="vk-news__meta"><span class="vk-pill vk-pill--patch">Patch</span><span>23 Dec 2026</span></div>

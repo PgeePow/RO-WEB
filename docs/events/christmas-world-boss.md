@@ -17,6 +17,8 @@ last_verified: 2026-12-25
 
 An eternal winter threatens Midgard. **Nivareth, the Frost Sovereign** has awakened, and the fate of Valkaria lies in the hands of its adventurers. This is no ordinary World Boss battle: work together, survive devastating attacks, recover the fragments of his soul and perform an ancient ritual to defeat him.
 
+**The event took place on 26 December 2026.** Thank you to everyone who joined: [read our message to all Valkarians](../news/christmas-world-boss-thank-you.md).
+
 ![ValkariaRO Christmas World Boss, 26 December 2026: the silhouette of Nivareth in front of a frozen moon](../assets/events/christmas-world-boss/poster.webp){ width=480 }
 
 <div class="vk-glance" markdown>
