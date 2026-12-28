@@ -133,19 +133,21 @@ A: Hunters (for kiting) and Wizards (for AoE) excel at most, but any class can p
 
 | NPC              | Location              | Min Level | Max Level | Items Required | Base EXP | Job EXP | EXP/Item (Base) | EXP/Item (Job) |
 |------------------|-----------------------|-----------|-----------|----------------|----------|---------|-----------------|----------------|
-|Langry           |`/navi gef_fild07 321/193 `|2         |20    |25Fluff       | 481      | 38      | 19.24           | 1.52           |
-|Halgus           |`/navi gef_fild04 191/54 `|2         |20    |25Chrysalis   | 481      | 38      | 19.24           | 1.52           |
-|Laertes          |`/navi prt_fild04 356/148 `|15        |45    |25Butterfly Powder | 3,688  | 1,406   | 147.52          | 56.24          |
-|Yullo            |`/navi mjolnir_01 296/29 `|24        |60    |25Porcupine Quill | 13,031 | 7,840   | 521.24          | 313.6          |
-|Private Jeremy   |`/navi moc_fild11 57/138 `|25        |60    |25Stone Heart | 17,500   | 11,250  | 700             | 450            |
-|Shone            |`/navi moc_fild17 208/346 `|25        |60    |25Earthworm Peeling | 19,719 | 14,060 | 788.76          | 562.4          |
-|Lemly            |`/navi moc_fild17 66/273 `|30        |65    |25Frill       | 37,500   | 28,750  | 1,500           | 1,150          |
-|Li               |`/navi pay_fild10 108/357 `|35        |70    |50Dokebi Horns | 52,500  | 45,000  | 1,050           | 900            |
-|Lella            |`/navi ayo_fild01 44/241 `|36        |65    |50Huge Leaf   | 32,175   | 39,390  | 643.5           | 787.8          |
-|Cuir             |`/navi cmd_fild01 362/256 `|45        |80    |20Anolian Skin | 86,188  | 54,125  | 4,309.4         | 2,706.25       |
-|Local Villager   |`/navi ein_fild01 43/249 `|60        |74    |50Bacillus    | 312,833  | 180,565 | 6,256.66        | 3,611.3        |
-|Lilla            |`/navi um_fild01 35/281  `|60        |85    |50Sharp Leaf  | 293,569  | 158,631 | 5,871.38        | 3,172.62       |
-|Vegetable Farmer |`/navi ein_fild06 82/171 `|70        |85    |50Antelope Horn | 323,111 | 193,944 | 6,462.22        | 3,878.88       |
+|Langry           |`/navi gef_fild07 321/193 `|2         |20    |25 Fluff       | 481      | 38      | 19.24           | 1.52           |
+|Halgus           |`/navi gef_fild04 191/54 `|2         |20    |25 Chrysalis   | 481      | 38      | 19.24           | 1.52           |
+|Gregor|`/navi moc_fild02 74/329`|10|30|25 Bill of Birds|4,000|2,000|160|80|
+|Laertes          |`/navi prt_fild04 356/148 `|15        |45    |25 Butterfly Powder | 3,688  | 1,406   | 147.52          | 56.24          |
+|Nutters|`/navi mjolnir_01 293/20`|18|59|25 Acorn|5,400|6,000|216|240|
+|Yullo            |`/navi mjolnir_01 296/29 `|24        |60    |25 Porcupine Quill | 13,031 | 7,840   | 521.24          | 313.6          |
+|Private Jeremy   |`/navi moc_fild11 57/138 `|25        |60    |25 Stone Heart | 17,500   | 11,250  | 700             | 450            |
+|Shone            |`/navi moc_fild17 208/346 `|25        |60    |25 Earthworm Peeling | 19,719 | 14,060 | 788.76          | 562.4          |
+|Lemly            |`/navi moc_fild17 66/273 `|30        |65    |25 Frill       | 37,500   | 28,750  | 1,500           | 1,150          |
+|Li               |`/navi pay_fild10 108/357 `|35        |70    |50 Dokebi Horns | 52,500  | 45,000  | 1,050           | 900            |
+|Lella            |`/navi ayo_fild01 44/241 `|36        |65    |50 Huge Leaf   | 32,175   | 39,390  | 643.5           | 787.8          |
+|Cuir             |`/navi cmd_fild01 362/256 `|45        |80    |20 Anolian Skin | 86,188  | 54,125  | 4,309.4         | 2,706.25       |
+|Local Villager   |`/navi ein_fild01 43/249 `|60        |74    |50 Bacillus    | 312,833  | 180,565 | 6,256.66        | 3,611.3        |
+|Lilla            |`/navi um_fild01 35/281  `|60        |85    |50 Sharp Leaf  | 293,569  | 158,631 | 5,871.38        | 3,172.62       |
+|Vegetable Farmer |`/navi ein_fild06 82/171 `|70        |85    |50 Antelope Horn | 323,111 | 193,944 | 6,462.22        | 3,878.88       |
 
 
 
@@ -165,21 +167,21 @@ A: Hunters (for kiting) and Wizards (for AoE) excel at most, but any class can p
 
 | NPC              | Location              | Min Level | Max Level | Monster       | Base EXP (50) | Job EXP (50) | EXP/Monster (Base) | EXP/Monster (Job) |
 |------------------|-----------------------|-----------|-----------|---------------|---------------|--------------|--------------------|-------------------|
-|Langry           |`/navi gef_fild07321/193 `|2   |20    |Fabre         |770           |60           |15                 |1         |
-|Halgus           |`/navi gef_fild04191/54 `|2   |20    |Pupa          |770           |60           |15                 |1         |
-|Gregor           |`/navi moc_fild0274/329 `|10  |30    |Peco Peco     |8,000         |4,000        |160                |80        |
-|Laertes          |`/navi prt_fild04356/148 `|15  |45    |Creamy        |5,900         |2,250        |118                |45        |
-|Nutters          |`/navi mjolnir_01293/20 `|18  |60    |Coco          |7,200         |7,810        |144                |156       |
-|Yullo            |`/navi mjolnir_01296/29 `|24  |60    |Caramel       |20,850        |12,544       |417                |251       |
-|Private Jeremy   |`/navi moc_fild1157/138 `|25  |60    |Golem         |28,000        |18,000       |560                |360       |
-|Shone            |`/navi moc_fild17208/346 `|25  |60    |Hode          |31,550        |22,500       |631                |450       |
-|Lemly            |`/navi moc_fild1766/273 `|30  |65    |Frilldora     |60,000        |46,000       |1,200              |900       |
-|Li               |`/navi pay_fild10108/357 `|35  |70    |Dokebi        |42,000        |36,000       |840                |720       |
-|Lella            |`/navi ayo_fild0144/241 `|36  |65    |Leaf Cat      |25,740        |31,512       |515                |630       |
-|Cuir             |`/navi cmd_fild01362/256 `|45  |80    |Alligator     |172,375       |108,250      |3,448              |2165     |
-|Local Villager   |`/navi ein_fild0143/249 `|60  |74    |Demon Pungus  |250,266       |144,452      |5,005              |2889     |
+|Langry           |`/navi gef_fild07 321/193 `|2   |20    |Fabre         |770           |60           |15                 |1         |
+|Halgus           |`/navi gef_fild04 191/54 `|2   |20    |Pupa          |770           |60           |15                 |1         |
+|Gregor|`/navi moc_fild02 74/329`|10|30|Peco Peco|4,000|2,000|80|40|
+|Laertes          |`/navi prt_fild04 356/148 `|15  |45    |Creamy        |5,900         |2,250        |118                |45        |
+|Nutters|`/navi mjolnir_01 293/20`|18|59|Coco|5,400|6,000|108|120|
+|Yullo            |`/navi mjolnir_01 296/29 `|24  |60    |Caramel       |20,850        |12,544       |417                |251       |
+|Private Jeremy   |`/navi moc_fild11 57/138 `|25  |60    |Golem         |28,000        |18,000       |560                |360       |
+|Shone            |`/navi moc_fild17 208/346 `|25  |60    |Hode          |31,550        |22,500       |631                |450       |
+|Lemly            |`/navi moc_fild17 66/273 `|30  |65    |Frilldora     |60,000        |46,000       |1,200              |900       |
+|Li               |`/navi pay_fild10 108/357 `|35  |70    |Dokebi        |42,000        |36,000       |840                |720       |
+|Lella            |`/navi ayo_fild01 44/241 `|36  |65    |Leaf Cat      |25,740        |31,512       |515                |630       |
+|Cuir             |`/navi cmd_fild01 362/256 `|45  |80    |Alligator     |172,375       |108,250      |3,448              |2165     |
+|Local Villager   |`/navi ein_fild01 43/249 `|60  |74    |Demon Pungus  |250,266       |144,452      |5,005              |2889     |
 |Lilla            |`/navi um_fild01 35/281  `|60  |85    |Dryad         |234,855       |126,905      |4,697              |2538     |
-|Vegetable Farmer |`/navi ein_fild0682/171 `|70  |85    |Goat          |258,489       |155,155      |5,170              |3103     |
+|Vegetable Farmer |`/navi ein_fild06 82/171 `|70  |85    |Goat          |258,489       |155,155      |5,170              |3103     |
 |Miner            |`/navi beach_dun 269/71  `|75  |95    |Medusa        |515,700       |352,275      |10,314             |7046     |
 
 <!-- |Jotun Tribesman  |`/navi mag_dun01 127/71  `|75  |95    |Lava Golem    |484,800       |290,700      |9,696              |5814     | -->
