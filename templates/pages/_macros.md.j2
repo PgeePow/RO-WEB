@@ -128,6 +128,11 @@ description: {{ page.description | yq }}
 vk_status: {{ page.status or "live" }}
 vk_type: {{ page.type }}
 last_verified: {{ page.last_verified or "null" }}
+{%- if page.unlisted %}
+robots: noindex, nofollow
+search:
+  exclude: true
+{%- endif %}
 {%- if page.hide %}
 hide:
 {%- for h in page.hide %}
